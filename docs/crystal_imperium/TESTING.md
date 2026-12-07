@@ -30,10 +30,9 @@ cartridge clock starts at a fixed time (2026-10-24 01:30 UTC, night in the game)
 with emulated time on both emulators. Battle results depend on the RNG, which depends on the
 code and on the emulator, so balance checks sample several battles and accept a range.
 
-0.23.0 ROM (SHA-1 `74dd2604149f4d68391aeda301136d7f1f7c564c`), 2026-12-07: `legendary_guardians` (new, 0 failures in
-54 checks), `boss_tracker`, `designed_species` and the old-save test pass on mGBA; `make check BUILD=hns
-TESTS="Boss tracker"` passes 10 of 10. The other play tests are unchanged by 0.23.0 and were last run in full on
-0.22.0, below.
+0.23.0 ROM (SHA-1 `74dd2604149f4d68391aeda301136d7f1f7c564c`), 2026-12-07: all 88 play tests pass on mGBA, the new
+`legendary_guardians` included (0 failures in 54 checks), and so does the old-save test; `make check BUILD=hns
+TESTS="Boss tracker"` passes 10 of 10. The table's sampled counts are 0.22.0's, below.
 
 Results on the 0.22.0 ROM (SHA-1 `31f345807054f0c40e4aa7e445ce3969cc7815fa`), 2026-12-07:
 All 87 play tests pass on both emulators (mGBA here; VBA-M in CI, run 47895962374, as this session could not build its core). Numbers in brackets are sampled counts (hits/runs)
