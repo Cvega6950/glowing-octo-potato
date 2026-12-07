@@ -2881,3 +2881,92 @@ follows is the first build's; D45 lists what changed.)
   `friendship_berries` (play test: one Pomeg Berry from the Bag and a Rare Candy turn Golbat into Crobat,
   one Tamato Berry and a Rare Candy Chansey into Blissey, and another Pomeg Berry on Crobat, at 255 with
   no HP EVs, won't have any effect and stays in the Bag).
+
+## D68. Legendaries on the Elite Four and Lance
+
+- The user: "crystal imperium is still too easy, elite 4 teams should have way more legendaries, more boss
+  fights in the game with more legendaries as well". Their answers to our questions: three legendaries for
+  each of the Elite Four in the first battle and four for Lance, all six on their rematches; box legendaries
+  (Mewtwo, Lugia, Ho-Oh, Kyogre, Groudon, Rayquaza, Arceus...) wherever legendaries are allowed.
+- **Rule P4 (TRAINER_STANDARD, `trainer_rules.py`)**, before: none before stage 5; one Paradox Pokémon or
+  Ultra Beast at stage 5-6; one sub-legendary or mythical from stage 7; each Elite Four member one, Lance up
+  to two; at most three after the Johto League; no restricted legendary (N's Zekrom the one exception).
+  **Now:** a restricted legendary counts like the other legendary-tier kinds; the Elite Four's first battle
+  has exactly three each and Lance four; their `_2` and `_POSTOBC` rematches six; other bosses up to one at
+  stage 5-6 (Paradox or Ultra Beast), two at stage 7, three at stage 8 and four after the Johto League;
+  mini-bosses and Aces as before, without restricted legendaries; Red keeps his classic six (D70). Rule P3:
+  a team of six legendary-tier Pokémon needs no Mega (few legendaries have one).
+- **The first battle** (cap 85), each member's type and plan kept, a Mega on each:
+  - Will: Azelf (Stealth Rock, Taunt), Lunala (Calm Mind) and Mega Mewtwo Y behind Xatu's screens, with
+    Gallade and Reuniclus;
+  - Koga: Pecharunt (Parting Shot), Choice Specs Naganadel and Eternatus with Toxapex's Toxic Spikes,
+    Alolan Muk and Mega Beedrill;
+  - Bruno: Terrakion (Stealth Rock), Koraidon (its own sun, Choice Band) and Choice Scarf Urshifu with
+    Hitmontop, Conkeldurr and Mega Machamp;
+  - Karen: Ting-Lu (Stealth Rock), Swords Dance Chien-Pao and Nasty Plot Darkrai with Umbreon, Honchkrow and
+    Mega Houndoom;
+  - Lance: Dialga (Stealth Rock), Raging Bolt, Latios and Dragon Dance Zygarde with Mega Gyarados and
+    Dragonite.
+- **The rematches**, all six legendary: Will Deoxys, Tapu Lele, Hoopa Unbound, Lunala, Solgaleo and Mega
+  Mewtwo X (after the Kanto League: Deoxys, Azelf, Lugia, Necrozma, Lunala, Mega Mewtwo Y); Koga Nihilego,
+  Pecharunt, Naganadel, Eternatus, Poison Arceus and Okidogi (then Munkidori and Fezandipiti for Naganadel and
+  Okidogi); Bruno Great Tusk, Iron Hands, Koraidon, Rapid Strike Urshifu, Marshadow and Zamazenta (then
+  Terrakion, Buzzwole, Koraidon, Urshifu, Pheromosa and Crowned Zamazenta); Karen Ting-Lu, Yveltal, Hoopa
+  Unbound, Chien-Pao, Roaring Moon and Darkrai (then Iron Jugulis for Hoopa); Lance Dialga, Palkia,
+  Rayquaza, Raging Bolt, Regidrago and Mega Latios (then the Origin forms of Dialga, Palkia and Giratina,
+  Rayquaza, Zygarde and Mega Latias).
+- Some legendaries this build doesn't have (Kyurem's fused forms, Dusk Mane Necrozma, Shadow Rider Calyrex)
+  or can't Mega Evolve here (Darkrai): `validate.py` checks every species, ability and move.
+
+## D69. A much harder rival
+
+- The user: "Also the rival is so damn easy".
+- **His first battle** (Cherrygrove, no badges, cap 15) was Heart & Soul's: his starter alone. Now three Pokémon:
+  Gastly (Eviolite; Hypnosis, Hex), Sneasel (Eviolite; Ice Shard, Knock Off) and his starter with an Oran Berry
+  (rule Z1's table: the rival has three at stage 0).
+- **Every battle from the second** uses Red's AI (with `Prediction`, D27) and more potions in his bag (two Super
+  Potions at Azalea, two Hyper Potions at the Burned Tower, three Full Restores from Goldenrod).
+- **Legendaries**, as rule P4 now allows a boss (D68): two in the Goldenrod Underground (Choice Specs Darkrai,
+  Spectrier, in place of Alakazam and Gengar), three on Victory Road (Choice Scarf Chien-Pao, Choice Specs
+  Spectrier, Darkrai with Hypnosis, in place of Weavile, Gengar and Ursaluna), four on Mt. Moon (Yveltal,
+  Spectrier, Chien-Pao, Hoopa Unbound with Mega Tyranitar and his starter) and four at the Indigo Plateau
+  (Roaring Moon, Yveltal, Spectrier, Chien-Pao with Mega Tyranitar and his starter). His line stays his ace.
+
+## D70. Red's classic six, maxed out
+
+- The user: "Red was super easy" (0.21.1's red play test: the planned counter six beat him 12 and 16 times in 24
+  on mGBA and VBA-M). Their answer: keep his classic six (Pikachu, Espeon, Snorlax, Venusaur, Blastoise,
+  Charizard), no legendaries, maxed out.
+- **Psychic Terrain and Tailwind.** Both of his battles start in a permanent Psychic Terrain and a permanent
+  Tailwind on his side (`STARTING_STATUS` in `boss_teams.py`, trainerproc's `Starting Status`; rule P7 allowed a
+  permanent terrain or Trick Room on postgame bosses, and now Red's Tailwind). The Tailwind doubles his six's
+  Speed for the whole battle. The terrain
+  blocks priority moves aimed at his grounded Pokémon (Zippy Zap, Fake Out, Sucker Punch, Mach Punch, Extreme
+  Speed...) and powers Espeon's Psychic moves by 30%. He uses no priority himself (rule M8 exempts a team that
+  starts in Psychic Terrain), so Pikachu drops Fake Out and Volt Tackle for Thunderbolt, Surf, Grass Knot and
+  Volt Switch, Light Ball and Timid. Venusaur is a bulky sleeper (Sleep Powder, Giga Drain, Sludge Bomb,
+  Synthesis; Black Sludge, Bold; the rematch Earth Power); Snorlax, Espeon, Blastoise and Mega Charizard Y keep
+  their plans (Mt. Silver's snow needs his own weather, rule P6: Drought).
+- Unchanged: level 100, his EVs (the only ones Minimal Grinding keeps), four Full Restores, the AI with
+  `Prediction`.
+- Measured (`red` play test, mGBA, 24 battles each, the counter six played to a plan): 0.21.1's counter six,
+  which leans on priority (Sucker Punch, Mach Punch), beat 0.21.1's Red 12 times and this Red with the terrain
+  alone never. A six prepared for the terrain (no priority; Mega Mewtwo Y, whose Psystrike the terrain powers,
+  for Blastoise) beat him 12 times with the terrain alone and 7 times with the terrain and the Tailwind, which
+  is the Red of 0.22.0. The play test keeps that six and asks for at least one win in 24: hard, still beatable.
+
+## D71. The randomizer's LEGENDARIES works with BALANCING
+
+- The user: "when I add legendaries into the wild Pokemon randomizer they don't show up". The challenge menu's
+  randomizer has BALANCING (similar Pokémon by evolution stage; on in a new game) and LEGENDARIES ("Include
+  legendary Pokémon in randomization!"). With BALANCING on, `GetRandomizerOption` returned `MON_EVOLUTION`
+  whatever LEGENDARIES said, and that mode keeps legendaries in a group of their own: a legendary only ever
+  replaced a legendary, so LEGENDARIES ON put none on a route. It worked only with BALANCING off.
+- **Now** (`src/randomizer.c`): with both on, the mode is `MON_EVOLUTION_WITH_LEGENDARIES`, where legendaries
+  join the evolution-stage groups (most of them with the Pokémon that don't evolve; Cosmog, Type: Null, Kubfu,
+  Poipole and Meltan by their stage). The species table is rebuilt for the new mode. It applies to everything
+  the randomizer changes (wild Pokémon, DexNav, trainers, gifts, Eggs), as LEGENDARIES did with BALANCING off.
+  LEGENDARIES off is unchanged.
+- Evidence: `test/randomizer_legendaries.c` (3 unit tests: with BALANCING on and LEGENDARIES off no Pokémon
+  becomes a legendary over three seeds; with both on some do; with BALANCING off and LEGENDARIES on some do, as
+  before).

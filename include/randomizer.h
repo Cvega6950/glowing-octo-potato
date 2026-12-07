@@ -62,6 +62,7 @@ enum RandomizerSpeciesMode {
     MON_RANDOM_LEGEND_AWARE,
     MON_RANDOM_BST,
     MON_EVOLUTION,
+    MON_EVOLUTION_WITH_LEGENDARIES, // Crystal Imperium (D71): BALANCING and LEGENDARIES both on
     MAX_MON_MODE
 };
 

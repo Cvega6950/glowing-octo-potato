@@ -11948,60 +11948,60 @@ Nature: Timid
 - U-turn
 - Psychic
 
-Bronzong @ Mental Herb
+Azelf @ Focus Sash
 Level: 85
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-EVs: 252 HP / 252 Atk / 4 Def
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 Atk / 252 SpA / 252 Spe
 Ability: Levitate
-Nature: Relaxed
-- Trick Room
+Nature: Hasty
 - Stealth Rock
-- Gyro Ball
-- Earthquake
-
-Exeggutor @ Sitrus Berry
-Level: 85
-IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-EVs: 252 HP / 252 SpA / 4 Def
-Ability: Harvest
-Nature: Quiet
-- Trick Room
-- Leaf Storm
+- Taunt
 - Psychic
-- Sludge Bomb
+- Explosion
 
-Cresselia @ Leftovers
+Lunala @ Leftovers
 Level: 85
-IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-EVs: 252 HP / 252 Def / 4 SpD
-Ability: Levitate
-Nature: Relaxed
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Shadow Shield
+Nature: Timid
+- Moongeist Beam
+- Moonblast
 - Calm Mind
-- Moonlight
+- Roost
+
+Gallade @ Life Orb
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Sharpness
+Nature: Jolly
+- Swords Dance
+- Psycho Cut
+- Sacred Sword
+- Shadow Sneak
+
+Reuniclus @ Life Orb
+Level: 85
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 Def
+Ability: Magic Guard
+Nature: Modest
 - Psyshock
+- Focus Blast
+- Shadow Ball
+- Recover
+
+Mewtwo @ Mewtwonite Y
+Level: 85
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Pressure
+Nature: Timid
+- Psystrike
+- Aura Sphere
 - Ice Beam
-
-Farigiraf @ Life Orb
-Level: 85
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-EVs: 252 HP / 252 SpA / 4 Def
-Ability: Armor Tail
-Nature: Quiet
-- Trick Room
-- Hyper Voice
-- Psychic
-- Sucker Punch
-
-Slowbro @ Slowbronite
-Level: 85
-IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-EVs: 252 HP / 252 SpA / 4 Def
-Ability: Own Tempo
-Nature: Quiet
-- Scald
-- Psyshock
-- Fire Blast
-- Slack Off
+- Calm Mind
 
 === TRAINER_WILL_2_HNS ===
 Name: WILL
@@ -12014,16 +12014,16 @@ AI: Smart Trainer / Ace Pokemon / HP Aware
 Mugshot: Pink
 Items: Full Restore / Full Restore
 
-Azelf @ Focus Sash
+Deoxys Speed @ Focus Sash
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 Atk / 252 SpA / 252 Spe
-Ability: Levitate
-Nature: Hasty
+Ability: Pressure
+Nature: Timid
 - Stealth Rock
 - Taunt
-- Psychic
-- U Turn
+- Psycho Boost
+- Extreme Speed
 
 Tapu Lele @ Choice Specs
 Level: 90
@@ -12036,49 +12036,49 @@ Nature: Timid
 - Focus Blast
 - Shadow Ball
 
-Slowking Galar @ Assault Vest
-Level: 90
-IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 4 SpA / 252 SpD
-Ability: Regenerator
-Nature: Calm
-- Sludge Bomb
-- Psyshock
-- Fire Blast
-- Power Gem
-
-Xatu @ Rocky Helmet
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Def / 4 SpD
-Ability: Magic Bounce
-Nature: Bold
-- Psychic
-- Thunder Wave
-- U Turn
-- Roost
-
-Gallade @ Life Orb
+Hoopa Unbound @ Choice Band
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Sharpness
-Nature: Jolly
-- Swords Dance
-- Sacred Sword
-- Psycho Cut
-- Shadow Sneak
+Ability: Magician
+Nature: Adamant
+- Hyperspace Fury
+- Zen Headbutt
+- Drain Punch
+- Gunk Shot
 
-Gardevoir @ Gardevoirite
+Lunala @ Leftovers
 Level: 90
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Trace
+Ability: Shadow Shield
 Nature: Timid
-- Hyper Voice
+- Moongeist Beam
 - Psyshock
-- Mystical Fire
 - Calm Mind
+- Roost
+
+Solgaleo @ Weakness Policy
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Ability: Full Metal Body
+Nature: Adamant
+- Sunsteel Strike
+- Psychic Fangs
+- Flare Blitz
+- Morning Sun
+
+Mewtwo @ Mewtwonite X
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Pressure
+Nature: Jolly
+- Bulk Up
+- Zen Headbutt
+- Drain Punch
+- Ice Punch
 
 === TRAINER_BRUNO_1_HNS ===
 Name: BRUNO
@@ -12091,6 +12091,17 @@ AI: Smart Trainer / Ace Pokemon / HP Aware
 Mugshot: Orange
 Items: Full Restore / Full Restore
 
+Terrakion @ Focus Sash
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Justified
+Nature: Jolly
+- Stealth Rock
+- Close Combat
+- Stone Edge
+- Earthquake
+
 Hitmontop @ Rocky Helmet
 Level: 85
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -12102,16 +12113,27 @@ Nature: Impish
 - Sucker Punch
 - Rapid Spin
 
-Steelix @ Leftovers
+Koraidon @ Choice Band
 Level: 85
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 4 Atk / 252 Def
-Ability: Sturdy
-Nature: Impish
-- Stealth Rock
-- Heavy Slam
-- Earthquake
-- Stone Edge
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Orichalcum Pulse
+Nature: Jolly
+- Collision Course
+- Flare Blitz
+- Outrage
+- U-turn
+
+Urshifu Single Strike @ Choice Scarf
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Unseen Fist
+Nature: Jolly
+- Wicked Blow
+- Close Combat
+- Sucker Punch
+- U-turn
 
 Conkeldurr @ Flame Orb
 Level: 85
@@ -12119,32 +12141,10 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 252 Atk / 4 SpD
 Ability: Guts
 Nature: Adamant
-- Facade
+- Bulk Up
 - Drain Punch
 - Mach Punch
-- Ice Punch
-
-Lucario @ Life Orb
-Level: 85
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Justified
-Nature: Jolly
-- Swords Dance
-- Close Combat
-- Meteor Mash
-- Bullet Punch
-
-Terrakion @ Choice Scarf
-Level: 85
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Justified
-Nature: Jolly
-- Close Combat
-- Stone Edge
-- Earthquake
-- Iron Head
+- Facade
 
 Machamp @ Machampite
 Level: 85
@@ -12168,71 +12168,71 @@ AI: Smart Trainer / Ace Pokemon / HP Aware
 Mugshot: Orange
 Items: Full Restore / Full Restore
 
-Cobalion @ Focus Sash
+Great Tusk @ Booster Energy
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Sharpness
+Ability: Protosynthesis
 Nature: Jolly
 - Stealth Rock
-- Sacred Sword
-- Iron Head
-- Volt Switch
-
-Hawlucha @ White Herb
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Unburden
-Nature: Jolly
-- Swords Dance
+- Headlong Rush
 - Close Combat
-- Acrobatics
-- Poison Jab
+- Rapid Spin
 
-Conkeldurr @ Flame Orb
+Iron Hands @ Booster Energy
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 252 Atk / 4 SpD
-Ability: Guts
+Ability: Quark Drive
 Nature: Adamant
-- Mach Punch
+- Fake Out
 - Drain Punch
-- Knock Off
+- Wild Charge
 - Ice Punch
 
-Infernape @ Life Orb
+Koraidon @ Life Orb
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Blaze
-Nature: Timid
-- Nasty Plot
-- Fire Blast
-- Aura Sphere
-- Grass Knot
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Orichalcum Pulse
+Nature: Jolly
+- Swords Dance
+- Collision Course
+- Flare Blitz
+- Dragon Claw
 
-Urshifu Single Strike @ Choice Scarf
+Urshifu Rapid Strike @ Choice Band
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 252 Spe
 Ability: Unseen Fist
 Nature: Jolly
-- Wicked Blow
+- Surging Strikes
 - Close Combat
-- U Turn
-- Iron Head
+- Aqua Jet
+- U-turn
 
-Lucario @ Lucarionite
+Marshadow @ Lum Berry
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Inner Focus
+Ability: Technician
 Nature: Jolly
-- Swords Dance
+- Spectral Thief
 - Close Combat
-- Meteor Mash
-- Extreme Speed
+- Shadow Sneak
+- Bulk Up
+
+Zamazenta Hero @ Leftovers
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Dauntless Shield
+Nature: Jolly
+- Close Combat
+- Crunch
+- Stone Edge
+- Howl
 
 === TRAINER_KAREN_1_HNS ===
 Name: KAREN
@@ -12245,9 +12245,20 @@ AI: Smart Trainer / Ace Pokemon / HP Aware
 Mugshot: Yellow
 Items: Full Restore / Full Restore
 
-Umbreon @ Leftovers
+Ting Lu @ Leftovers
 Level: 85
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 4 Atk / 252 SpD
+Ability: Vessel Of Ruin
+Nature: Careful
+- Stealth Rock
+- Ruination
+- Earthquake
+- Throat Chop
+
+Umbreon @ Leftovers
+Level: 85
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 4 Def / 252 SpD
 Ability: Inner Focus
 Nature: Calm
@@ -12256,38 +12267,27 @@ Nature: Calm
 - Protect
 - Toxic
 
-Vileplume @ Black Sludge
+Chien Pao @ Focus Sash
 Level: 85
-IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Def / 4 SpD
-Ability: Effect Spore
-Nature: Bold
-- Giga Drain
-- Sludge Bomb
-- Sleep Powder
-- Leech Seed
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Sword Of Ruin
+Nature: Jolly
+- Swords Dance
+- Icicle Crash
+- Sucker Punch
+- Sacred Sword
 
 Honchkrow @ Choice Band
 Level: 85
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Super Luck
+Ability: Moxie
 Nature: Adamant
 - Brave Bird
 - Night Slash
 - Sucker Punch
-- U Turn
-
-Gengar @ Focus Sash
-Level: 85
-IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Levitate
-Nature: Timid
-- Nasty Plot
-- Shadow Ball
-- Sludge Bomb
-- Focus Blast
+- U-turn
 
 Darkrai @ Life Orb
 Level: 85
@@ -12308,7 +12308,7 @@ Ability: Flash Fire
 Nature: Timid
 - Nasty Plot
 - Dark Pulse
-- Flamethrower
+- Fire Blast
 - Sludge Bomb
 
 === TRAINER_KAREN_2_HNS ===
@@ -12322,71 +12322,71 @@ AI: Smart Trainer / Ace Pokemon / HP Aware
 Mugshot: Yellow
 Items: Full Restore / Full Restore
 
-Grimmsnarl @ Light Clay
+Ting Lu @ Leftovers
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 4 Atk / 252 SpD
-Ability: Prankster
+Ability: Vessel Of Ruin
 Nature: Careful
-- Reflect
-- Light Screen
-- Parting Shot
-- Spirit Break
+- Spikes
+- Ruination
+- Earthquake
+- Whirlwind
 
-Weavile @ Focus Sash
+Yveltal @ Life Orb
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 SpA / 252 Spe
+Ability: Dark Aura
+Nature: Naive
+- Dark Pulse
+- Oblivion Wing
+- Sucker Punch
+- U-turn
+
+Hoopa Unbound @ Choice Specs
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Infiltrator
+Ability: Magician
+Nature: Modest
+- Dark Pulse
+- Psychic
+- Focus Blast
+- Gunk Shot
+
+Chien Pao @ Life Orb
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Sword Of Ruin
 Nature: Jolly
 - Swords Dance
-- Knock Off
-- Triple Axel
-- Ice Shard
+- Icicle Crash
+- Throat Chop
+- Sacred Sword
 
-Iron Jugulis @ Booster Energy
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Quark Drive
-Nature: Timid
-- Hurricane
-- Dark Pulse
-- Earth Power
-- Flamethrower
-
-Krookodile @ Choice Scarf
+Roaring Moon @ Booster Energy
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Moxie
+Ability: Protosynthesis
 Nature: Jolly
-- Earthquake
+- Dragon Dance
 - Knock Off
-- Close Combat
-- Stone Edge
+- Acrobatics
+- Earthquake
 
-Houndoom @ Houndoominite
+Darkrai @ Focus Sash
 Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Flash Fire
+Ability: Bad Dreams
 Nature: Timid
 - Nasty Plot
 - Dark Pulse
-- Fire Blast
-- Sludge Bomb
-
-Kingambit @ Leftovers
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk / 4 SpD
-Ability: Supreme Overlord
-Nature: Adamant
-- Kowtow Cleave
-- Sucker Punch
-- Iron Head
-- Low Kick
+- Ice Beam
+- Hypnosis
 
 === TRAINER_KOGA_1_HNS ===
 Name: KOGA
@@ -12399,18 +12399,7 @@ AI: Smart Trainer / Ace Pokemon / HP Aware
 Mugshot: Purple
 Items: Full Restore / Full Restore
 
-Crobat @ Black Sludge
-Level: 85
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Infiltrator
-Nature: Jolly
-- Brave Bird
-- Super Fang
-- U Turn
-- Taunt
-
-Toxapex @ Rocky Helmet
+Toxapex @ Black Sludge
 Level: 85
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 252 Def / 4 SpD
@@ -12419,7 +12408,29 @@ Nature: Bold
 - Toxic Spikes
 - Scald
 - Recover
-- Haze
+- Baneful Bunker
+
+Pecharunt @ Rocky Helmet
+Level: 85
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Ability: Poison Puppeteer
+Nature: Bold
+- Malignant Chain
+- Shadow Ball
+- Parting Shot
+- Recover
+
+Naganadel @ Choice Specs
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Beast Boost
+Nature: Timid
+- Draco Meteor
+- Sludge Wave
+- Fire Blast
+- U-turn
 
 Muk Alola @ Assault Vest
 Level: 85
@@ -12432,27 +12443,16 @@ Nature: Adamant
 - Ice Punch
 - Shadow Sneak
 
-Venomoth @ Focus Sash
+Eternatus @ Leftovers
 Level: 85
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Tinted Lens
-Nature: Timid
-- Quiver Dance
-- Bug Buzz
+EVs: 252 HP / 252 SpA / 4 SpD
+Ability: Pressure
+Nature: Modest
+- Dynamax Cannon
 - Sludge Bomb
-- Roost
-
-Munkidori @ Choice Specs
-Level: 85
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Toxic Chain
-Nature: Timid
-- Sludge Bomb
-- Psyshock
-- Focus Blast
-- U Turn
+- Flamethrower
+- Recover
 
 Beedrill @ Beedrillite
 Level: 85
@@ -12462,7 +12462,7 @@ Ability: Sniper
 Nature: Jolly
 - Swords Dance
 - Poison Jab
-- U Turn
+- U-turn
 - Drill Run
 
 === TRAINER_KOGA_2_HNS ===
@@ -12476,71 +12476,71 @@ AI: Smart Trainer / Ace Pokemon / HP Aware
 Mugshot: Purple
 Items: Full Restore / Full Restore
 
-Tentacruel @ Black Sludge
+Nihilego @ Focus Sash
 Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 4 SpA / 252 Spe
-Ability: Clear Body
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Beast Boost
 Nature: Timid
+- Stealth Rock
 - Toxic Spikes
-- Knock Off
-- Rapid Spin
-- Sludge Bomb
+- Power Gem
+- Sludge Wave
 
-Crobat @ Heavy Duty Boots
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Corrosion
-Nature: Jolly
-- Brave Bird
-- U Turn
-- Toxic
-- Roost
-
-Weezing Galar @ Rocky Helmet
+Pecharunt @ Black Sludge
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 252 Def / 4 SpD
-Ability: Levitate
+Ability: Poison Puppeteer
 Nature: Bold
-- Will O Wisp
-- Strange Steam
-- Fire Blast
-- Pain Split
+- Malignant Chain
+- Hex
+- Parting Shot
+- Recover
 
-Overqwil @ Life Orb
+Naganadel @ Life Orb
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Beast Boost
+Nature: Timid
+- Nasty Plot
+- Draco Meteor
+- Sludge Wave
+- Fire Blast
+
+Eternatus @ Black Sludge
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Pressure
+Nature: Timid
+- Dynamax Cannon
+- Sludge Bomb
+- Fire Blast
+- Recover
+
+Arceus Poison @ Toxic Plate
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Intimidate
-Nature: Adamant
-- Swords Dance
-- Barb Barrage
-- Crunch
-- Aqua Jet
-
-Nidoking @ Life Orb
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Sheer Force
-Nature: Timid
-- Earth Power
-- Sludge Wave
-- Ice Beam
-- Flamethrower
-
-Beedrill @ Beedrillite
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 4 SpD / 252 Spe
-Ability: Sniper
+Ability: Multitype
 Nature: Jolly
-- Poison Jab
-- U Turn
-- Drill Run
+- Swords Dance
+- Extreme Speed
+- Gunk Shot
+- Earthquake
+
+Okidogi @ Assault Vest
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Ability: Toxic Chain
+Nature: Adamant
+- Drain Punch
+- Gunk Shot
 - Knock Off
+- Ice Punch
 
 === TRAINER_LANCE_1_HNS ===
 Name: LANCE
@@ -12564,27 +12564,16 @@ Nature: Jolly
 - Earthquake
 - Thunder Wave
 
-Aerodactyl @ Focus Sash
-Level: 85
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Unnerve
-Nature: Jolly
-- Stealth Rock
-- Stone Edge
-- Dual Wingbeat
-- Taunt
-
-Charizard @ Heavy-Duty Boots
+Dialga @ Adamant Orb
 Level: 85
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Blaze
-Nature: Timid
+EVs: 252 HP / 252 SpA / 4 SpD
+Ability: Pressure
+Nature: Modest
+- Draco Meteor
+- Flash Cannon
 - Fire Blast
-- Air Slash
-- Dragon Pulse
-- Scorching Sands
+- Stealth Rock
 
 Raging Bolt @ Booster Energy
 Level: 85
@@ -12595,7 +12584,7 @@ Nature: Modest
 - Thunderclap
 - Draco Meteor
 - Thunderbolt
-- Calm Mind
+- Volt Switch
 
 Latios @ Soul Dew
 Level: 85
@@ -12607,6 +12596,17 @@ Nature: Timid
 - Luster Purge
 - Aura Sphere
 - Recover
+
+Zygarde 50 @ Life Orb
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Aura Break
+Nature: Adamant
+- Dragon Dance
+- Thousand Arrows
+- Outrage
+- Extreme Speed
 
 Dragonite @ Lum Berry
 Level: 85
@@ -12630,71 +12630,71 @@ AI: Smart Trainer / Ace Pokemon / HP Aware
 Items: Full Restore / Full Restore
 Mugshot: Blue
 
-Latias @ Light Clay
+Dialga @ Leftovers
 Level: 90
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 4 SpA / 252 Spe
-Ability: Levitate
-Nature: Timid
-- Reflect
-- Light Screen
+EVs: 252 HP / 252 SpA / 4 SpD
+Ability: Pressure
+Nature: Modest
+- Stealth Rock
 - Draco Meteor
-- Thunder Wave
+- Flash Cannon
+- Thunderbolt
 
-Hydreigon @ Choice Specs
+Palkia @ Lustrous Orb
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Pressure
+Nature: Modest
+- Spacial Rend
+- Hydro Pump
+- Thunderbolt
+- Fire Blast
+
+Rayquaza @ Life Orb
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Air Lock
+Nature: Adamant
+- Dragon Dance
+- Extreme Speed
+- Outrage
+- Earthquake
+
+Raging Bolt @ Booster Energy
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Ability: Protosynthesis
+Nature: Modest
+- Thunderclap
+- Draco Meteor
+- Thunderbolt
+- Calm Mind
+
+Regidrago @ Choice Specs
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Dragons Maw
+Nature: Modest
+- Dragon Energy
+- Draco Meteor
+- Earth Power
+- Dragon Pulse
+
+Latios @ Latiosite
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 SpA / 252 Spe
 Ability: Levitate
 Nature: Timid
 - Draco Meteor
-- Dark Pulse
-- Fire Blast
-- U Turn
-
-Gouging Fire @ Booster Energy
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk / 4 SpD
-Ability: Protosynthesis
-Nature: Adamant
-- Flare Blitz
-- Dragon Claw
-- Earthquake
-- Morning Sun
-
-Haxorus @ Choice Scarf
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Mold Breaker
-Nature: Jolly
-- Outrage
-- Earthquake
-- Close Combat
-- Poison Jab
-
-Salamence @ Salamencite
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Intimidate
-Nature: Adamant
-- Dragon Dance
-- Double Edge
-- Earthquake
-- Dragon Claw
-
-Dragonite @ Choice Band
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk / 4 Def
-Ability: Multiscale
-Nature: Adamant
-- Extreme Speed
-- Outrage
-- Earthquake
-- Iron Head
+- Psychic
+- Aura Sphere
+- Recover
 
 === TRAINER_LANCE_3_HNS ===
 Name: LANCE
@@ -12767,12 +12767,38 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Basic Trainer
+AI: Smart Trainer / Ace Pokemon / HP Aware
 Mugshot: Dark Red
 
-Chikorita
+Gastly @ Eviolite
 Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Levitate
+Nature: Timid
+- Hypnosis
+- Hex
+- Night Shade
+- Curse
+
+Sneasel @ Eviolite
+Level: 15
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Inner Focus
+Nature: Jolly
+- Ice Shard
+- Quick Attack
+- Knock Off
+- Icy Wind
+
+Chikorita @ Oran Berry
+Level: 15
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Overgrow
+Nature: Bold
+- Razor Leaf
+- Poison Powder
+- Reflect
+- Synthesis
 
 === TRAINER_RIVAL_CHIKORITA_2_HNS ===
 Name: {B_RIVAL_NAME}
@@ -12781,9 +12807,9 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Super Potion
+Items: Super Potion / Super Potion
 
 Pupitar @ Focus Sash
 Level: 33
@@ -12853,9 +12879,9 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Super Potion / Super Potion
+Items: Hyper Potion / Hyper Potion
 
 Pupitar @ Eviolite
 Level: 42
@@ -12930,9 +12956,9 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Full Restore / Full Restore
+Items: Full Restore / Full Restore / Full Restore
 
 Crobat @ Black Sludge
 Level: 75
@@ -12956,27 +12982,27 @@ Nature: Jolly
 - Ice Shard
 - Low Kick
 
-Alakazam @ Life Orb
+Darkrai @ Choice Specs
 Level: 75
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Magic Guard
+Ability: Bad Dreams
+Nature: Timid
+- Dark Pulse
+- Sludge Bomb
+- Focus Blast
+- Ice Beam
+
+Spectrier @ Life Orb
+Level: 75
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Grim Neigh
 Nature: Timid
 - Nasty Plot
-- Psychic
 - Shadow Ball
-- Dazzling Gleam
-
-Gengar @ Choice Specs
-Level: 75
-IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Levitate
-Nature: Timid
-- Shadow Ball
-- Sludge Wave
-- Energy Ball
-- Thunderbolt
+- Dark Pulse
+- Will-O-Wisp
 
 Tyranitar @ Tyranitarite
 Level: 75
@@ -13007,9 +13033,9 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Full Restore / Full Restore
+Items: Full Restore / Full Restore / Full Restore
 
 Tyranitar @ Tyranitarite
 Level: 85
@@ -13033,38 +13059,38 @@ Nature: Jolly
 - U Turn
 - Roost
 
-Weavile @ Life Orb
+Chien Pao @ Choice Scarf
 Level: 85
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Infiltrator
+Ability: Sword Of Ruin
 Nature: Jolly
-- Swords Dance
+- Icicle Crash
 - Throat Chop
-- Triple Axel
+- Sacred Sword
 - Ice Shard
 
-Gengar @ Black Sludge
+Spectrier @ Choice Specs
 Level: 85
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Levitate
+Ability: Grim Neigh
 Nature: Timid
 - Shadow Ball
-- Sludge Wave
-- Energy Ball
-- Destiny Bond
+- Dark Pulse
+- Hex
+- Snarl
 
-Ursaluna @ Flame Orb
+Darkrai @ Focus Sash
 Level: 85
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk / 4 SpD
-Ability: Guts
-Nature: Adamant
-- Bulk Up
-- Facade
-- Headlong Rush
-- Crunch
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Bad Dreams
+Nature: Timid
+- Nasty Plot
+- Dark Pulse
+- Sludge Bomb
+- Hypnosis
 
 Meganium @ Rocky Helmet
 Level: 85
@@ -13084,53 +13110,53 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Full Restore / Full Restore
+Items: Full Restore / Full Restore / Full Restore
 
-Crobat @ Heavy Duty Boots
+Yveltal @ Heavy-Duty Boots
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 4 SpD / 252 Spe
-Ability: Infiltrator
-Nature: Jolly
-- Brave Bird
-- Cross Poison
-- U Turn
-- Taunt
+EVs: 4 Atk / 252 SpA / 252 Spe
+Ability: Dark Aura
+Nature: Timid
+- Oblivion Wing
+- Dark Pulse
+- Roost
+- U-turn
 
-Weavile @ Life Orb
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 4 SpD / 252 Spe
-Ability: Infiltrator
-Nature: Jolly
-- Knock Off
-- Triple Axel
-- Ice Shard
-- Low Kick
-
-Gengar @ Life Orb
+Spectrier @ Choice Scarf
 Level: 90
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 SpA / 4 SpD / 252 Spe
-Ability: Levitate
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Grim Neigh
 Nature: Timid
 - Shadow Ball
-- Sludge Wave
-- Dazzling Gleam
-- Will O Wisp
+- Dark Pulse
+- Hex
+- Snarl
 
-Ursaluna @ Flame Orb
+Chien Pao @ Focus Sash
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk / 4 SpD
-Ability: Guts
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Sword Of Ruin
+Nature: Jolly
+- Swords Dance
+- Icicle Crash
+- Sucker Punch
+- Ice Shard
+
+Hoopa Unbound @ Life Orb
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Magician
 Nature: Adamant
-- Facade
-- Headlong Rush
-- Ice Punch
-- Fire Punch
+- Hyperspace Fury
+- Gunk Shot
+- Drain Punch
+- Zen Headbutt
 
 Tyranitar @ Tyranitarite
 Level: 90
@@ -13161,42 +13187,20 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Full Restore / Full Restore
+Items: Full Restore / Full Restore / Full Restore
 
-Crobat @ Focus Sash
+Tyranitar @ Tyranitarite
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 4 SpD / 252 Spe
-Ability: Infiltrator
-Nature: Jolly
-- Tailwind
-- Taunt
-- Brave Bird
-- U Turn
-
-Weavile @ Life Orb
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 4 SpD / 252 Spe
-Ability: Infiltrator
-Nature: Jolly
-- Fake Out
-- Knock Off
-- Triple Axel
-- Ice Shard
-
-Gengar @ Choice Specs
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 SpA / 4 SpD / 252 Spe
-Ability: Levitate
-Nature: Timid
-- Shadow Ball
-- Sludge Wave
-- Focus Blast
-- Thunderbolt
+EVs: 252 HP / 252 Atk / 4 SpD
+Ability: Sand Stream
+Nature: Adamant
+- Stealth Rock
+- Stone Edge
+- Crunch
+- Earthquake
 
 Roaring Moon @ Booster Energy
 Level: 90
@@ -13209,16 +13213,38 @@ Nature: Jolly
 - Acrobatics
 - Iron Head
 
-Tyranitar @ Tyranitarite
+Yveltal @ Life Orb
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Dark Aura
+Nature: Timid
+- Dark Pulse
+- Hurricane
+- Focus Blast
+- Roost
+
+Spectrier @ Leftovers
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Grim Neigh
+Nature: Timid
+- Nasty Plot
+- Shadow Ball
+- Dark Pulse
+- Substitute
+
+Chien Pao @ Focus Sash
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk / 4 SpD
-Ability: Sand Stream
-Nature: Adamant
-- Stealth Rock
-- Stone Edge
-- Crunch
-- Earthquake
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Sword Of Ruin
+Nature: Jolly
+- Swords Dance
+- Icicle Crash
+- Throat Chop
+- Ice Shard
 
 Meganium @ Life Orb
 Level: 90
@@ -13238,12 +13264,38 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Basic Trainer
+AI: Smart Trainer / Ace Pokemon / HP Aware
 Mugshot: Dark Red
 
-Cyndaquil
+Gastly @ Eviolite
 Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Levitate
+Nature: Timid
+- Hypnosis
+- Hex
+- Night Shade
+- Curse
+
+Sneasel @ Eviolite
+Level: 15
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Inner Focus
+Nature: Jolly
+- Ice Shard
+- Quick Attack
+- Knock Off
+- Icy Wind
+
+Cyndaquil @ Oran Berry
+Level: 15
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Blaze
+Nature: Timid
+- Ember
+- Swift
+- Quick Attack
+- Flame Charge
 
 === TRAINER_RIVAL_CYNDAQUIL_2_HNS ===
 Name: {B_RIVAL_NAME}
@@ -13252,9 +13304,9 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Super Potion
+Items: Super Potion / Super Potion
 
 Pupitar @ Focus Sash
 Level: 33
@@ -13324,9 +13376,9 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Super Potion / Super Potion
+Items: Hyper Potion / Hyper Potion
 
 Pupitar @ Eviolite
 Level: 42
@@ -13401,9 +13453,9 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Full Restore / Full Restore
+Items: Full Restore / Full Restore / Full Restore
 
 Crobat @ Black Sludge
 Level: 75
@@ -13427,27 +13479,27 @@ Nature: Jolly
 - Ice Shard
 - Low Kick
 
-Alakazam @ Life Orb
+Darkrai @ Choice Specs
 Level: 75
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Magic Guard
+Ability: Bad Dreams
+Nature: Timid
+- Dark Pulse
+- Sludge Bomb
+- Focus Blast
+- Ice Beam
+
+Spectrier @ Life Orb
+Level: 75
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Grim Neigh
 Nature: Timid
 - Nasty Plot
-- Psychic
 - Shadow Ball
-- Dazzling Gleam
-
-Gengar @ Choice Specs
-Level: 75
-IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Levitate
-Nature: Timid
-- Shadow Ball
-- Sludge Wave
-- Energy Ball
-- Thunderbolt
+- Dark Pulse
+- Will-O-Wisp
 
 Tyranitar @ Tyranitarite
 Level: 75
@@ -13478,9 +13530,9 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Full Restore / Full Restore
+Items: Full Restore / Full Restore / Full Restore
 
 Tyranitar @ Tyranitarite
 Level: 85
@@ -13504,38 +13556,38 @@ Nature: Jolly
 - U Turn
 - Roost
 
-Weavile @ Life Orb
+Chien Pao @ Choice Scarf
 Level: 85
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Infiltrator
+Ability: Sword Of Ruin
 Nature: Jolly
-- Swords Dance
+- Icicle Crash
 - Throat Chop
-- Triple Axel
+- Sacred Sword
 - Ice Shard
 
-Gengar @ Black Sludge
+Spectrier @ Choice Specs
 Level: 85
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Levitate
+Ability: Grim Neigh
 Nature: Timid
 - Shadow Ball
-- Sludge Wave
-- Energy Ball
-- Destiny Bond
+- Dark Pulse
+- Hex
+- Snarl
 
-Ursaluna @ Flame Orb
+Darkrai @ Focus Sash
 Level: 85
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk / 4 SpD
-Ability: Guts
-Nature: Adamant
-- Bulk Up
-- Facade
-- Headlong Rush
-- Crunch
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Bad Dreams
+Nature: Timid
+- Nasty Plot
+- Dark Pulse
+- Sludge Bomb
+- Hypnosis
 
 Typhlosion @ Choice Specs
 Level: 85
@@ -13555,53 +13607,53 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Full Restore / Full Restore
+Items: Full Restore / Full Restore / Full Restore
 
-Crobat @ Heavy Duty Boots
+Yveltal @ Heavy-Duty Boots
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 4 SpD / 252 Spe
-Ability: Infiltrator
-Nature: Jolly
-- Brave Bird
-- Cross Poison
-- U Turn
-- Taunt
+EVs: 4 Atk / 252 SpA / 252 Spe
+Ability: Dark Aura
+Nature: Timid
+- Oblivion Wing
+- Dark Pulse
+- Roost
+- U-turn
 
-Weavile @ Life Orb
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 4 SpD / 252 Spe
-Ability: Infiltrator
-Nature: Jolly
-- Knock Off
-- Triple Axel
-- Ice Shard
-- Low Kick
-
-Gengar @ Life Orb
+Spectrier @ Choice Scarf
 Level: 90
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 SpA / 4 SpD / 252 Spe
-Ability: Levitate
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Grim Neigh
 Nature: Timid
 - Shadow Ball
-- Sludge Wave
-- Dazzling Gleam
-- Will O Wisp
+- Dark Pulse
+- Hex
+- Snarl
 
-Ursaluna @ Flame Orb
+Chien Pao @ Focus Sash
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk / 4 SpD
-Ability: Guts
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Sword Of Ruin
+Nature: Jolly
+- Swords Dance
+- Icicle Crash
+- Sucker Punch
+- Ice Shard
+
+Hoopa Unbound @ Life Orb
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Magician
 Nature: Adamant
-- Facade
-- Headlong Rush
-- Ice Punch
-- Fire Punch
+- Hyperspace Fury
+- Gunk Shot
+- Drain Punch
+- Zen Headbutt
 
 Tyranitar @ Tyranitarite
 Level: 90
@@ -13632,42 +13684,20 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Full Restore / Full Restore
+Items: Full Restore / Full Restore / Full Restore
 
-Crobat @ Focus Sash
+Tyranitar @ Tyranitarite
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 4 SpD / 252 Spe
-Ability: Infiltrator
-Nature: Jolly
-- Tailwind
-- Taunt
-- Brave Bird
-- U Turn
-
-Weavile @ Life Orb
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 4 SpD / 252 Spe
-Ability: Infiltrator
-Nature: Jolly
-- Fake Out
-- Knock Off
-- Triple Axel
-- Ice Shard
-
-Gengar @ Choice Specs
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 SpA / 4 SpD / 252 Spe
-Ability: Levitate
-Nature: Timid
-- Shadow Ball
-- Sludge Wave
-- Focus Blast
-- Thunderbolt
+EVs: 252 HP / 252 Atk / 4 SpD
+Ability: Sand Stream
+Nature: Adamant
+- Stealth Rock
+- Stone Edge
+- Crunch
+- Earthquake
 
 Roaring Moon @ Booster Energy
 Level: 90
@@ -13680,16 +13710,38 @@ Nature: Jolly
 - Acrobatics
 - Iron Head
 
-Tyranitar @ Tyranitarite
+Yveltal @ Life Orb
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Dark Aura
+Nature: Timid
+- Dark Pulse
+- Hurricane
+- Focus Blast
+- Roost
+
+Spectrier @ Leftovers
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Grim Neigh
+Nature: Timid
+- Nasty Plot
+- Shadow Ball
+- Dark Pulse
+- Substitute
+
+Chien Pao @ Focus Sash
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk / 4 SpD
-Ability: Sand Stream
-Nature: Adamant
-- Stealth Rock
-- Stone Edge
-- Crunch
-- Earthquake
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Sword Of Ruin
+Nature: Jolly
+- Swords Dance
+- Icicle Crash
+- Throat Chop
+- Ice Shard
 
 Typhlosion @ Choice Scarf
 Level: 90
@@ -13709,12 +13761,38 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Basic Trainer
+AI: Smart Trainer / Ace Pokemon / HP Aware
 Mugshot: Dark Red
 
-Totodile
+Gastly @ Eviolite
 Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Levitate
+Nature: Timid
+- Hypnosis
+- Hex
+- Night Shade
+- Curse
+
+Sneasel @ Eviolite
+Level: 15
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Inner Focus
+Nature: Jolly
+- Ice Shard
+- Quick Attack
+- Knock Off
+- Icy Wind
+
+Totodile @ Oran Berry
+Level: 15
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Sheer Force
+Nature: Adamant
+- Aqua Jet
+- Bite
+- Ice Fang
+- Water Gun
 
 === TRAINER_RIVAL_TOTODILE_2_HNS ===
 Name: {B_RIVAL_NAME}
@@ -13723,9 +13801,9 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Super Potion
+Items: Super Potion / Super Potion
 
 Pupitar @ Focus Sash
 Level: 33
@@ -13795,9 +13873,9 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Super Potion / Super Potion
+Items: Hyper Potion / Hyper Potion
 
 Pupitar @ Eviolite
 Level: 42
@@ -13872,9 +13950,9 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Full Restore / Full Restore
+Items: Full Restore / Full Restore / Full Restore
 
 Crobat @ Black Sludge
 Level: 75
@@ -13898,27 +13976,27 @@ Nature: Jolly
 - Ice Shard
 - Low Kick
 
-Alakazam @ Life Orb
+Darkrai @ Choice Specs
 Level: 75
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Magic Guard
+Ability: Bad Dreams
+Nature: Timid
+- Dark Pulse
+- Sludge Bomb
+- Focus Blast
+- Ice Beam
+
+Spectrier @ Life Orb
+Level: 75
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Grim Neigh
 Nature: Timid
 - Nasty Plot
-- Psychic
 - Shadow Ball
-- Dazzling Gleam
-
-Gengar @ Choice Specs
-Level: 75
-IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Levitate
-Nature: Timid
-- Shadow Ball
-- Sludge Wave
-- Energy Ball
-- Thunderbolt
+- Dark Pulse
+- Will-O-Wisp
 
 Tyranitar @ Tyranitarite
 Level: 75
@@ -13949,9 +14027,9 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Full Restore / Full Restore
+Items: Full Restore / Full Restore / Full Restore
 
 Tyranitar @ Tyranitarite
 Level: 85
@@ -13975,38 +14053,38 @@ Nature: Jolly
 - U Turn
 - Roost
 
-Weavile @ Life Orb
+Chien Pao @ Choice Scarf
 Level: 85
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 252 Spe
-Ability: Infiltrator
+Ability: Sword Of Ruin
 Nature: Jolly
-- Swords Dance
+- Icicle Crash
 - Throat Chop
-- Triple Axel
+- Sacred Sword
 - Ice Shard
 
-Gengar @ Black Sludge
+Spectrier @ Choice Specs
 Level: 85
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 SpA / 252 Spe
-Ability: Levitate
+Ability: Grim Neigh
 Nature: Timid
 - Shadow Ball
-- Sludge Wave
-- Energy Ball
-- Destiny Bond
+- Dark Pulse
+- Hex
+- Snarl
 
-Ursaluna @ Flame Orb
+Darkrai @ Focus Sash
 Level: 85
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk / 4 SpD
-Ability: Guts
-Nature: Adamant
-- Bulk Up
-- Facade
-- Headlong Rush
-- Crunch
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Bad Dreams
+Nature: Timid
+- Nasty Plot
+- Dark Pulse
+- Sludge Bomb
+- Hypnosis
 
 Feraligatr @ Mystic Water
 Level: 85
@@ -14026,53 +14104,53 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Full Restore / Full Restore
+Items: Full Restore / Full Restore / Full Restore
 
-Crobat @ Heavy Duty Boots
+Yveltal @ Heavy-Duty Boots
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 4 SpD / 252 Spe
-Ability: Infiltrator
-Nature: Jolly
-- Brave Bird
-- Cross Poison
-- U Turn
-- Taunt
+EVs: 4 Atk / 252 SpA / 252 Spe
+Ability: Dark Aura
+Nature: Timid
+- Oblivion Wing
+- Dark Pulse
+- Roost
+- U-turn
 
-Weavile @ Life Orb
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 4 SpD / 252 Spe
-Ability: Infiltrator
-Nature: Jolly
-- Knock Off
-- Triple Axel
-- Ice Shard
-- Low Kick
-
-Gengar @ Life Orb
+Spectrier @ Choice Scarf
 Level: 90
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 SpA / 4 SpD / 252 Spe
-Ability: Levitate
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Grim Neigh
 Nature: Timid
 - Shadow Ball
-- Sludge Wave
-- Dazzling Gleam
-- Will O Wisp
+- Dark Pulse
+- Hex
+- Snarl
 
-Ursaluna @ Flame Orb
+Chien Pao @ Focus Sash
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk / 4 SpD
-Ability: Guts
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Sword Of Ruin
+Nature: Jolly
+- Swords Dance
+- Icicle Crash
+- Sucker Punch
+- Ice Shard
+
+Hoopa Unbound @ Life Orb
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Magician
 Nature: Adamant
-- Facade
-- Headlong Rush
-- Ice Punch
-- Fire Punch
+- Hyperspace Fury
+- Gunk Shot
+- Drain Punch
+- Zen Headbutt
 
 Tyranitar @ Tyranitarite
 Level: 90
@@ -14103,42 +14181,20 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Smart Trainer / Ace Pokemon / HP Aware
+AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Mugshot: Dark Red
-Items: Full Restore / Full Restore
+Items: Full Restore / Full Restore / Full Restore
 
-Crobat @ Focus Sash
+Tyranitar @ Tyranitarite
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 4 SpD / 252 Spe
-Ability: Infiltrator
-Nature: Jolly
-- Tailwind
-- Taunt
-- Brave Bird
-- U Turn
-
-Weavile @ Life Orb
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 4 SpD / 252 Spe
-Ability: Infiltrator
-Nature: Jolly
-- Fake Out
-- Knock Off
-- Triple Axel
-- Ice Shard
-
-Gengar @ Choice Specs
-Level: 90
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 SpA / 4 SpD / 252 Spe
-Ability: Levitate
-Nature: Timid
-- Shadow Ball
-- Sludge Wave
-- Focus Blast
-- Thunderbolt
+EVs: 252 HP / 252 Atk / 4 SpD
+Ability: Sand Stream
+Nature: Adamant
+- Stealth Rock
+- Stone Edge
+- Crunch
+- Earthquake
 
 Roaring Moon @ Booster Energy
 Level: 90
@@ -14151,16 +14207,38 @@ Nature: Jolly
 - Acrobatics
 - Iron Head
 
-Tyranitar @ Tyranitarite
+Yveltal @ Life Orb
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Dark Aura
+Nature: Timid
+- Dark Pulse
+- Hurricane
+- Focus Blast
+- Roost
+
+Spectrier @ Leftovers
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Grim Neigh
+Nature: Timid
+- Nasty Plot
+- Shadow Ball
+- Dark Pulse
+- Substitute
+
+Chien Pao @ Focus Sash
 Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk / 4 SpD
-Ability: Sand Stream
-Nature: Adamant
-- Stealth Rock
-- Stone Edge
-- Crunch
-- Earthquake
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Sword Of Ruin
+Nature: Jolly
+- Swords Dance
+- Icicle Crash
+- Throat Chop
+- Ice Shard
 
 Feraligatr @ Life Orb
 Level: 90
@@ -14182,17 +14260,18 @@ Music: Hg Champion
 Double Battle: No
 AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Items: Full Restore / Full Restore / Full Restore / Full Restore
+Starting Status: Psychic Terrain / Tailwind Opponent
 
 Pikachu @ Light Ball
 Level: 100
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 4 SpA / 252 Spe
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
 Ability: Lightning Rod
-Nature: Hasty
-- Volt Tackle
+Nature: Timid
+- Thunderbolt
 - Surf
+- Grass Knot
 - Volt Switch
-- Fake Out
 
 Espeon @ Life Orb
 Level: 100
@@ -14216,16 +14295,16 @@ Nature: Careful
 - Earthquake
 - Rest
 
-Venusaur @ Life Orb
+Venusaur @ Black Sludge
 Level: 100
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 SpA / 252 Spe
+EVs: 252 HP / 252 Def / 4 SpD
 Ability: Overgrow
-Nature: Modest
+Nature: Bold
 - Sleep Powder
 - Giga Drain
 - Sludge Bomb
-- Weather Ball
+- Synthesis
 
 Blastoise @ White Herb
 Level: 100
@@ -20068,64 +20147,64 @@ AI: Smart Trainer / Ace Pokemon / HP Aware
 Mugshot: Pink
 Items: Full Restore / Full Restore / Full Restore
 
-Uxie @ Light Clay
+Deoxys Speed @ Focus Sash
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Pressure
+Nature: Hasty
+- Stealth Rock
+- Psycho Boost
+- Knock Off
+- Extreme Speed
+
+Azelf @ Life Orb
 Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Ability: Levitate
-Nature: Impish
-- Reflect
-- Light Screen
-- Stealth Rock
-- U Turn
+Nature: Timid
+- Nasty Plot
+- Psychic
+- Flamethrower
+- U-turn
 
-Espathra @ Leftovers
+Lugia @ Leftovers
 Level: 100
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Speed Boost
+Ability: Multiscale
 Nature: Timid
+- Aeroblast
+- Psychic
 - Calm Mind
-- Stored Power
-- Dazzling Gleam
 - Roost
 
-Reuniclus @ Life Orb
+Necrozma @ Weakness Policy
 Level: 100
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Magic Guard
+Ability: Prism Armor
 Nature: Modest
-- Psyshock
-- Focus Blast
-- Shadow Ball
-- Recover
+- Photon Geyser
+- Earth Power
+- Calm Mind
+- Moonlight
 
-Iron Leaves @ Choice Band
-Level: 100
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Sharpness
-Nature: Jolly
-- Psyblade
-- Leaf Blade
-- Sacred Sword
-- X Scissor
-
-Gallade @ Life Orb
-Level: 100
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Sharpness
-Nature: Jolly
-- Sacred Sword
-- Psycho Cut
-- Night Slash
-- Shadow Sneak
-
-Latias @ Latiasite
+Lunala @ Power Herb
 Level: 100
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Levitate
+Ability: Shadow Shield
 Nature: Timid
-- Calm Mind
-- Mist Ball
-- Dragon Pulse
+- Meteor Beam
+- Moongeist Beam
+- Moonblast
+- Roost
+
+Mewtwo @ Mewtwonite Y
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Pressure
+Nature: Timid
+- Psystrike
+- Aura Sphere
+- Fire Blast
 - Recover
 
 === TRAINER_KOGA_POSTOBC_HNS ===
@@ -20139,6 +20218,36 @@ AI: Smart Trainer / Ace Pokemon / HP Aware
 Mugshot: Purple
 Items: Full Restore / Full Restore / Full Restore
 
+Nihilego @ Power Herb
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Beast Boost
+Nature: Timid
+- Meteor Beam
+- Sludge Wave
+- Power Gem
+- Toxic Spikes
+
+Eternatus @ Leftovers
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Pressure
+Nature: Modest
+- Dynamax Cannon
+- Sludge Wave
+- Flamethrower
+- Recover
+
+Arceus Poison @ Toxic Plate
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Multitype
+Nature: Timid
+- Calm Mind
+- Sludge Bomb
+- Earth Power
+- Recover
+
 Munkidori @ Focus Sash
 Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -20146,58 +20255,28 @@ Ability: Toxic Chain
 Nature: Timid
 - Fake Out
 - Sludge Bomb
-- Psyshock
-- U Turn
+- Psychic
+- U-turn
 
-Crobat @ Heavy Duty Boots
-Level: 100
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Infiltrator
-Nature: Jolly
-- Brave Bird
-- U Turn
-- Taunt
-- Roost
-
-Okidogi @ Leftovers
+Fezandipiti @ Heavy-Duty Boots
 Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Ability: Toxic Chain
-Nature: Careful
-- Bulk Up
-- Drain Punch
-- Gunk Shot
-- Knock Off
-
-Drapion @ Scope Lens
-Level: 100
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Sniper
 Nature: Jolly
-- Swords Dance
-- Night Slash
-- Cross Poison
-- Earthquake
-
-Fezandipiti @ Heavy Duty Boots
-Level: 100
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Toxic Chain
-Nature: Careful
 - Play Rough
 - Gunk Shot
-- U Turn
 - Roost
+- U-turn
 
-Beedrill @ Beedrillite
+Pecharunt @ Leftovers
 Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Sniper
-Nature: Jolly
-- Swords Dance
-- Poison Jab
-- Drill Run
-- Knock Off
+Ability: Poison Puppeteer
+Nature: Bold
+- Malignant Chain
+- Shadow Ball
+- Parting Shot
+- Recover
 
 === TRAINER_BRUNO_POSTOBC_HNS ===
 Name: BRUNO
@@ -20210,65 +20289,65 @@ AI: Smart Trainer / Ace Pokemon / HP Aware
 Mugshot: Orange
 Items: Full Restore / Full Restore / Full Restore
 
-Great Tusk @ Booster Energy
+Terrakion @ Focus Sash
 Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Protosynthesis
+Ability: Justified
 Nature: Jolly
 - Stealth Rock
-- Rapid Spin
-- Headlong Rush
 - Close Combat
+- Stone Edge
+- Quick Attack
 
 Buzzwole @ Leftovers
 Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Ability: Beast Boost
-Nature: Careful
+Nature: Impish
 - Bulk Up
 - Drain Punch
 - Leech Life
 - Ice Punch
 
-Machamp @ Choice Band
+Koraidon @ Choice Scarf
 Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: No Guard
-Nature: Adamant
-- Close Combat
-- Stone Edge
-- Knock Off
-- Bullet Punch
-
-Lucario @ Choice Specs
-Level: 100
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Inner Focus
-Nature: Timid
-- Dark Pulse
-- Aura Sphere
-- Flash Cannon
-- Vacuum Wave
-
-Flamigo @ Life Orb
-Level: 100
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Scrappy
+Ability: Orichalcum Pulse
 Nature: Jolly
-- Brave Bird
-- Close Combat
-- U Turn
-- Roost
+- Collision Course
+- Flare Blitz
+- Outrage
+- U-turn
 
-Medicham @ Medichamite
+Urshifu Single Strike @ Choice Band
 Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Huge Power
+Ability: Unseen Fist
 Nature: Jolly
-- High Jump Kick
-- Zen Headbutt
-- Ice Punch
-- Bullet Punch
+- Wicked Blow
+- Close Combat
+- Sucker Punch
+- U-turn
+
+Pheromosa @ Life Orb
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Beast Boost
+Nature: Jolly
+- Close Combat
+- Lunge
+- Ice Beam
+- Poison Jab
+
+Zamazenta Crowned @ Rusted Shield
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Dauntless Shield
+Nature: Jolly
+- Iron Head
+- Close Combat
+- Crunch
+- Howl
 
 === TRAINER_KAREN_POSTOBC_HNS ===
 Name: KAREN
@@ -20288,58 +20367,58 @@ Ability: Vessel Of Ruin
 Nature: Careful
 - Stealth Rock
 - Ruination
-- Earthquake
 - Heavy Slam
+- Whirlwind
 
-Chien Pao @ Life Orb
+Yveltal @ Choice Specs
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Dark Aura
+Nature: Timid
+- Dark Pulse
+- Oblivion Wing
+- Focus Blast
+- U-turn
+
+Chien Pao @ Choice Band
 Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Ability: Sword Of Ruin
 Nature: Jolly
-- Swords Dance
 - Icicle Crash
+- Throat Chop
 - Sucker Punch
 - Sacred Sword
 
-Meowscarada @ Choice Band
+Iron Jugulis @ Booster Energy
 Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Protean
-Nature: Jolly
-- Flower Trick
-- Knock Off
-- Play Rough
-- U Turn
-
-Incineroar @ Heavy Duty Boots
-Level: 100
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Intimidate
-Nature: Careful
-- Fake Out
-- Knock Off
-- Flare Blitz
-- Parting Shot
-
-Moltres Galar @ Heavy Duty Boots
-Level: 100
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Berserk
+Ability: Quark Drive
 Nature: Timid
-- Nasty Plot
-- Fiery Wrath
-- Air Slash
-- Agility
+- Hurricane
+- Dark Pulse
+- Earth Power
+- U-turn
 
-Tyranitar @ Tyranitarite
+Darkrai @ Choice Scarf
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Bad Dreams
+Nature: Timid
+- Dark Pulse
+- Sludge Bomb
+- Focus Blast
+- Ice Beam
+
+Roaring Moon @ Life Orb
 Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Sand Stream
+Ability: Protosynthesis
 Nature: Jolly
 - Dragon Dance
-- Stone Edge
 - Knock Off
-- Earthquake
+- Acrobatics
+- Iron Head
 
 === TRAINER_LANCE_POSTOBC_HNS ===
 Name: LANCE
@@ -20352,65 +20431,65 @@ AI: Smart Trainer / Ace Pokemon / HP Aware
 Items: Full Restore / Full Restore / Full Restore
 Mugshot: Blue
 
-Archaludon @ Custap Berry
+Dialga Origin @ Adamant Crystal
 Level: 100
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Sturdy
+Ability: Pressure
 Nature: Modest
 - Stealth Rock
 - Draco Meteor
 - Flash Cannon
-- Thunderbolt
+- Fire Blast
 
-Baxcalibur @ Choice Band
+Palkia Origin @ Lustrous Globe
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Pressure
+Nature: Modest
+- Spacial Rend
+- Hydro Pump
+- Thunder
+- Fire Blast
+
+Giratina Origin @ Griseous Core
 Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Thermal Exchange
-Nature: Jolly
-- Glaive Rush
-- Icicle Crash
-- Earthquake
-- Ice Shard
-
-Walking Wake @ Booster Energy
-Level: 100
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Protosynthesis
+Ability: Levitate
 Nature: Timid
-- Surf
+- Shadow Force
 - Draco Meteor
-- Flamethrower
-- Flip Turn
+- Will-O-Wisp
+- Defog
 
-Dragonite @ Heavy-Duty Boots
+Rayquaza @ Choice Band
 Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Multiscale
+Ability: Air Lock
 Nature: Adamant
+- Outrage
 - Extreme Speed
-- Dual Wingbeat
 - Earthquake
-- Roost
+- Dragon Claw
 
-Noivern @ Choice Specs
+Zygarde 50 @ Leftovers
 Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Infiltrator
+Ability: Aura Break
+Nature: Adamant
+- Dragon Dance
+- Thousand Arrows
+- Outrage
+- Substitute
+
+Latias @ Latiasite
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Levitate
 Nature: Timid
 - Draco Meteor
-- Air Slash
-- Flamethrower
-- U-turn
-
-Charizard @ Charizardite X
-Level: 100
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Blaze
-Nature: Jolly
-- Dragon Dance
-- Flare Blitz
-- Dragon Claw
-- Thunder Punch
+- Psyshock
+- Calm Mind
+- Recover
 
 === TRAINER_RED_POSTOBC_HNS ===
 Name: RED
@@ -20421,17 +20500,18 @@ Music: Hg Champion
 Double Battle: No
 AI: Smart Trainer / Prediction / Ace Pokemon / HP Aware
 Items: Full Restore / Full Restore / Full Restore / Full Restore
+Starting Status: Psychic Terrain / Tailwind Opponent
 
 Pikachu @ Light Ball
 Level: 100
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 4 SpA / 252 Spe
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
 Ability: Lightning Rod
-Nature: Hasty
-- Volt Tackle
+Nature: Timid
+- Thunderbolt
 - Surf
+- Grass Knot
 - Volt Switch
-- Fake Out
 
 Espeon @ Life Orb
 Level: 100
@@ -20455,12 +20535,12 @@ Nature: Careful
 - Earthquake
 - Rest
 
-Venusaur @ Life Orb
+Venusaur @ Black Sludge
 Level: 100
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 SpA / 252 Spe
+EVs: 252 HP / 252 Def / 4 SpD
 Ability: Overgrow
-Nature: Modest
+Nature: Bold
 - Sleep Powder
 - Giga Drain
 - Sludge Bomb

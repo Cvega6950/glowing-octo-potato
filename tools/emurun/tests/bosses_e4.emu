@@ -1,105 +1,112 @@
-# Crystal Imperium play test for the Elite Four and Lance (tools/crystal_imperium/boss_teams.py),
-# at the cap of 85 (56 before 0.8.0), where every one of their Pokemon is since 0.7.0. The player's sixes hold items
-# from the first eight care packages (DECISIONS.md D16), as a player would by then. Koga faces the
-# prepared six of bosses_m3 with a game plan (Electric and Rock for Crobat, Ground for Toxapex and Muk,
-# Dark and Ground for Munkidori; naively it lost all 6 against the trainer standard's Koga). Will, Bruno,
-# Karen and Lance face sixes built for them, played with a game plan like a player's: for each of
-# the boss's Pokemon some of the six have a move to use against it, and if the Pokemon that is out
-# has none, the first of them that can still fight is switched in (autobattle in emu.py); no Choice
-# items, since a plan changes moves. Each boss must be beaten at least once, and every Mega
-# Evolution happens. The tries per boss match the win rates measured when the teams were built
-# (Lance, beaten about one try in five, gets 24), so a pass or a fail is not luck. With the items
-# (0.7.0) Will was beaten 9 and 7 times in 16 (mGBA, VBA-M), Bruno 10 and 9, Lance 9 in 24 on
-# VBA-M; Karen, 1 of 8 on VBA-M without items, and Bruno, 2 and 1 of 6 in one regression run,
-# got 12 tries, which Bruno keeps. The trainer standard's Karen (Darkrai, Mega Houndoom) was beaten
-# 3 and 4 times in 12 (mGBA, VBA-M), so she gets 18.
+# Crystal Imperium play test for the Elite Four and Lance (tools/crystal_imperium/boss_teams.py), at the cap of 85,
+# where every one of their Pokemon is since 0.7.0. Since 0.22.0 (DECISIONS.md D68) each of the four has three
+# legendaries and Lance four, box legendaries among them, so the sixes built for them are a prepared player's at 85
+# with legendaries of their own (the player can catch them by then): each six has, for every one of the boss's
+# Pokemon, some Pokemon with a move for it, played with a game plan (autobattle in emu.py: if the Pokemon that is out
+# has no move for the boss's, the first of the others that has one and can still fight is switched in); no Choice
+# items, since a plan changes moves; one Mega Stone, as a player has one Mega a battle. Each boss must be beaten at
+# least once, and every boss Mega Evolution happens. The tries per boss are 0.21's (8, 8, 12, 18, 24).
 !new_game()
 !battle_style_set()
 savestate base.ss
-!prepared_team(85, items=True)
-savestate prep85.ss
 
+# Koga: Ground and Psychic for his Poison types, Fire for Mega Beedrill (Groudon, Mega Mewtwo Y, Landorus,
+# Garchomp, Latios, Heatran)
+loadstate base.ss
+!give_mon_complex("SPECIES_GROUDON", 85, "NATURE_ADAMANT", 0, ["MOVE_EARTHQUAKE", "MOVE_STONE_EDGE", "MOVE_FIRE_PUNCH", "MOVE_SWORDS_DANCE"])
+!give_mon_complex("SPECIES_MEWTWO", 85, "NATURE_TIMID", 0, ["MOVE_PSYSTRIKE", "MOVE_ICE_BEAM", "MOVE_FIRE_BLAST", "MOVE_CALM_MIND"])
+!give_mon_complex("SPECIES_LANDORUS_THERIAN", 85, "NATURE_JOLLY", 0, ["MOVE_EARTHQUAKE", "MOVE_STONE_EDGE", "MOVE_U_TURN", "MOVE_SWORDS_DANCE"])
+!give_mon_complex("SPECIES_GARCHOMP", 85, "NATURE_JOLLY", 0, ["MOVE_EARTHQUAKE", "MOVE_DRAGON_CLAW", "MOVE_FIRE_FANG", "MOVE_SWORDS_DANCE"])
+!give_mon_complex("SPECIES_LATIOS", 85, "NATURE_TIMID", 0, ["MOVE_PSYCHIC", "MOVE_DRACO_METEOR", "MOVE_ICE_BEAM", "MOVE_RECOVER"])
+!give_mon_complex("SPECIES_HEATRAN", 85, "NATURE_MODEST", 0, ["MOVE_FLAMETHROWER", "MOVE_EARTH_POWER", "MOVE_FLASH_CANNON", "MOVE_STEALTH_ROCK"])
+!hold_item("ITEM_LIFE_ORB", 0)
+!hold_item("ITEM_MEWTWONITE_Y", 1)
+!hold_item("ITEM_LEFTOVERS", 2)
+!hold_item("ITEM_FOCUS_SASH", 3)
+!hold_item("ITEM_LIFE_ORB", 4)
+!hold_item("ITEM_LEFTOVERS", 5)
+savestate koga85.ss
 seenreset
-!sample_battle("TRAINER_KOGA_1_HNS", "0,0,1,0,0,0", 8, 1, 8, "prep85.ss", plan={"SPECIES_CROBAT": [(5, 0), (0, 1), (2, 1)], "SPECIES_TOXAPEX": [(3, 0), (5, 0), (2, 1)], "SPECIES_MUK_ALOLA": [(3, 0), (0, 2), (1, 2)], "SPECIES_VENOMOTH": [(0, 1), (4, 0), (2, 1), (5, 3)], "SPECIES_MUNKIDORI": [(0, 0), (3, 0)], "SPECIES_BEEDRILL": [(0, 1), (4, 0), (2, 1)], "SPECIES_BEEDRILL_MEGA": [(0, 1), (4, 0), (2, 1)]})
+!sample_battle("TRAINER_KOGA_1_HNS", "0,0m,0,0,0,0", 8, 1, 8, "koga85.ss", plan={'SPECIES_TOXAPEX': [(1, 0), (0, 0), (2, 0)], 'SPECIES_PECHARUNT': [(0, 0), (2, 0), (1, 0)], 'SPECIES_NAGANADEL': [(1, 1), (3, 1), (4, 1), (0, 0)], 'SPECIES_MUK_ALOLA': [(0, 0), (2, 0), (3, 0)], 'SPECIES_ETERNATUS': [(0, 0), (1, 0), (4, 0), (3, 0)], 'SPECIES_BEEDRILL': [(5, 0), (1, 0), (0, 1)], 'SPECIES_BEEDRILL_MEGA': [(5, 0), (1, 0), (0, 1)]}, max_frames=90000)
 !expect_const_seen("SPECIES_BEEDRILL_MEGA", "koga_mega_beedrill")
 
-# Will (a Trick Room team since the trainer standard): Dark and Ghost attackers, Fire for Bronzong and
-# Exeggutor, Electric for Slowbro
-# (Assault Vest Tyranitar, Life Orb Houndoom and Metagross, Expert Belt Ampharos, Focus Sash
-# Weavile, Spell Tag Gengar)
+# Will: Ghost and Dark for his Psychic types, Rock and Electric for Xatu (Kingambit, Spectrier, Mega Tyranitar,
+# Yveltal, Zapdos, Gengar)
 loadstate base.ss
+!give_mon_complex("SPECIES_KINGAMBIT", 85, "NATURE_ADAMANT", 0, ["MOVE_KOWTOW_CLEAVE", "MOVE_IRON_HEAD", "MOVE_SUCKER_PUNCH", "MOVE_SWORDS_DANCE"])
+!give_mon_complex("SPECIES_SPECTRIER", 85, "NATURE_TIMID", 0, ["MOVE_SHADOW_BALL", "MOVE_DARK_PULSE", "MOVE_NASTY_PLOT", "MOVE_WILL_O_WISP"])
 !give_mon_complex("SPECIES_TYRANITAR", 85, "NATURE_ADAMANT", 0, ["MOVE_CRUNCH", "MOVE_STONE_EDGE", "MOVE_EARTHQUAKE", "MOVE_DRAGON_DANCE"])
-!give_mon_complex("SPECIES_HOUNDOOM", 85, "NATURE_TIMID", 1, ["MOVE_DARK_PULSE", "MOVE_FLAMETHROWER", "MOVE_SLUDGE_BOMB", "MOVE_NASTY_PLOT"])
-!give_mon_complex("SPECIES_AMPHAROS", 85, "NATURE_MODEST", 0, ["MOVE_THUNDERBOLT", "MOVE_DRAGON_PULSE", "MOVE_FOCUS_BLAST", "MOVE_POWER_GEM"])
-!give_mon_complex("SPECIES_METAGROSS", 85, "NATURE_ADAMANT", 0, ["MOVE_METEOR_MASH", "MOVE_ZEN_HEADBUTT", "MOVE_BULLET_PUNCH", "MOVE_EARTHQUAKE"])
-!give_mon_complex("SPECIES_WEAVILE", 85, "NATURE_JOLLY", 0, ["MOVE_KNOCK_OFF", "MOVE_TRIPLE_AXEL", "MOVE_ICE_SHARD", "MOVE_SWORDS_DANCE"])
+!give_mon_complex("SPECIES_YVELTAL", 85, "NATURE_TIMID", 0, ["MOVE_DARK_PULSE", "MOVE_OBLIVION_WING", "MOVE_FOCUS_BLAST", "MOVE_ROOST"])
+!give_mon_complex("SPECIES_ZAPDOS", 85, "NATURE_TIMID", 0, ["MOVE_THUNDERBOLT", "MOVE_HEAT_WAVE", "MOVE_ROOST", "MOVE_VOLT_SWITCH"])
 !give_mon_complex("SPECIES_GENGAR", 85, "NATURE_TIMID", 0, ["MOVE_SHADOW_BALL", "MOVE_SLUDGE_BOMB", "MOVE_FOCUS_BLAST", "MOVE_NASTY_PLOT"])
-!hold_item("ITEM_ASSAULT_VEST", 0)
+!hold_item("ITEM_BLACK_GLASSES", 0)
 !hold_item("ITEM_LIFE_ORB", 1)
-!hold_item("ITEM_EXPERT_BELT", 2)
+!hold_item("ITEM_TYRANITARITE", 2)
 !hold_item("ITEM_LIFE_ORB", 3)
-!hold_item("ITEM_FOCUS_SASH", 4)
-!hold_item("ITEM_SPELL_TAG", 5)
+!hold_item("ITEM_LEFTOVERS", 4)
+!hold_item("ITEM_FOCUS_SASH", 5)
 savestate will85.ss
 seenreset
-!sample_battle("TRAINER_WILL_1_HNS", "0,0,0,0,0,0", 8, 1, 8, "will85.ss", plan={"SPECIES_XATU": [(0, 0), (1, 0), (4, 0), (5, 0), (2, 0)], "SPECIES_BRONZONG": [(1, 1), (5, 0), (0, 0)], "SPECIES_EXEGGUTOR": [(1, 1), (4, 1), (0, 0), (5, 1), (3, 0)], "SPECIES_CRESSELIA": [(0, 0), (4, 0), (1, 0), (5, 0), (3, 0)], "SPECIES_FARIGIRAF": [(0, 0), (1, 0), (4, 0)], "SPECIES_SLOWBRO": [(2, 0), (0, 0), (4, 0), (5, 0), (1, 0)], "SPECIES_SLOWBRO_MEGA": [(2, 0), (0, 0), (4, 0), (5, 0), (1, 0)]})
-!expect_const_seen("SPECIES_SLOWBRO_MEGA", "will_mega_slowbro")
+!sample_battle("TRAINER_WILL_1_HNS", "0,0,0m,0,0,0", 8, 1, 8, "will85.ss", plan={'SPECIES_XATU': [(2, 1), (4, 0), (0, 0)], 'SPECIES_AZELF': [(0, 0), (3, 0), (1, 1)], 'SPECIES_LUNALA': [(0, 0), (3, 0), (1, 0), (2, 0)], 'SPECIES_GALLADE': [(3, 1), (1, 0), (5, 0)], 'SPECIES_REUNICLUS': [(0, 0), (1, 0), (5, 0)], 'SPECIES_MEWTWO': [(1, 0), (5, 0), (3, 0)], 'SPECIES_MEWTWO_MEGA_Y': [(1, 0), (5, 0), (3, 0)]}, max_frames=90000)
+!expect_const_seen("SPECIES_MEWTWO_MEGA_Y", "will_mega_mewtwo_y")
 
-# Bruno: Fairy and Psychic for his Fighting-types (Mega Machamp since the trainer standard), Fire and
-# Ground for Steelix and Lucario, Water and Ground for Terrakion
+# Bruno: Flying, Psychic and Fairy for his Fighting types (Lugia, Mega Mewtwo Y, Xerneas, Togekiss, Zapdos,
+# Latios)
 loadstate base.ss
-!give_mon_complex("SPECIES_GARDEVOIR", 85, "NATURE_MODEST", 0, ["MOVE_MOONBLAST", "MOVE_PSYCHIC", "MOVE_MYSTICAL_FIRE", "MOVE_CALM_MIND"])
-!give_mon_complex("SPECIES_ARCANINE", 85, "NATURE_ADAMANT", 0, ["MOVE_FLARE_BLITZ", "MOVE_EXTREME_SPEED", "MOVE_WILD_CHARGE", "MOVE_CRUNCH"])
-!give_mon_complex("SPECIES_TOGEKISS", 85, "NATURE_MODEST", 1, ["MOVE_MOONBLAST", "MOVE_AIR_SLASH", "MOVE_AURA_SPHERE", "MOVE_NASTY_PLOT"])
-!give_mon_complex("SPECIES_ESPEON", 85, "NATURE_MODEST", 0, ["MOVE_PSYCHIC", "MOVE_DAZZLING_GLEAM", "MOVE_SHADOW_BALL", "MOVE_CALM_MIND"])
-!give_mon_complex("SPECIES_GARCHOMP", 85, "NATURE_JOLLY", 1, ["MOVE_EARTHQUAKE", "MOVE_DRAGON_CLAW", "MOVE_FIRE_FANG", "MOVE_SWORDS_DANCE"])
-!give_mon_complex("SPECIES_GYARADOS", 85, "NATURE_ADAMANT", 0, ["MOVE_WATERFALL", "MOVE_ICE_FANG", "MOVE_EARTHQUAKE", "MOVE_DRAGON_DANCE"])
-!hold_item("ITEM_LIFE_ORB", 0)
-!hold_item("ITEM_LEFTOVERS", 1)
-!hold_item("ITEM_EXPERT_BELT", 2)
-!hold_item("ITEM_LIFE_ORB", 3)
-!hold_item("ITEM_FOCUS_SASH", 4)
-!hold_item("ITEM_LEFTOVERS", 5)
-savestate bruno85.ss
-seenreset
-!sample_battle("TRAINER_BRUNO_1_HNS", "0,0,0,0,0,0", 12, 1, 12, "bruno85.ss", plan={"SPECIES_HITMONTOP": (0, 0), "SPECIES_STEELIX": (1, 0), "SPECIES_CONKELDURR": [(0, 0), (2, 1), (3, 0)], "SPECIES_LUCARIO": (4, 0), "SPECIES_TERRAKION": [(5, 0), (4, 0), (0, 1)], "SPECIES_MACHAMP": (2, 1), "SPECIES_MACHAMP_MEGA": (2, 1)})
-!expect_const_seen("SPECIES_MACHAMP_MEGA", "bruno_mega_machamp")
-
-# Karen: Fighting and Fairy for her Dark-types (Darkrai since the trainer standard), Psychic for
-# Vileplume and Gengar, Electric and Rock for Honchkrow, Ground for Houndoom (her Mega)
-loadstate base.ss
-!give_mon_complex("SPECIES_LUCARIO", 85, "NATURE_ADAMANT", 1, ["MOVE_CLOSE_COMBAT", "MOVE_EXTREME_SPEED", "MOVE_ICE_PUNCH", "MOVE_SWORDS_DANCE"])
-!give_mon_complex("SPECIES_GARCHOMP", 85, "NATURE_JOLLY", 1, ["MOVE_EARTHQUAKE", "MOVE_DRAGON_CLAW", "MOVE_FIRE_FANG", "MOVE_SWORDS_DANCE"])
-!give_mon_complex("SPECIES_GARDEVOIR", 85, "NATURE_MODEST", 0, ["MOVE_MOONBLAST", "MOVE_PSYCHIC", "MOVE_MYSTICAL_FIRE", "MOVE_CALM_MIND"])
-!give_mon_complex("SPECIES_AMPHAROS", 85, "NATURE_MODEST", 0, ["MOVE_THUNDERBOLT", "MOVE_DRAGON_PULSE", "MOVE_FOCUS_BLAST", "MOVE_POWER_GEM"])
-!give_mon_complex("SPECIES_TOGEKISS", 85, "NATURE_MODEST", 1, ["MOVE_MOONBLAST", "MOVE_AIR_SLASH", "MOVE_AURA_SPHERE", "MOVE_NASTY_PLOT"])
-!give_mon_complex("SPECIES_TYRANITAR", 85, "NATURE_ADAMANT", 0, ["MOVE_CRUNCH", "MOVE_STONE_EDGE", "MOVE_EARTHQUAKE", "MOVE_DRAGON_DANCE"])
-!hold_item("ITEM_LIFE_ORB", 0)
-!hold_item("ITEM_FOCUS_SASH", 1)
-!hold_item("ITEM_LIFE_ORB", 2)
-!hold_item("ITEM_EXPERT_BELT", 3)
-!hold_item("ITEM_LEFTOVERS", 4)
-!hold_item("ITEM_ASSAULT_VEST", 5)
-savestate karen85.ss
-seenreset
-!sample_battle("TRAINER_KAREN_1_HNS", "0,0,0,0,0,0", 18, 1, 18, "karen85.ss", plan={"SPECIES_UMBREON": [(0, 0), (4, 0), (2, 0), (3, 2)], "SPECIES_VILEPLUME": [(2, 1), (4, 1), (1, 2), (0, 2)], "SPECIES_HONCHKROW": [(3, 0), (5, 1), (2, 0), (4, 0)], "SPECIES_GENGAR": [(2, 1), (5, 0), (1, 1)], "SPECIES_DARKRAI": [(2, 0), (0, 0), (4, 0)], "SPECIES_HOUNDOOM": [(1, 0), (5, 1), (0, 0), (3, 2)], "SPECIES_HOUNDOOM_MEGA": [(1, 0), (5, 1), (0, 0), (3, 2)]})
-!expect_const_seen("SPECIES_HOUNDOOM_MEGA", "karen_mega_houndoom")
-
-# Lance: Electric for Gyarados and Aerodactyl, Rock for Charizard, Ice and Fairy for the Dragons
-loadstate base.ss
-!give_mon_complex("SPECIES_AMPHAROS", 85, "NATURE_MODEST", 0, ["MOVE_THUNDERBOLT", "MOVE_DRAGON_PULSE", "MOVE_FOCUS_BLAST", "MOVE_POWER_GEM"])
-!give_mon_complex("SPECIES_MAMOSWINE", 85, "NATURE_ADAMANT", 1, ["MOVE_ICICLE_CRASH", "MOVE_EARTHQUAKE", "MOVE_ICE_SHARD", "MOVE_STEALTH_ROCK"])
-!give_mon_complex("SPECIES_GARDEVOIR", 85, "NATURE_MODEST", 0, ["MOVE_MOONBLAST", "MOVE_PSYCHIC", "MOVE_MYSTICAL_FIRE", "MOVE_CALM_MIND"])
-!give_mon_complex("SPECIES_TOGEKISS", 85, "NATURE_MODEST", 1, ["MOVE_MOONBLAST", "MOVE_AIR_SLASH", "MOVE_AURA_SPHERE", "MOVE_NASTY_PLOT"])
-!give_mon_complex("SPECIES_TYRANITAR", 85, "NATURE_ADAMANT", 0, ["MOVE_CRUNCH", "MOVE_STONE_EDGE", "MOVE_EARTHQUAKE", "MOVE_DRAGON_DANCE"])
-!give_mon_complex("SPECIES_WEAVILE", 85, "NATURE_JOLLY", 0, ["MOVE_TRIPLE_AXEL", "MOVE_KNOCK_OFF", "MOVE_ICE_SHARD", "MOVE_SWORDS_DANCE"])
-!hold_item("ITEM_EXPERT_BELT", 0)
-!hold_item("ITEM_FOCUS_SASH", 1)
+!give_mon_complex("SPECIES_LUGIA", 85, "NATURE_BOLD", 0, ["MOVE_AEROBLAST", "MOVE_PSYCHIC", "MOVE_ROOST", "MOVE_CALM_MIND"])
+!give_mon_complex("SPECIES_MEWTWO", 85, "NATURE_TIMID", 0, ["MOVE_PSYSTRIKE", "MOVE_ICE_BEAM", "MOVE_FIRE_BLAST", "MOVE_RECOVER"])
+!give_mon_complex("SPECIES_XERNEAS", 85, "NATURE_MODEST", 0, ["MOVE_MOONBLAST", "MOVE_PSYSHOCK", "MOVE_FOCUS_BLAST", "MOVE_CALM_MIND"])
+!give_mon_complex("SPECIES_TOGEKISS", 85, "NATURE_TIMID", 1, ["MOVE_MOONBLAST", "MOVE_AIR_SLASH", "MOVE_FLAMETHROWER", "MOVE_NASTY_PLOT"])
+!give_mon_complex("SPECIES_ZAPDOS", 85, "NATURE_TIMID", 0, ["MOVE_HURRICANE", "MOVE_THUNDERBOLT", "MOVE_HEAT_WAVE", "MOVE_ROOST"])
+!give_mon_complex("SPECIES_LATIOS", 85, "NATURE_TIMID", 0, ["MOVE_PSYCHIC", "MOVE_DRACO_METEOR", "MOVE_ICE_BEAM", "MOVE_RECOVER"])
+!hold_item("ITEM_LEFTOVERS", 0)
+!hold_item("ITEM_MEWTWONITE_Y", 1)
 !hold_item("ITEM_LIFE_ORB", 2)
 !hold_item("ITEM_LEFTOVERS", 3)
-!hold_item("ITEM_ASSAULT_VEST", 4)
+!hold_item("ITEM_LIFE_ORB", 4)
 !hold_item("ITEM_FOCUS_SASH", 5)
+savestate bruno85.ss
+seenreset
+!sample_battle("TRAINER_BRUNO_1_HNS", "0,0m,0,0,0,0", 12, 1, 12, "bruno85.ss", plan={'SPECIES_TERRAKION': [(1, 0), (2, 0), (0, 1)], 'SPECIES_HITMONTOP': [(1, 0), (0, 0), (3, 1)], 'SPECIES_KORAIDON': [(2, 0), (3, 0), (5, 1)], 'SPECIES_URSHIFU_SINGLE_STRIKE': [(2, 0), (3, 0), (0, 0)], 'SPECIES_CONKELDURR': [(1, 0), (0, 0), (4, 0)], 'SPECIES_MACHAMP': [(1, 0), (0, 0), (2, 1)], 'SPECIES_MACHAMP_MEGA': [(1, 0), (0, 0), (2, 1)]}, max_frames=90000)
+!expect_const_seen("SPECIES_MACHAMP_MEGA", "bruno_mega_machamp")
+
+# Karen: Fighting and Fairy for her Dark types, Electric and Rock for Honchkrow, Water and Ground for Houndoom and
+# Ting-Lu (Kyogre, Crowned Zacian, Xerneas, Terrakion, Tapu Koko, Iron Valiant). With 0.22.0's first try (Keldeo,
+# Zacian, Mega Lucario for Kyogre, Crowned Zacian and Iron Valiant) she was beaten once in 18.
+loadstate base.ss
+!give_mon_complex("SPECIES_KYOGRE", 85, "NATURE_MODEST", 0, ["MOVE_SURF", "MOVE_ICE_BEAM", "MOVE_THUNDER", "MOVE_CALM_MIND"])
+!give_mon_complex("SPECIES_ZACIAN_CROWNED", 85, "NATURE_JOLLY", 0, ["MOVE_BEHEMOTH_BLADE", "MOVE_PLAY_ROUGH", "MOVE_CLOSE_COMBAT", "MOVE_SWORDS_DANCE"])
+!give_mon_complex("SPECIES_XERNEAS", 85, "NATURE_MODEST", 0, ["MOVE_MOONBLAST", "MOVE_FOCUS_BLAST", "MOVE_PSYSHOCK", "MOVE_CALM_MIND"])
+!give_mon_complex("SPECIES_TERRAKION", 85, "NATURE_JOLLY", 0, ["MOVE_CLOSE_COMBAT", "MOVE_STONE_EDGE", "MOVE_EARTHQUAKE", "MOVE_SWORDS_DANCE"])
+!give_mon_complex("SPECIES_TAPU_KOKO", 85, "NATURE_TIMID", 0, ["MOVE_THUNDERBOLT", "MOVE_DAZZLING_GLEAM", "MOVE_U_TURN", "MOVE_ROOST"])
+!give_mon_complex("SPECIES_IRON_VALIANT", 85, "NATURE_JOLLY", 0, ["MOVE_CLOSE_COMBAT", "MOVE_SPIRIT_BREAK", "MOVE_KNOCK_OFF", "MOVE_SWORDS_DANCE"])
+!hold_item("ITEM_LEFTOVERS", 0)
+!hold_item("ITEM_RUSTED_SWORD", 1)
+!hold_item("ITEM_LIFE_ORB", 2)
+!hold_item("ITEM_FOCUS_SASH", 3)
+!hold_item("ITEM_EXPERT_BELT", 4)
+!hold_item("ITEM_LIFE_ORB", 5)
+savestate karen85.ss
+seenreset
+!sample_battle("TRAINER_KAREN_1_HNS", "0,0,0,0,0,0", 18, 1, 18, "karen85.ss", plan={'SPECIES_TING_LU': [(0, 0), (2, 0), (5, 1)], 'SPECIES_UMBREON': [(5, 0), (3, 0), (1, 2)], 'SPECIES_CHIEN_PAO': [(3, 0), (5, 0), (1, 0)], 'SPECIES_HONCHKROW': [(4, 0), (3, 1), (0, 2)], 'SPECIES_DARKRAI': [(1, 1), (5, 1), (2, 0)], 'SPECIES_HOUNDOOM': [(0, 0), (3, 2), (3, 1)], 'SPECIES_HOUNDOOM_MEGA': [(0, 0), (3, 2), (3, 1)]}, max_frames=90000)
+!expect_const_seen("SPECIES_HOUNDOOM_MEGA", "karen_mega_houndoom")
+
+# Lance: Electric and Rock for Gyarados, Ground and Fighting for Dialga, Ice and Fairy for the Dragons (Tapu Koko,
+# Xerneas, Kyurem, Groudon, Mamoswine, Zacian)
+loadstate base.ss
+!give_mon_complex("SPECIES_TAPU_KOKO", 85, "NATURE_TIMID", 0, ["MOVE_THUNDERBOLT", "MOVE_DAZZLING_GLEAM", "MOVE_VOLT_SWITCH", "MOVE_ROOST"])
+!give_mon_complex("SPECIES_XERNEAS", 85, "NATURE_MODEST", 0, ["MOVE_MOONBLAST", "MOVE_FOCUS_BLAST", "MOVE_THUNDERBOLT", "MOVE_CALM_MIND"])
+!give_mon_complex("SPECIES_KYUREM", 85, "NATURE_MODEST", 0, ["MOVE_ICE_BEAM", "MOVE_DRACO_METEOR", "MOVE_EARTH_POWER", "MOVE_ROOST"])
+!give_mon_complex("SPECIES_GROUDON", 85, "NATURE_ADAMANT", 0, ["MOVE_EARTHQUAKE", "MOVE_STONE_EDGE", "MOVE_FIRE_PUNCH", "MOVE_SWORDS_DANCE"])
+!give_mon_complex("SPECIES_MAMOSWINE", 85, "NATURE_ADAMANT", 0, ["MOVE_ICICLE_CRASH", "MOVE_EARTHQUAKE", "MOVE_ICE_SHARD", "MOVE_KNOCK_OFF"])
+!give_mon_complex("SPECIES_ZACIAN", 85, "NATURE_JOLLY", 0, ["MOVE_PLAY_ROUGH", "MOVE_CLOSE_COMBAT", "MOVE_IRON_HEAD", "MOVE_SWORDS_DANCE"])
+!hold_item("ITEM_LIFE_ORB", 0)
+!hold_item("ITEM_LEFTOVERS", 1)
+!hold_item("ITEM_LIFE_ORB", 2)
+!hold_item("ITEM_LEFTOVERS", 3)
+!hold_item("ITEM_FOCUS_SASH", 4)
+!hold_item("ITEM_EXPERT_BELT", 5)
 savestate lance85.ss
 seenreset
-!sample_battle("TRAINER_LANCE_1_HNS", "0,0,0,0,1,0", 24, 1, 24, "lance85.ss", plan={"SPECIES_GYARADOS": [(0, 0), (2, 0), (3, 0)], "SPECIES_GYARADOS_MEGA": [(0, 0), (2, 0), (3, 0)], "SPECIES_AERODACTYL": [(4, 1), (0, 0), (1, 0), (5, 0)], "SPECIES_CHARIZARD": [(4, 1), (0, 0)], "SPECIES_RAGING_BOLT": [(2, 0), (3, 0), (1, 1), (5, 0)], "SPECIES_LATIOS": [(5, 0), (1, 0), (2, 0), (3, 0), (4, 0)], "SPECIES_DRAGONITE": [(5, 0), (1, 0), (2, 0), (3, 0), (4, 1)]})
+!sample_battle("TRAINER_LANCE_1_HNS", "0,0,0,0,0,0", 24, 1, 24, "lance85.ss", plan={'SPECIES_GYARADOS': [(0, 0), (3, 1), (1, 2)], 'SPECIES_GYARADOS_MEGA': [(0, 0), (3, 1), (1, 2)], 'SPECIES_DIALGA': [(3, 0), (5, 1), (2, 2)], 'SPECIES_RAGING_BOLT': [(3, 0), (2, 0), (1, 0)], 'SPECIES_LATIOS': [(1, 0), (5, 0), (2, 0)], 'SPECIES_ZYGARDE_50': [(2, 0), (4, 0), (1, 0)], 'SPECIES_DRAGONITE': [(4, 0), (2, 0), (5, 0)]}, max_frames=90000)
 !expect_const_seen("SPECIES_GYARADOS_MEGA", "lance_mega_gyarados")

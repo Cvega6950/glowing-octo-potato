@@ -66,7 +66,9 @@ TRAINER_WILL_POSTOBC_HNS (boss, stage K, fought at stages K to K)
 TRAINER_KOGA_2_HNS (boss, stage J, fought at stages J to K)
 TRAINER_KOGA_POSTOBC_HNS (boss, stage K, fought at stages K to K)
 TRAINER_BRUNO_2_HNS (boss, stage J, fought at stages J to K)
+  WARNING M7: Zamazenta Hero (slot 6): weak setup: Howl
 TRAINER_BRUNO_POSTOBC_HNS (boss, stage K, fought at stages K to K)
+  WARNING M7: Zamazenta Crowned (slot 6): weak setup: Howl
 TRAINER_KAREN_2_HNS (boss, stage J, fought at stages J to K)
 TRAINER_KAREN_POSTOBC_HNS (boss, stage K, fought at stages K to K)
 TRAINER_LANCE_2_HNS (boss, stage J, fought at stages J to K)

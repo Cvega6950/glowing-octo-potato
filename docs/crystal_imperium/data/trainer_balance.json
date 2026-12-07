@@ -1153,6 +1153,21 @@
    "items": "Full Restore / Full Restore",
    "mons": [
     {
+     "ability": "Justified",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Focus Sash",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 85,
+     "moves": [
+      "Stealth Rock",
+      "Close Combat",
+      "Stone Edge",
+      "Earthquake"
+     ],
+     "nature": "Jolly",
+     "species": "Terrakion"
+    },
+    {
      "ability": "Intimidate",
      "evs": "252 HP / 4 Atk / 252 Def",
      "item": "Rocky Helmet",
@@ -1168,19 +1183,34 @@
      "species": "Hitmontop"
     },
     {
-     "ability": "Sturdy",
-     "evs": "252 HP / 4 Atk / 252 Def",
-     "item": "Leftovers",
+     "ability": "Orichalcum Pulse",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Choice Band",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
-      "Stealth Rock",
-      "Heavy Slam",
-      "Earthquake",
-      "Stone Edge"
+      "Collision Course",
+      "Flare Blitz",
+      "Outrage",
+      "U-turn"
      ],
-     "nature": "Impish",
-     "species": "Steelix"
+     "nature": "Jolly",
+     "species": "Koraidon"
+    },
+    {
+     "ability": "Unseen Fist",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Choice Scarf",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 85,
+     "moves": [
+      "Wicked Blow",
+      "Close Combat",
+      "Sucker Punch",
+      "U-turn"
+     ],
+     "nature": "Jolly",
+     "species": "Urshifu Single Strike"
     },
     {
      "ability": "Guts",
@@ -1189,43 +1219,13 @@
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
-      "Facade",
+      "Bulk Up",
       "Drain Punch",
       "Mach Punch",
-      "Ice Punch"
+      "Facade"
      ],
      "nature": "Adamant",
      "species": "Conkeldurr"
-    },
-    {
-     "ability": "Justified",
-     "evs": "4 HP / 252 Atk / 252 Spe",
-     "item": "Life Orb",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 85,
-     "moves": [
-      "Swords Dance",
-      "Close Combat",
-      "Meteor Mash",
-      "Bullet Punch"
-     ],
-     "nature": "Jolly",
-     "species": "Lucario"
-    },
-    {
-     "ability": "Justified",
-     "evs": "4 HP / 252 Atk / 252 Spe",
-     "item": "Choice Scarf",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 85,
-     "moves": [
-      "Close Combat",
-      "Stone Edge",
-      "Earthquake",
-      "Iron Head"
-     ],
-     "nature": "Jolly",
-     "species": "Terrakion"
     },
     {
      "ability": "No Guard",
@@ -1257,94 +1257,94 @@
    "items": "Full Restore / Full Restore",
    "mons": [
     {
-     "ability": "Sharpness",
+     "ability": "Protosynthesis",
      "evs": "4 HP / 252 Atk / 252 Spe",
-     "item": "Focus Sash",
+     "item": "Booster Energy",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
       "Stealth Rock",
-      "Sacred Sword",
-      "Iron Head",
-      "Volt Switch"
-     ],
-     "nature": "Jolly",
-     "species": "Cobalion"
-    },
-    {
-     "ability": "Unburden",
-     "evs": "4 HP / 252 Atk / 252 Spe",
-     "item": "White Herb",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Swords Dance",
+      "Headlong Rush",
       "Close Combat",
-      "Acrobatics",
-      "Poison Jab"
+      "Rapid Spin"
      ],
      "nature": "Jolly",
-     "species": "Hawlucha"
+     "species": "Great Tusk"
     },
     {
-     "ability": "Guts",
+     "ability": "Quark Drive",
      "evs": "252 HP / 252 Atk / 4 SpD",
-     "item": "Flame Orb",
+     "item": "Booster Energy",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Mach Punch",
+      "Fake Out",
       "Drain Punch",
-      "Knock Off",
+      "Wild Charge",
       "Ice Punch"
      ],
      "nature": "Adamant",
-     "species": "Conkeldurr"
+     "species": "Iron Hands"
     },
     {
-     "ability": "Blaze",
-     "evs": "4 HP / 252 SpA / 252 Spe",
+     "ability": "Orichalcum Pulse",
+     "evs": "4 HP / 252 Atk / 252 Spe",
      "item": "Life Orb",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Nasty Plot",
-      "Fire Blast",
-      "Aura Sphere",
-      "Grass Knot"
+      "Swords Dance",
+      "Collision Course",
+      "Flare Blitz",
+      "Dragon Claw"
      ],
-     "nature": "Timid",
-     "species": "Infernape"
+     "nature": "Jolly",
+     "species": "Koraidon"
     },
     {
      "ability": "Unseen Fist",
      "evs": "4 HP / 252 Atk / 252 Spe",
-     "item": "Choice Scarf",
+     "item": "Choice Band",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Wicked Blow",
+      "Surging Strikes",
       "Close Combat",
-      "U Turn",
-      "Iron Head"
+      "Aqua Jet",
+      "U-turn"
      ],
      "nature": "Jolly",
-     "species": "Urshifu Single Strike"
+     "species": "Urshifu Rapid Strike"
     },
     {
-     "ability": "Inner Focus",
+     "ability": "Technician",
      "evs": "4 HP / 252 Atk / 252 Spe",
-     "item": "Lucarionite",
+     "item": "Lum Berry",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Swords Dance",
+      "Spectral Thief",
       "Close Combat",
-      "Meteor Mash",
-      "Extreme Speed"
+      "Shadow Sneak",
+      "Bulk Up"
      ],
      "nature": "Jolly",
-     "species": "Lucario"
+     "species": "Marshadow"
+    },
+    {
+     "ability": "Dauntless Shield",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Leftovers",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Close Combat",
+      "Crunch",
+      "Stone Edge",
+      "Howl"
+     ],
+     "nature": "Jolly",
+     "species": "Zamazenta Hero"
     }
    ],
    "mugshot": "Orange",
@@ -1361,18 +1361,18 @@
    "items": "Full Restore / Full Restore / Full Restore",
    "mons": [
     {
-     "ability": "Protosynthesis",
-     "item": "Booster Energy",
+     "ability": "Justified",
+     "item": "Focus Sash",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
       "Stealth Rock",
-      "Rapid Spin",
-      "Headlong Rush",
-      "Close Combat"
+      "Close Combat",
+      "Stone Edge",
+      "Quick Attack"
      ],
      "nature": "Jolly",
-     "species": "Great Tusk"
+     "species": "Terrakion"
     },
     {
      "ability": "Beast Boost",
@@ -1385,64 +1385,64 @@
       "Leech Life",
       "Ice Punch"
      ],
-     "nature": "Careful",
+     "nature": "Impish",
      "species": "Buzzwole"
     },
     {
-     "ability": "No Guard",
+     "ability": "Orichalcum Pulse",
+     "item": "Choice Scarf",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Collision Course",
+      "Flare Blitz",
+      "Outrage",
+      "U-turn"
+     ],
+     "nature": "Jolly",
+     "species": "Koraidon"
+    },
+    {
+     "ability": "Unseen Fist",
      "item": "Choice Band",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
+      "Wicked Blow",
       "Close Combat",
-      "Stone Edge",
-      "Knock Off",
-      "Bullet Punch"
+      "Sucker Punch",
+      "U-turn"
      ],
-     "nature": "Adamant",
-     "species": "Machamp"
+     "nature": "Jolly",
+     "species": "Urshifu Single Strike"
     },
     {
-     "ability": "Inner Focus",
-     "item": "Choice Specs",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 100,
-     "moves": [
-      "Dark Pulse",
-      "Aura Sphere",
-      "Flash Cannon",
-      "Vacuum Wave"
-     ],
-     "nature": "Timid",
-     "species": "Lucario"
-    },
-    {
-     "ability": "Scrappy",
+     "ability": "Beast Boost",
      "item": "Life Orb",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
-      "Brave Bird",
       "Close Combat",
-      "U Turn",
-      "Roost"
+      "Lunge",
+      "Ice Beam",
+      "Poison Jab"
      ],
      "nature": "Jolly",
-     "species": "Flamigo"
+     "species": "Pheromosa"
     },
     {
-     "ability": "Huge Power",
-     "item": "Medichamite",
+     "ability": "Dauntless Shield",
+     "item": "Rusted Shield",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
-      "High Jump Kick",
-      "Zen Headbutt",
-      "Ice Punch",
-      "Bullet Punch"
+      "Iron Head",
+      "Close Combat",
+      "Crunch",
+      "Howl"
      ],
      "nature": "Jolly",
-     "species": "Medicham"
+     "species": "Zamazenta Crowned"
     }
    ],
    "mugshot": "Orange",
@@ -3946,10 +3946,25 @@
    "items": "Full Restore / Full Restore",
    "mons": [
     {
+     "ability": "Vessel Of Ruin",
+     "evs": "252 HP / 4 Atk / 252 SpD",
+     "item": "Leftovers",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 85,
+     "moves": [
+      "Stealth Rock",
+      "Ruination",
+      "Earthquake",
+      "Throat Chop"
+     ],
+     "nature": "Careful",
+     "species": "Ting Lu"
+    },
+    {
      "ability": "Inner Focus",
      "evs": "252 HP / 4 Def / 252 SpD",
      "item": "Leftovers",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
       "Foul Play",
@@ -3961,22 +3976,22 @@
      "species": "Umbreon"
     },
     {
-     "ability": "Effect Spore",
-     "evs": "252 HP / 252 Def / 4 SpD",
-     "item": "Black Sludge",
-     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "ability": "Sword Of Ruin",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Focus Sash",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
-      "Giga Drain",
-      "Sludge Bomb",
-      "Sleep Powder",
-      "Leech Seed"
+      "Swords Dance",
+      "Icicle Crash",
+      "Sucker Punch",
+      "Sacred Sword"
      ],
-     "nature": "Bold",
-     "species": "Vileplume"
+     "nature": "Jolly",
+     "species": "Chien Pao"
     },
     {
-     "ability": "Super Luck",
+     "ability": "Moxie",
      "evs": "4 HP / 252 Atk / 252 Spe",
      "item": "Choice Band",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
@@ -3985,25 +4000,10 @@
       "Brave Bird",
       "Night Slash",
       "Sucker Punch",
-      "U Turn"
+      "U-turn"
      ],
      "nature": "Adamant",
      "species": "Honchkrow"
-    },
-    {
-     "ability": "Levitate",
-     "evs": "4 HP / 252 SpA / 252 Spe",
-     "item": "Focus Sash",
-     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 85,
-     "moves": [
-      "Nasty Plot",
-      "Shadow Ball",
-      "Sludge Bomb",
-      "Focus Blast"
-     ],
-     "nature": "Timid",
-     "species": "Gengar"
     },
     {
      "ability": "Bad Dreams",
@@ -4029,7 +4029,7 @@
      "moves": [
       "Nasty Plot",
       "Dark Pulse",
-      "Flamethrower",
+      "Fire Blast",
       "Sludge Bomb"
      ],
      "nature": "Timid",
@@ -4050,94 +4050,94 @@
    "items": "Full Restore / Full Restore",
    "mons": [
     {
-     "ability": "Prankster",
+     "ability": "Vessel Of Ruin",
      "evs": "252 HP / 4 Atk / 252 SpD",
-     "item": "Light Clay",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Reflect",
-      "Light Screen",
-      "Parting Shot",
-      "Spirit Break"
-     ],
-     "nature": "Careful",
-     "species": "Grimmsnarl"
-    },
-    {
-     "ability": "Infiltrator",
-     "evs": "4 HP / 252 Atk / 252 Spe",
-     "item": "Focus Sash",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Swords Dance",
-      "Knock Off",
-      "Triple Axel",
-      "Ice Shard"
-     ],
-     "nature": "Jolly",
-     "species": "Weavile"
-    },
-    {
-     "ability": "Quark Drive",
-     "evs": "4 HP / 252 SpA / 252 Spe",
-     "item": "Booster Energy",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Hurricane",
-      "Dark Pulse",
-      "Earth Power",
-      "Flamethrower"
-     ],
-     "nature": "Timid",
-     "species": "Iron Jugulis"
-    },
-    {
-     "ability": "Moxie",
-     "evs": "4 HP / 252 Atk / 252 Spe",
-     "item": "Choice Scarf",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Earthquake",
-      "Knock Off",
-      "Close Combat",
-      "Stone Edge"
-     ],
-     "nature": "Jolly",
-     "species": "Krookodile"
-    },
-    {
-     "ability": "Flash Fire",
-     "evs": "4 HP / 252 SpA / 252 Spe",
-     "item": "Houndoominite",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Nasty Plot",
-      "Dark Pulse",
-      "Fire Blast",
-      "Sludge Bomb"
-     ],
-     "nature": "Timid",
-     "species": "Houndoom"
-    },
-    {
-     "ability": "Supreme Overlord",
-     "evs": "252 HP / 252 Atk / 4 SpD",
      "item": "Leftovers",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Kowtow Cleave",
-      "Sucker Punch",
-      "Iron Head",
-      "Low Kick"
+      "Spikes",
+      "Ruination",
+      "Earthquake",
+      "Whirlwind"
      ],
-     "nature": "Adamant",
-     "species": "Kingambit"
+     "nature": "Careful",
+     "species": "Ting Lu"
+    },
+    {
+     "ability": "Dark Aura",
+     "evs": "252 Atk / 4 SpA / 252 Spe",
+     "item": "Life Orb",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Dark Pulse",
+      "Oblivion Wing",
+      "Sucker Punch",
+      "U-turn"
+     ],
+     "nature": "Naive",
+     "species": "Yveltal"
+    },
+    {
+     "ability": "Magician",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Choice Specs",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Dark Pulse",
+      "Psychic",
+      "Focus Blast",
+      "Gunk Shot"
+     ],
+     "nature": "Modest",
+     "species": "Hoopa Unbound"
+    },
+    {
+     "ability": "Sword Of Ruin",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Life Orb",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Swords Dance",
+      "Icicle Crash",
+      "Throat Chop",
+      "Sacred Sword"
+     ],
+     "nature": "Jolly",
+     "species": "Chien Pao"
+    },
+    {
+     "ability": "Protosynthesis",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Booster Energy",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Dragon Dance",
+      "Knock Off",
+      "Acrobatics",
+      "Earthquake"
+     ],
+     "nature": "Jolly",
+     "species": "Roaring Moon"
+    },
+    {
+     "ability": "Bad Dreams",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Focus Sash",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Nasty Plot",
+      "Dark Pulse",
+      "Ice Beam",
+      "Hypnosis"
+     ],
+     "nature": "Timid",
+     "species": "Darkrai"
     }
    ],
    "mugshot": "Yellow",
@@ -4161,20 +4161,34 @@
      "moves": [
       "Stealth Rock",
       "Ruination",
-      "Earthquake",
-      "Heavy Slam"
+      "Heavy Slam",
+      "Whirlwind"
      ],
      "nature": "Careful",
      "species": "Ting Lu"
     },
     {
-     "ability": "Sword Of Ruin",
-     "item": "Life Orb",
+     "ability": "Dark Aura",
+     "item": "Choice Specs",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
-      "Swords Dance",
+      "Dark Pulse",
+      "Oblivion Wing",
+      "Focus Blast",
+      "U-turn"
+     ],
+     "nature": "Timid",
+     "species": "Yveltal"
+    },
+    {
+     "ability": "Sword Of Ruin",
+     "item": "Choice Band",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
       "Icicle Crash",
+      "Throat Chop",
       "Sucker Punch",
       "Sacred Sword"
      ],
@@ -4182,60 +4196,46 @@
      "species": "Chien Pao"
     },
     {
-     "ability": "Protean",
-     "item": "Choice Band",
+     "ability": "Quark Drive",
+     "item": "Booster Energy",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
-      "Flower Trick",
-      "Knock Off",
-      "Play Rough",
-      "U Turn"
-     ],
-     "nature": "Jolly",
-     "species": "Meowscarada"
-    },
-    {
-     "ability": "Intimidate",
-     "item": "Heavy Duty Boots",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 100,
-     "moves": [
-      "Fake Out",
-      "Knock Off",
-      "Flare Blitz",
-      "Parting Shot"
-     ],
-     "nature": "Careful",
-     "species": "Incineroar"
-    },
-    {
-     "ability": "Berserk",
-     "item": "Heavy Duty Boots",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 100,
-     "moves": [
-      "Nasty Plot",
-      "Fiery Wrath",
-      "Air Slash",
-      "Agility"
+      "Hurricane",
+      "Dark Pulse",
+      "Earth Power",
+      "U-turn"
      ],
      "nature": "Timid",
-     "species": "Moltres Galar"
+     "species": "Iron Jugulis"
     },
     {
-     "ability": "Sand Stream",
-     "item": "Tyranitarite",
+     "ability": "Bad Dreams",
+     "item": "Choice Scarf",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Dark Pulse",
+      "Sludge Bomb",
+      "Focus Blast",
+      "Ice Beam"
+     ],
+     "nature": "Timid",
+     "species": "Darkrai"
+    },
+    {
+     "ability": "Protosynthesis",
+     "item": "Life Orb",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
       "Dragon Dance",
-      "Stone Edge",
       "Knock Off",
-      "Earthquake"
+      "Acrobatics",
+      "Iron Head"
      ],
      "nature": "Jolly",
-     "species": "Tyranitar"
+     "species": "Roaring Moon"
     }
    ],
    "mugshot": "Yellow",
@@ -4252,34 +4252,49 @@
    "items": "Full Restore / Full Restore",
    "mons": [
     {
-     "ability": "Infiltrator",
-     "evs": "4 HP / 252 Atk / 252 Spe",
-     "item": "Black Sludge",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 85,
-     "moves": [
-      "Brave Bird",
-      "Super Fang",
-      "U Turn",
-      "Taunt"
-     ],
-     "nature": "Jolly",
-     "species": "Crobat"
-    },
-    {
      "ability": "Regenerator",
      "evs": "252 HP / 252 Def / 4 SpD",
-     "item": "Rocky Helmet",
+     "item": "Black Sludge",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
       "Toxic Spikes",
       "Scald",
       "Recover",
-      "Haze"
+      "Baneful Bunker"
      ],
      "nature": "Bold",
      "species": "Toxapex"
+    },
+    {
+     "ability": "Poison Puppeteer",
+     "evs": "252 HP / 252 Def / 4 SpD",
+     "item": "Rocky Helmet",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 85,
+     "moves": [
+      "Malignant Chain",
+      "Shadow Ball",
+      "Parting Shot",
+      "Recover"
+     ],
+     "nature": "Bold",
+     "species": "Pecharunt"
+    },
+    {
+     "ability": "Beast Boost",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Choice Specs",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 85,
+     "moves": [
+      "Draco Meteor",
+      "Sludge Wave",
+      "Fire Blast",
+      "U-turn"
+     ],
+     "nature": "Timid",
+     "species": "Naganadel"
     },
     {
      "ability": "Poison Touch",
@@ -4297,34 +4312,19 @@
      "species": "Muk Alola"
     },
     {
-     "ability": "Tinted Lens",
-     "evs": "4 HP / 252 SpA / 252 Spe",
-     "item": "Focus Sash",
+     "ability": "Pressure",
+     "evs": "252 HP / 252 SpA / 4 SpD",
+     "item": "Leftovers",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
-      "Quiver Dance",
-      "Bug Buzz",
+      "Dynamax Cannon",
       "Sludge Bomb",
-      "Roost"
+      "Flamethrower",
+      "Recover"
      ],
-     "nature": "Timid",
-     "species": "Venomoth"
-    },
-    {
-     "ability": "Toxic Chain",
-     "evs": "4 HP / 252 SpA / 252 Spe",
-     "item": "Choice Specs",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 85,
-     "moves": [
-      "Sludge Bomb",
-      "Psyshock",
-      "Focus Blast",
-      "U Turn"
-     ],
-     "nature": "Timid",
-     "species": "Munkidori"
+     "nature": "Modest",
+     "species": "Eternatus"
     },
     {
      "ability": "Sniper",
@@ -4335,7 +4335,7 @@
      "moves": [
       "Swords Dance",
       "Poison Jab",
-      "U Turn",
+      "U-turn",
       "Drill Run"
      ],
      "nature": "Jolly",
@@ -4356,94 +4356,94 @@
    "items": "Full Restore / Full Restore",
    "mons": [
     {
-     "ability": "Clear Body",
-     "evs": "252 HP / 4 SpA / 252 Spe",
+     "ability": "Beast Boost",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Focus Sash",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Stealth Rock",
+      "Toxic Spikes",
+      "Power Gem",
+      "Sludge Wave"
+     ],
+     "nature": "Timid",
+     "species": "Nihilego"
+    },
+    {
+     "ability": "Poison Puppeteer",
+     "evs": "252 HP / 252 Def / 4 SpD",
      "item": "Black Sludge",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Toxic Spikes",
-      "Knock Off",
-      "Rapid Spin",
-      "Sludge Bomb"
-     ],
-     "nature": "Timid",
-     "species": "Tentacruel"
-    },
-    {
-     "ability": "Corrosion",
-     "evs": "4 HP / 252 Atk / 252 Spe",
-     "item": "Heavy Duty Boots",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Brave Bird",
-      "U Turn",
-      "Toxic",
-      "Roost"
-     ],
-     "nature": "Jolly",
-     "species": "Crobat"
-    },
-    {
-     "ability": "Levitate",
-     "evs": "252 HP / 252 Def / 4 SpD",
-     "item": "Rocky Helmet",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Will O Wisp",
-      "Strange Steam",
-      "Fire Blast",
-      "Pain Split"
+      "Malignant Chain",
+      "Hex",
+      "Parting Shot",
+      "Recover"
      ],
      "nature": "Bold",
-     "species": "Weezing Galar"
+     "species": "Pecharunt"
     },
     {
-     "ability": "Intimidate",
-     "evs": "4 HP / 252 Atk / 252 Spe",
+     "ability": "Beast Boost",
+     "evs": "4 HP / 252 SpA / 252 Spe",
      "item": "Life Orb",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Nasty Plot",
+      "Draco Meteor",
+      "Sludge Wave",
+      "Fire Blast"
+     ],
+     "nature": "Timid",
+     "species": "Naganadel"
+    },
+    {
+     "ability": "Pressure",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Black Sludge",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Dynamax Cannon",
+      "Sludge Bomb",
+      "Fire Blast",
+      "Recover"
+     ],
+     "nature": "Timid",
+     "species": "Eternatus"
+    },
+    {
+     "ability": "Multitype",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Toxic Plate",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
       "Swords Dance",
-      "Barb Barrage",
-      "Crunch",
-      "Aqua Jet"
-     ],
-     "nature": "Adamant",
-     "species": "Overqwil"
-    },
-    {
-     "ability": "Sheer Force",
-     "evs": "4 HP / 252 SpA / 252 Spe",
-     "item": "Life Orb",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Earth Power",
-      "Sludge Wave",
-      "Ice Beam",
-      "Flamethrower"
-     ],
-     "nature": "Timid",
-     "species": "Nidoking"
-    },
-    {
-     "ability": "Sniper",
-     "evs": "252 Atk / 4 SpD / 252 Spe",
-     "item": "Beedrillite",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Poison Jab",
-      "U Turn",
-      "Drill Run",
-      "Knock Off"
+      "Extreme Speed",
+      "Gunk Shot",
+      "Earthquake"
      ],
      "nature": "Jolly",
-     "species": "Beedrill"
+     "species": "Arceus Poison"
+    },
+    {
+     "ability": "Toxic Chain",
+     "evs": "252 HP / 252 Atk / 4 SpD",
+     "item": "Assault Vest",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Drain Punch",
+      "Gunk Shot",
+      "Knock Off",
+      "Ice Punch"
+     ],
+     "nature": "Adamant",
+     "species": "Okidogi"
     }
    ],
    "mugshot": "Purple",
@@ -4460,6 +4460,48 @@
    "items": "Full Restore / Full Restore / Full Restore",
    "mons": [
     {
+     "ability": "Beast Boost",
+     "item": "Power Herb",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Meteor Beam",
+      "Sludge Wave",
+      "Power Gem",
+      "Toxic Spikes"
+     ],
+     "nature": "Timid",
+     "species": "Nihilego"
+    },
+    {
+     "ability": "Pressure",
+     "item": "Leftovers",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Dynamax Cannon",
+      "Sludge Wave",
+      "Flamethrower",
+      "Recover"
+     ],
+     "nature": "Modest",
+     "species": "Eternatus"
+    },
+    {
+     "ability": "Multitype",
+     "item": "Toxic Plate",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Calm Mind",
+      "Sludge Bomb",
+      "Earth Power",
+      "Recover"
+     ],
+     "nature": "Timid",
+     "species": "Arceus Poison"
+    },
+    {
      "ability": "Toxic Chain",
      "item": "Focus Sash",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
@@ -4467,81 +4509,39 @@
      "moves": [
       "Fake Out",
       "Sludge Bomb",
-      "Psyshock",
-      "U Turn"
+      "Psychic",
+      "U-turn"
      ],
      "nature": "Timid",
      "species": "Munkidori"
     },
     {
-     "ability": "Infiltrator",
-     "item": "Heavy Duty Boots",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 100,
-     "moves": [
-      "Brave Bird",
-      "U Turn",
-      "Taunt",
-      "Roost"
-     ],
-     "nature": "Jolly",
-     "species": "Crobat"
-    },
-    {
      "ability": "Toxic Chain",
-     "item": "Leftovers",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 100,
-     "moves": [
-      "Bulk Up",
-      "Drain Punch",
-      "Gunk Shot",
-      "Knock Off"
-     ],
-     "nature": "Careful",
-     "species": "Okidogi"
-    },
-    {
-     "ability": "Sniper",
-     "item": "Scope Lens",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 100,
-     "moves": [
-      "Swords Dance",
-      "Night Slash",
-      "Cross Poison",
-      "Earthquake"
-     ],
-     "nature": "Jolly",
-     "species": "Drapion"
-    },
-    {
-     "ability": "Toxic Chain",
-     "item": "Heavy Duty Boots",
+     "item": "Heavy-Duty Boots",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
       "Play Rough",
       "Gunk Shot",
-      "U Turn",
-      "Roost"
+      "Roost",
+      "U-turn"
      ],
-     "nature": "Careful",
+     "nature": "Jolly",
      "species": "Fezandipiti"
     },
     {
-     "ability": "Sniper",
-     "item": "Beedrillite",
+     "ability": "Poison Puppeteer",
+     "item": "Leftovers",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
-      "Swords Dance",
-      "Poison Jab",
-      "Drill Run",
-      "Knock Off"
+      "Malignant Chain",
+      "Shadow Ball",
+      "Parting Shot",
+      "Recover"
      ],
-     "nature": "Jolly",
-     "species": "Beedrill"
+     "nature": "Bold",
+     "species": "Pecharunt"
     }
    ],
    "mugshot": "Purple",
@@ -4573,34 +4573,19 @@
      "species": "Gyarados"
     },
     {
-     "ability": "Unnerve",
-     "evs": "4 HP / 252 Atk / 252 Spe",
-     "item": "Focus Sash",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 85,
-     "moves": [
-      "Stealth Rock",
-      "Stone Edge",
-      "Dual Wingbeat",
-      "Taunt"
-     ],
-     "nature": "Jolly",
-     "species": "Aerodactyl"
-    },
-    {
-     "ability": "Blaze",
-     "evs": "4 HP / 252 SpA / 252 Spe",
-     "item": "Heavy-Duty Boots",
+     "ability": "Pressure",
+     "evs": "252 HP / 252 SpA / 4 SpD",
+     "item": "Adamant Orb",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
+      "Draco Meteor",
+      "Flash Cannon",
       "Fire Blast",
-      "Air Slash",
-      "Dragon Pulse",
-      "Scorching Sands"
+      "Stealth Rock"
      ],
-     "nature": "Timid",
-     "species": "Charizard"
+     "nature": "Modest",
+     "species": "Dialga"
     },
     {
      "ability": "Protosynthesis",
@@ -4612,7 +4597,7 @@
       "Thunderclap",
       "Draco Meteor",
       "Thunderbolt",
-      "Calm Mind"
+      "Volt Switch"
      ],
      "nature": "Modest",
      "species": "Raging Bolt"
@@ -4631,6 +4616,21 @@
      ],
      "nature": "Timid",
      "species": "Latios"
+    },
+    {
+     "ability": "Aura Break",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Life Orb",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 85,
+     "moves": [
+      "Dragon Dance",
+      "Thousand Arrows",
+      "Outrage",
+      "Extreme Speed"
+     ],
+     "nature": "Adamant",
+     "species": "Zygarde 50"
     },
     {
      "ability": "Multiscale",
@@ -4662,94 +4662,94 @@
    "items": "Full Restore / Full Restore",
    "mons": [
     {
-     "ability": "Levitate",
-     "evs": "252 HP / 4 SpA / 252 Spe",
-     "item": "Light Clay",
+     "ability": "Pressure",
+     "evs": "252 HP / 252 SpA / 4 SpD",
+     "item": "Leftovers",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Reflect",
-      "Light Screen",
+      "Stealth Rock",
       "Draco Meteor",
-      "Thunder Wave"
+      "Flash Cannon",
+      "Thunderbolt"
      ],
-     "nature": "Timid",
-     "species": "Latias"
+     "nature": "Modest",
+     "species": "Dialga"
     },
     {
-     "ability": "Levitate",
+     "ability": "Pressure",
      "evs": "4 HP / 252 SpA / 252 Spe",
-     "item": "Choice Specs",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "item": "Lustrous Orb",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Draco Meteor",
-      "Dark Pulse",
-      "Fire Blast",
-      "U Turn"
+      "Spacial Rend",
+      "Hydro Pump",
+      "Thunderbolt",
+      "Fire Blast"
      ],
-     "nature": "Timid",
-     "species": "Hydreigon"
+     "nature": "Modest",
+     "species": "Palkia"
     },
     {
-     "ability": "Protosynthesis",
-     "evs": "252 HP / 252 Atk / 4 SpD",
-     "item": "Booster Energy",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Flare Blitz",
-      "Dragon Claw",
-      "Earthquake",
-      "Morning Sun"
-     ],
-     "nature": "Adamant",
-     "species": "Gouging Fire"
-    },
-    {
-     "ability": "Mold Breaker",
+     "ability": "Air Lock",
      "evs": "4 HP / 252 Atk / 252 Spe",
-     "item": "Choice Scarf",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Outrage",
-      "Earthquake",
-      "Close Combat",
-      "Poison Jab"
-     ],
-     "nature": "Jolly",
-     "species": "Haxorus"
-    },
-    {
-     "ability": "Intimidate",
-     "evs": "4 HP / 252 Atk / 252 Spe",
-     "item": "Salamencite",
+     "item": "Life Orb",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
       "Dragon Dance",
-      "Double Edge",
-      "Earthquake",
-      "Dragon Claw"
-     ],
-     "nature": "Adamant",
-     "species": "Salamence"
-    },
-    {
-     "ability": "Multiscale",
-     "evs": "252 HP / 252 Atk / 4 Def",
-     "item": "Choice Band",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
       "Extreme Speed",
       "Outrage",
-      "Earthquake",
-      "Iron Head"
+      "Earthquake"
      ],
      "nature": "Adamant",
-     "species": "Dragonite"
+     "species": "Rayquaza"
+    },
+    {
+     "ability": "Protosynthesis",
+     "evs": "252 HP / 252 SpA / 4 SpD",
+     "item": "Booster Energy",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Thunderclap",
+      "Draco Meteor",
+      "Thunderbolt",
+      "Calm Mind"
+     ],
+     "nature": "Modest",
+     "species": "Raging Bolt"
+    },
+    {
+     "ability": "Dragons Maw",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Choice Specs",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Dragon Energy",
+      "Draco Meteor",
+      "Earth Power",
+      "Dragon Pulse"
+     ],
+     "nature": "Modest",
+     "species": "Regidrago"
+    },
+    {
+     "ability": "Levitate",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Latiosite",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Draco Meteor",
+      "Psychic",
+      "Aura Sphere",
+      "Recover"
+     ],
+     "nature": "Timid",
+     "species": "Latios"
     }
    ],
    "mugshot": "Blue",
@@ -4813,88 +4813,88 @@
    "items": "Full Restore / Full Restore / Full Restore",
    "mons": [
     {
-     "ability": "Sturdy",
-     "item": "Custap Berry",
+     "ability": "Pressure",
+     "item": "Adamant Crystal",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
       "Stealth Rock",
       "Draco Meteor",
       "Flash Cannon",
-      "Thunderbolt"
+      "Fire Blast"
      ],
      "nature": "Modest",
-     "species": "Archaludon"
+     "species": "Dialga Origin"
     },
     {
-     "ability": "Thermal Exchange",
+     "ability": "Pressure",
+     "item": "Lustrous Globe",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Spacial Rend",
+      "Hydro Pump",
+      "Thunder",
+      "Fire Blast"
+     ],
+     "nature": "Modest",
+     "species": "Palkia Origin"
+    },
+    {
+     "ability": "Levitate",
+     "item": "Griseous Core",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Shadow Force",
+      "Draco Meteor",
+      "Will-O-Wisp",
+      "Defog"
+     ],
+     "nature": "Timid",
+     "species": "Giratina Origin"
+    },
+    {
+     "ability": "Air Lock",
      "item": "Choice Band",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
-      "Glaive Rush",
-      "Icicle Crash",
-      "Earthquake",
-      "Ice Shard"
-     ],
-     "nature": "Jolly",
-     "species": "Baxcalibur"
-    },
-    {
-     "ability": "Protosynthesis",
-     "item": "Booster Energy",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 100,
-     "moves": [
-      "Surf",
-      "Draco Meteor",
-      "Flamethrower",
-      "Flip Turn"
-     ],
-     "nature": "Timid",
-     "species": "Walking Wake"
-    },
-    {
-     "ability": "Multiscale",
-     "item": "Heavy-Duty Boots",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 100,
-     "moves": [
+      "Outrage",
       "Extreme Speed",
-      "Dual Wingbeat",
       "Earthquake",
-      "Roost"
+      "Dragon Claw"
      ],
      "nature": "Adamant",
-     "species": "Dragonite"
+     "species": "Rayquaza"
     },
     {
-     "ability": "Infiltrator",
-     "item": "Choice Specs",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 100,
-     "moves": [
-      "Draco Meteor",
-      "Air Slash",
-      "Flamethrower",
-      "U-turn"
-     ],
-     "nature": "Timid",
-     "species": "Noivern"
-    },
-    {
-     "ability": "Blaze",
-     "item": "Charizardite X",
+     "ability": "Aura Break",
+     "item": "Leftovers",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
       "Dragon Dance",
-      "Flare Blitz",
-      "Dragon Claw",
-      "Thunder Punch"
+      "Thousand Arrows",
+      "Outrage",
+      "Substitute"
      ],
-     "nature": "Jolly",
-     "species": "Charizard"
+     "nature": "Adamant",
+     "species": "Zygarde 50"
+    },
+    {
+     "ability": "Levitate",
+     "item": "Latiasite",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Draco Meteor",
+      "Psyshock",
+      "Calm Mind",
+      "Recover"
+     ],
+     "nature": "Timid",
+     "species": "Latias"
     }
    ],
    "mugshot": "Blue",
@@ -6601,17 +6601,17 @@
    "mons": [
     {
      "ability": "Lightning Rod",
-     "evs": "252 Atk / 4 SpA / 252 Spe",
+     "evs": "4 HP / 252 SpA / 252 Spe",
      "item": "Light Ball",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
-      "Volt Tackle",
+      "Thunderbolt",
       "Surf",
-      "Volt Switch",
-      "Fake Out"
+      "Grass Knot",
+      "Volt Switch"
      ],
-     "nature": "Hasty",
+     "nature": "Timid",
      "species": "Pikachu"
     },
     {
@@ -6646,17 +6646,17 @@
     },
     {
      "ability": "Overgrow",
-     "evs": "4 HP / 252 SpA / 252 Spe",
-     "item": "Life Orb",
+     "evs": "252 HP / 252 Def / 4 SpD",
+     "item": "Black Sludge",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
       "Sleep Powder",
       "Giga Drain",
       "Sludge Bomb",
-      "Weather Ball"
+      "Synthesis"
      ],
-     "nature": "Modest",
+     "nature": "Bold",
      "species": "Venusaur"
     },
     {
@@ -6692,7 +6692,8 @@
    ],
    "music": "Hg Champion",
    "name": "RED",
-   "pic": "Red Hns"
+   "pic": "Red Hns",
+   "starting_status": "Psychic Terrain / Tailwind Opponent"
   },
   "TRAINER_RED_POSTOBC_HNS": {
    "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
@@ -6704,17 +6705,17 @@
    "mons": [
     {
      "ability": "Lightning Rod",
-     "evs": "252 Atk / 4 SpA / 252 Spe",
+     "evs": "4 HP / 252 SpA / 252 Spe",
      "item": "Light Ball",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
-      "Volt Tackle",
+      "Thunderbolt",
       "Surf",
-      "Volt Switch",
-      "Fake Out"
+      "Grass Knot",
+      "Volt Switch"
      ],
-     "nature": "Hasty",
+     "nature": "Timid",
      "species": "Pikachu"
     },
     {
@@ -6749,8 +6750,8 @@
     },
     {
      "ability": "Overgrow",
-     "evs": "4 HP / 252 SpA / 252 Spe",
-     "item": "Life Orb",
+     "evs": "252 HP / 252 Def / 4 SpD",
+     "item": "Black Sludge",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
@@ -6759,7 +6760,7 @@
       "Sludge Bomb",
       "Earth Power"
      ],
-     "nature": "Modest",
+     "nature": "Bold",
      "species": "Venusaur"
     },
     {
@@ -6795,7 +6796,8 @@
    ],
    "music": "Hg Champion",
    "name": "RED",
-   "pic": "Red Hns"
+   "pic": "Red Hns",
+   "starting_status": "Psychic Terrain / Tailwind Opponent"
   },
   "TRAINER_RIVAL_CHIKORITA_1_HNS": {
    "ai": "Basic Trainer",
@@ -11877,78 +11879,78 @@
     },
     {
      "ability": "Levitate",
-     "evs": "252 HP / 252 Atk / 4 Def",
-     "item": "Mental Herb",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe",
+     "evs": "4 Atk / 252 SpA / 252 Spe",
+     "item": "Focus Sash",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
-      "Trick Room",
       "Stealth Rock",
-      "Gyro Ball",
-      "Earthquake"
-     ],
-     "nature": "Relaxed",
-     "species": "Bronzong"
-    },
-    {
-     "ability": "Harvest",
-     "evs": "252 HP / 252 SpA / 4 Def",
-     "item": "Sitrus Berry",
-     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe",
-     "level": 85,
-     "moves": [
-      "Trick Room",
-      "Leaf Storm",
+      "Taunt",
       "Psychic",
-      "Sludge Bomb"
+      "Explosion"
      ],
-     "nature": "Quiet",
-     "species": "Exeggutor"
+     "nature": "Hasty",
+     "species": "Azelf"
     },
     {
-     "ability": "Levitate",
-     "evs": "252 HP / 252 Def / 4 SpD",
+     "ability": "Shadow Shield",
+     "evs": "4 HP / 252 SpA / 252 Spe",
      "item": "Leftovers",
-     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
+      "Moongeist Beam",
+      "Moonblast",
       "Calm Mind",
-      "Moonlight",
-      "Psyshock",
-      "Ice Beam"
+      "Roost"
      ],
-     "nature": "Relaxed",
-     "species": "Cresselia"
+     "nature": "Timid",
+     "species": "Lunala"
     },
     {
-     "ability": "Armor Tail",
+     "ability": "Sharpness",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Life Orb",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 85,
+     "moves": [
+      "Swords Dance",
+      "Psycho Cut",
+      "Sacred Sword",
+      "Shadow Sneak"
+     ],
+     "nature": "Jolly",
+     "species": "Gallade"
+    },
+    {
+     "ability": "Magic Guard",
      "evs": "252 HP / 252 SpA / 4 Def",
      "item": "Life Orb",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
-      "Trick Room",
-      "Hyper Voice",
-      "Psychic",
-      "Sucker Punch"
+      "Psyshock",
+      "Focus Blast",
+      "Shadow Ball",
+      "Recover"
      ],
-     "nature": "Quiet",
-     "species": "Farigiraf"
+     "nature": "Modest",
+     "species": "Reuniclus"
     },
     {
-     "ability": "Own Tempo",
-     "evs": "252 HP / 252 SpA / 4 Def",
-     "item": "Slowbronite",
-     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe",
+     "ability": "Pressure",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Mewtwonite Y",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
-      "Scald",
-      "Psyshock",
-      "Fire Blast",
-      "Slack Off"
+      "Psystrike",
+      "Aura Sphere",
+      "Ice Beam",
+      "Calm Mind"
      ],
-     "nature": "Quiet",
-     "species": "Slowbro"
+     "nature": "Timid",
+     "species": "Mewtwo"
     }
    ],
    "mugshot": "Pink",
@@ -11965,7 +11967,7 @@
    "items": "Full Restore / Full Restore",
    "mons": [
     {
-     "ability": "Levitate",
+     "ability": "Pressure",
      "evs": "4 Atk / 252 SpA / 252 Spe",
      "item": "Focus Sash",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
@@ -11973,11 +11975,11 @@
      "moves": [
       "Stealth Rock",
       "Taunt",
-      "Psychic",
-      "U Turn"
+      "Psycho Boost",
+      "Extreme Speed"
      ],
-     "nature": "Hasty",
-     "species": "Azelf"
+     "nature": "Timid",
+     "species": "Deoxys Speed"
     },
     {
      "ability": "Psychic Surge",
@@ -11995,64 +11997,64 @@
      "species": "Tapu Lele"
     },
     {
-     "ability": "Regenerator",
-     "evs": "252 HP / 4 SpA / 252 SpD",
-     "item": "Assault Vest",
-     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Sludge Bomb",
-      "Psyshock",
-      "Fire Blast",
-      "Power Gem"
-     ],
-     "nature": "Calm",
-     "species": "Slowking Galar"
-    },
-    {
-     "ability": "Magic Bounce",
-     "evs": "252 HP / 252 Def / 4 SpD",
-     "item": "Rocky Helmet",
+     "ability": "Magician",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Choice Band",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Psychic",
-      "Thunder Wave",
-      "U Turn",
+      "Hyperspace Fury",
+      "Zen Headbutt",
+      "Drain Punch",
+      "Gunk Shot"
+     ],
+     "nature": "Adamant",
+     "species": "Hoopa Unbound"
+    },
+    {
+     "ability": "Shadow Shield",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Leftovers",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Moongeist Beam",
+      "Psyshock",
+      "Calm Mind",
       "Roost"
      ],
-     "nature": "Bold",
-     "species": "Xatu"
+     "nature": "Timid",
+     "species": "Lunala"
     },
     {
-     "ability": "Sharpness",
-     "evs": "4 HP / 252 Atk / 252 Spe",
-     "item": "Life Orb",
+     "ability": "Full Metal Body",
+     "evs": "252 HP / 252 Atk / 4 SpD",
+     "item": "Weakness Policy",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Swords Dance",
-      "Sacred Sword",
-      "Psycho Cut",
-      "Shadow Sneak"
+      "Sunsteel Strike",
+      "Psychic Fangs",
+      "Flare Blitz",
+      "Morning Sun"
      ],
-     "nature": "Jolly",
-     "species": "Gallade"
+     "nature": "Adamant",
+     "species": "Solgaleo"
     },
     {
-     "ability": "Trace",
-     "evs": "4 HP / 252 SpA / 252 Spe",
-     "item": "Gardevoirite",
-     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "ability": "Pressure",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Mewtwonite X",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Hyper Voice",
-      "Psyshock",
-      "Mystical Fire",
-      "Calm Mind"
+      "Bulk Up",
+      "Zen Headbutt",
+      "Drain Punch",
+      "Ice Punch"
      ],
-     "nature": "Timid",
-     "species": "Gardevoir"
+     "nature": "Jolly",
+     "species": "Mewtwo"
     }
    ],
    "mugshot": "Pink",
@@ -12069,88 +12071,88 @@
    "items": "Full Restore / Full Restore / Full Restore",
    "mons": [
     {
-     "ability": "Levitate",
-     "item": "Light Clay",
+     "ability": "Pressure",
+     "item": "Focus Sash",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
-      "Reflect",
-      "Light Screen",
       "Stealth Rock",
-      "U Turn"
+      "Psycho Boost",
+      "Knock Off",
+      "Extreme Speed"
      ],
-     "nature": "Impish",
-     "species": "Uxie"
+     "nature": "Hasty",
+     "species": "Deoxys Speed"
     },
     {
-     "ability": "Speed Boost",
+     "ability": "Levitate",
+     "item": "Life Orb",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Nasty Plot",
+      "Psychic",
+      "Flamethrower",
+      "U-turn"
+     ],
+     "nature": "Timid",
+     "species": "Azelf"
+    },
+    {
+     "ability": "Multiscale",
      "item": "Leftovers",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
+      "Aeroblast",
+      "Psychic",
       "Calm Mind",
-      "Stored Power",
-      "Dazzling Gleam",
       "Roost"
      ],
      "nature": "Timid",
-     "species": "Espathra"
+     "species": "Lugia"
     },
     {
-     "ability": "Magic Guard",
-     "item": "Life Orb",
+     "ability": "Prism Armor",
+     "item": "Weakness Policy",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
-      "Psyshock",
-      "Focus Blast",
-      "Shadow Ball",
-      "Recover"
+      "Photon Geyser",
+      "Earth Power",
+      "Calm Mind",
+      "Moonlight"
      ],
      "nature": "Modest",
-     "species": "Reuniclus"
+     "species": "Necrozma"
     },
     {
-     "ability": "Sharpness",
-     "item": "Choice Band",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 100,
-     "moves": [
-      "Psyblade",
-      "Leaf Blade",
-      "Sacred Sword",
-      "X Scissor"
-     ],
-     "nature": "Jolly",
-     "species": "Iron Leaves"
-    },
-    {
-     "ability": "Sharpness",
-     "item": "Life Orb",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 100,
-     "moves": [
-      "Sacred Sword",
-      "Psycho Cut",
-      "Night Slash",
-      "Shadow Sneak"
-     ],
-     "nature": "Jolly",
-     "species": "Gallade"
-    },
-    {
-     "ability": "Levitate",
-     "item": "Latiasite",
+     "ability": "Shadow Shield",
+     "item": "Power Herb",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 100,
      "moves": [
-      "Calm Mind",
-      "Mist Ball",
-      "Dragon Pulse",
+      "Meteor Beam",
+      "Moongeist Beam",
+      "Moonblast",
+      "Roost"
+     ],
+     "nature": "Timid",
+     "species": "Lunala"
+    },
+    {
+     "ability": "Pressure",
+     "item": "Mewtwonite Y",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Psystrike",
+      "Aura Sphere",
+      "Fire Blast",
       "Recover"
      ],
      "nature": "Timid",
-     "species": "Latias"
+     "species": "Mewtwo"
     }
    ],
    "mugshot": "Pink",

@@ -939,6 +939,10 @@ def check_team(db, f, team, maps, all_teams, encounters):
     if len(mons) < 3:
         pass  # one or two Pokemon (the Kimono Girls' five single battles) can't carry a team's roles
     elif team.kind in ("boss", "side") and st >= 3:
+        # A trainer who starts every battle in a permanent Psychic Terrain (Red, D70) has no use for priority: the
+        # terrain blocks it against grounded Pokemon, his own as well
+        terrain = boss_teams.STARTING_STATUS.get(f"TRAINER_{team.name}_HNS", "")
+        priority = priority or "Psychic Terrain" in terrain
         missing = [what for what, ok in (("setup move", setup), ("priority move", priority),
                                          ("pivot or hazard", pivot_or_hazard)) if not ok]
         if missing:
@@ -972,35 +976,42 @@ def check_team(db, f, team, maps, all_teams, encounters):
     megas = [m for m in mons if m.mega]
     if len(megas) > 1:
         f.add("P3", team, f"{len(megas)} Mega Stones: one Mega a battle")
+    all_legendary = all(db.legend_kind(m.species) for m in mons)
     if team.kind in ("boss", "side") and st >= 3 and not megas and boss_role(team.name) != "kimono" \
-            and team.name not in ("SIDE_GEETA", "SIDE_N"):
+            and team.name not in ("SIDE_GEETA", "SIDE_N") and not all_legendary:
         f.add("P3", team, "no Mega Evolution (required on every boss and side battle from stage 3)")
-    # ---- P4: legendary-tier Pokemon
+    # ---- P4: legendary-tier Pokemon (0.22.0, D68: restricted legendaries count like the other kinds; the Elite Four's
+    # first battle three each and Lance four, their rematches six; other bosses up to 2 at stage 7, 3 at stage 8 and
+    # 4 after the Johto League; Red keeps his classic six, D70)
     legends = [(m, db.legend_kind(m.species)) for m in mons if db.legend_kind(m.species)]
-    for m, kind in legends:
-        if kind == "RestrictedLegendary" and not (team.name.endswith("_N") and m.species == "SPECIES_ZEKROM"):
-            f.add("P4", team, f"{m.name}: a restricted legendary (N's Zekrom is the one exception)")
-    tiered = [m for m, kind in legends if kind != "RestrictedLegendary"]
-    if tiered:
-        role = boss_role(team.name) if team.kind == "boss" else team.kind
+    tiered = [m for m, _ in legends]
+    e4 = team.kind == "boss" and team.name.split("_")[0] in ELITE_FOUR
+    league = e4 and boss_role(team.name) == "league"  # the first battle (WILL_1 ...)
+    e4_rematch = e4 and boss_role(team.name) == "rematch"  # _2 and _POSTOBC
+    if team.name.startswith("RED") and tiered:
+        f.add("P4", team, f"Red keeps his classic six (D70): {', '.join(m.name for m in tiered)}")
+    elif league and team.stage == 8:
+        want = 4 if team.name.startswith("LANCE") else 3
+        if len(tiered) != want:
+            f.add("P4", team, f"{len(tiered)} legendary-tier Pokemon; the Elite Four's first battle has {want} (D68)")
+    elif e4_rematch:
+        if len(tiered) != 6:
+            f.add("P4", team, f"{len(tiered)} legendary-tier Pokemon; an Elite Four rematch has six (D68)")
+    elif tiered:
         if st < 5:
             f.add("P4", team, f"legendary-tier Pokemon before stage 5: {', '.join(m.name for m in tiered)}")
         elif team.kind in ("miniboss", "ace", "cooltrainer"):
             if st < stage_index(JOHTO_CHAMPION) or len(tiered) > 1:
                 f.add("P4", team, f"{len(tiered)} legendary-tier Pokemon on a mini-boss or Ace team "
                                   f"({'none in Johto' if st < stage_index(JOHTO_CHAMPION) else 'one in Kanto'})")
-        elif st >= stage_index(JOHTO_CHAMPION):
-            if len(tiered) > 3:
-                f.add("P4", team, f"{len(tiered)} legendary-tier Pokemon after the Johto League (three at most)")
+            if any(kind == "RestrictedLegendary" for _, kind in legends):
+                f.add("P4", team, "a restricted legendary on a mini-boss or Ace team")
         else:
-            cap_n = 2 if team.name.startswith("LANCE") else 1
-            if len(tiered) > cap_n:
-                f.add("P4", team, f"{len(tiered)} legendary-tier Pokemon")
+            most = 1 if st < 7 else 2 if st == 7 else 3 if st == 8 else 4
+            if len(tiered) > most:
+                f.add("P4", team, f"{len(tiered)} legendary-tier Pokemon at stage {label(team.stage)} ({most} at most)")
             if st < 7 and any(db.legend_kind(m.species) not in ("Paradox", "UltraBeast") for m in tiered):
-                f.add("P4", team, "a sub-legendary or mythical before stage 7")
-    if team.kind == "boss" and boss_role(team.name) == "league" and team.name.split("_")[0] in ELITE_FOUR \
-            and team.stage == 8 and not tiered:
-        f.add("P4", team, "an Elite Four member without a legendary-tier Pokemon")
+                f.add("P4", team, "a sub-legendary, mythical or restricted legendary before stage 7")
     # ---- P5: not on the map where the player meets it, or next to it
     folder = ctx["map"]
     if folder and legends:
@@ -1063,6 +1074,8 @@ def team_size(team):
         return (1, 1)
     if name == "ARIANA_1":
         return (3, 3)
+    if name.startswith("RIVAL") and st == 0:
+        return (3, 3)  # his first battle, in Cherrygrove (D69; Heart & Soul's had his starter alone)
     return (6, 6)
 
 

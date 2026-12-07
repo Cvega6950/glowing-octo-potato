@@ -194,7 +194,8 @@ shot 20_continued.png
 !expect_party_species("gPlayerParty", 0, "SPECIES_QUAXLY", "quaxly_saved")
 
 # The rival at Cherrygrove (after Mr. Pokemon's, VAR_CHERRYGROVE_CITY_STATE 3): one step onto his
-# trigger at (56, 10). Against the water ball he has Chikorita, whatever the generation.
+# trigger at (56, 10). Against the water ball he has Chikorita, whatever the generation: since 0.22.0
+# (D69) his third and last Pokemon, after Gastly and Sneasel.
 !set_var("VAR_CHERRYGROVE_CITY_STATE", 3)
 !set_flag("FLAG_HIDE_SILVER_CHERRYGROVE", 0)
 !teleport(*(lambda v: (v["g"], v["n"]))(probe.resolve({"g": "MAP_CHERRYGROVE_CITY_HNS >> 8", "n": "MAP_CHERRYGROVE_CITY_HNS & 0xFF"})), 57, 10)
@@ -206,7 +207,8 @@ waituntil32 {gMain+4} {BattleMainCB2} 2400 B rival_battle_starts
 shot 22_rival_battle.png
 ![f"expect16 {{gTrainerBattleParameter+{probe.resolve({'o': 'offsetof(TrainerBattleParameter, params.opponentA)'})['o']}}} {probe.resolve({'t': 'TRAINER_RIVAL_CHIKORITA_1_HNS'})['t']} rival_is_trainer_rival_chikorita_1_hns"]
 !expect_battler(0, "species", "SPECIES_QUAXLY", "quaxly_sent_out")
-!expect_battler(1, "species", "SPECIES_CHIKORITA", "rival_sends_chikorita")
+!expect_battler(1, "species", "SPECIES_GASTLY", "rival_leads_with_gastly")
+!expect_mon_species(party_mon("gEnemyParty", 2), "SPECIES_CHIKORITA", "rival_has_chikorita_last")
 
 # MONO (FIGHTING): ELM's balls hold Mankey, Machop and Timburr and he offers no generations (the A
 # presses that would choose GEN 2 JOHTO from a list leave the generation unset)

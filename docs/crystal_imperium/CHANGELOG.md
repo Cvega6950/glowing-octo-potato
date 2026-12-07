@@ -1,5 +1,33 @@
 # Crystal Imperium changelog
 
+## 0.22.0-experimental (2026-12-07)
+
+### The Elite Four and Lance with legendaries (DECISIONS.md D68)
+- "crystal imperium is still too easy, elite 4 teams should have way more legendaries": in the first battle
+  Will, Koga, Bruno and Karen have three legendaries each and Lance four, box legendaries among them (Mewtwo,
+  Lunala, Eternatus, Koraidon, Dialga, Zygarde...), each keeping their type and a Mega Evolution. Their rematches
+  after the Johto League and after the Kanto League are all six legendaries (Rayquaza, Palkia, Yveltal,
+  Solgaleo, Lugia, Necrozma, the Origin forms of Dialga, Palkia and Giratina...).
+- The trainer standard's rule P4 changed with it: box legendaries count like the other legendary kinds; bosses
+  may have two from the 7th badge, three from the 8th and four after the Johto League.
+
+### A much harder rival (D69)
+- "the rival is so damn easy": three Pokémon already in Cherrygrove (Gastly, Sneasel and his starter), Red's AI
+  and more potions from Azalea on, and legendaries from the Goldenrod Underground: two there, three on Victory
+  Road, four on Mt. Moon and at the Indigo Plateau (Darkrai, Spectrier, Chien-Pao, Yveltal, Hoopa, Roaring Moon).
+
+### Red, maxed out (D70)
+- "Red was super easy": his classic six stay, now with a permanent Psychic Terrain (no priority move works on his
+  grounded Pokémon, Zippy Zap included; his Espeon's Psychic is 30% stronger) and a permanent Tailwind on his side
+  (his six move at double Speed), with sets built for them. The red play test's counter six, which beat 0.21.1's
+  Red 12 times in 24, never won against him; a six prepared for the terrain with a Mega Mewtwo Y wins 7 times in
+  24.
+
+### The randomizer's LEGENDARIES works (D71)
+- "when I add legendaries into the wild Pokemon randomizer they don't show up": with BALANCING on (the default),
+  LEGENDARIES ON did nothing; a legendary only ever replaced a legendary. Now legendaries join the randomizer's
+  groups by evolution stage, so they appear on routes, in DexNav and everywhere else the randomizer changes.
+
 ## 0.21.1-experimental (2026-11-22)
 
 ### One friendship Berry is enough (DECISIONS.md D67)

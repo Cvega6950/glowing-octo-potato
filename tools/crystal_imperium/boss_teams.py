@@ -737,6 +737,19 @@ RIVAL_TEAM = {
             "4 HP / 252 Atk / 252 Spe")],
 }
 
+# The rival's 1st battle, in Cherrygrove (no badges, cap 15; since 0.22.0, D69: Heart & Soul's had his starter alone).
+# Hypnosis and Hex from Gastly, Ice Shard and Knock Off from Sneasel, then his starter.
+RIVAL_TEAM[1] = [
+    mon("Gastly", "Eviolite", "Levitate", "Timid", ["Hypnosis", "Hex", "Night Shade", "Curse"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Sneasel", "Eviolite", "Inner Focus", "Jolly", ["Ice Shard", "Quick Attack", "Knock Off", "Icy Wind"]),
+]
+RIVAL_STARTER[1] = {
+    "CYNDAQUIL": mon("Cyndaquil", "Oran Berry", "Blaze", "Timid", ["Ember", "Swift", "Quick Attack", "Flame Charge"]),
+    "TOTODILE": mon("Totodile", "Oran Berry", "Sheer Force", "Adamant", ["Aqua Jet", "Bite", "Ice Fang", "Water Gun"]),
+    "CHIKORITA": mon("Chikorita", "Oran Berry", "Overgrow", "Bold", ["Razor Leaf", "Poison Powder", "Reflect", "Synthesis"]),
+}
+
 # --- Team Rocket: Proton in Slowpoke Well (1 badge, cap 24) -----------------------------------------
 # Poison and attrition, then a Nasty Plot.
 PROTON_1 = [
@@ -878,29 +891,32 @@ RIVAL_STARTER[5] = {
     "CHIKORITA": mon("Meganium", "Rocky Helmet", "Triage", "Bold", ["Body Press", "Giga Drain", "Knock Off", "Synthesis"],
                      "252 HP / 252 Def / 4 SpD"),
 }
+# Since 0.22.0 (D69) two legendaries: Choice Specs Darkrai and Nasty Plot Spectrier in place of Alakazam and Gengar.
 RIVAL_TEAM[4] = [
     mon("Crobat", "Black Sludge", "Infiltrator", "Jolly", ["Brave Bird", "U Turn", "Super Fang", "Roost"],
         "4 HP / 252 Atk / 252 Spe"),
     mon("Weavile", "Choice Band", "Infiltrator", "Jolly", ["Knock Off", "Triple Axel", "Ice Shard", "Low Kick"],
         "4 HP / 252 Atk / 252 Spe"),
-    mon("Alakazam", "Life Orb", "Magic Guard", "Timid", ["Nasty Plot", "Psychic", "Shadow Ball", "Dazzling Gleam"],
+    mon("Darkrai", "Choice Specs", "Bad Dreams", "Timid", ["Dark Pulse", "Sludge Bomb", "Focus Blast", "Ice Beam"],
         "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
-    mon("Gengar", "Choice Specs", "Levitate", "Timid", ["Shadow Ball", "Sludge Wave", "Energy Ball", "Thunderbolt"],
+    mon("Spectrier", "Life Orb", "Grim Neigh", "Timid", ["Nasty Plot", "Shadow Ball", "Dark Pulse", "Will-O-Wisp"],
         "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
     mon("Tyranitar", "Tyranitarite", "Sand Stream", "Jolly", ["Dragon Dance", "Stone Edge", "Crunch", "Fire Punch"],
         "4 HP / 252 Atk / 252 Spe"),
 ]
+# Since 0.22.0 (D69) three legendaries: Choice Scarf Chien-Pao, Choice Specs Spectrier and Darkrai's Hypnosis behind Mega
+# Tyranitar's Stealth Rock.
 RIVAL_TEAM[5] = [
     mon("Tyranitar", "Tyranitarite", "Sand Stream", "Adamant", ["Stealth Rock", "Stone Edge", "Knock Off", "Earthquake"],
         "252 HP / 252 Atk / 4 SpD"),
     mon("Crobat", "Heavy Duty Boots", "Infiltrator", "Jolly", ["Brave Bird", "Cross Poison", "U Turn", "Roost"],
         "4 HP / 252 Atk / 252 Spe"),
-    mon("Weavile", "Life Orb", "Infiltrator", "Jolly", ["Swords Dance", "Throat Chop", "Triple Axel", "Ice Shard"],
+    mon("Chien Pao", "Choice Scarf", "Sword Of Ruin", "Jolly", ["Icicle Crash", "Throat Chop", "Sacred Sword", "Ice Shard"],
         "4 HP / 252 Atk / 252 Spe"),
-    mon("Gengar", "Black Sludge", "Levitate", "Timid", ["Shadow Ball", "Sludge Wave", "Energy Ball", "Destiny Bond"],
+    mon("Spectrier", "Choice Specs", "Grim Neigh", "Timid", ["Shadow Ball", "Dark Pulse", "Hex", "Snarl"],
         "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
-    mon("Ursaluna", "Flame Orb", "Guts", "Adamant", ["Bulk Up", "Facade", "Headlong Rush", "Crunch"],
-        "252 HP / 252 Atk / 4 SpD"),
+    mon("Darkrai", "Focus Sash", "Bad Dreams", "Timid", ["Nasty Plot", "Dark Pulse", "Sludge Bomb", "Hypnosis"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
 ]
 
 # --- Kimono Girls: Ecruteak Dance Theater, one after another (8 badges, cap 85) ----------------------
@@ -918,81 +934,88 @@ KIMONO = {
 }
 
 # --- Elite Four and Lance (8 badges, cap 85) -----------------------------------------------------------
-# A whole Trick Room team, the Psychic master's mind games. Magic Bounce Xatu, Will's signature, leads: it reflects
-# the player's hazards, Taunt and status, puts up Reflect and Light Screen (Light Clay) and U-turns out.
+# Since 0.22.0 (D68) each of the four has three legendary-tier Pokemon and Lance four, box legendaries included.
+# Screens and setup, the Psychic master's mind games. Magic Bounce Xatu, Will's signature, leads: it reflects the
+# player's hazards, Taunt and status, puts up Reflect and Light Screen (Light Clay) and U-turns out; Focus Sash Azelf
+# lays Stealth Rock and Taunts; Calm Mind Lunala, Swords Dance Gallade and Mega Mewtwo Y set up behind the screens.
 WILL = [
     mon("Xatu", "Light Clay", "Magic Bounce", "Timid", ["Reflect", "Light Screen", "U-turn", "Psychic"],
         "252 HP / 4 Def / 252 Spe"),
-    mon("Bronzong", "Mental Herb", "Levitate", "Relaxed", ["Trick Room", "Stealth Rock", "Gyro Ball", "Earthquake"],
-        "252 HP / 252 Atk / 4 Def", ivs="31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe"),
-    mon("Exeggutor", "Sitrus Berry", "Harvest", "Quiet", ["Trick Room", "Leaf Storm", "Psychic", "Sludge Bomb"],
-        "252 HP / 252 SpA / 4 Def", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe"),
-    mon("Cresselia", "Leftovers", "Levitate", "Relaxed", ["Calm Mind", "Moonlight", "Psyshock", "Ice Beam"],
-        "252 HP / 252 Def / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe"),
-    mon("Farigiraf", "Life Orb", "Armor Tail", "Quiet", ["Trick Room", "Hyper Voice", "Psychic", "Sucker Punch"],
-        "252 HP / 252 SpA / 4 Def", ivs="31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe"),
-    mon("Slowbro", "Slowbronite", "Own Tempo", "Quiet", ["Scald", "Psyshock", "Fire Blast", "Slack Off"],
-        "252 HP / 252 SpA / 4 Def", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe"),
-]
-# Poison and pivots, the ninja's attrition.
-KOGA = [
-    mon("Crobat", "Black Sludge", "Infiltrator", "Jolly", ["Brave Bird", "Super Fang", "U Turn", "Taunt"],
+    mon("Azelf", "Focus Sash", "Levitate", "Hasty", ["Stealth Rock", "Taunt", "Psychic", "Explosion"],
+        "4 Atk / 252 SpA / 252 Spe"),
+    mon("Lunala", "Leftovers", "Shadow Shield", "Timid", ["Moongeist Beam", "Moonblast", "Calm Mind", "Roost"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Gallade", "Life Orb", "Sharpness", "Jolly", ["Swords Dance", "Psycho Cut", "Sacred Sword", "Shadow Sneak"],
         "4 HP / 252 Atk / 252 Spe"),
-    mon("Toxapex", "Rocky Helmet", "Regenerator", "Bold", ["Toxic Spikes", "Scald", "Recover", "Haze"],
+    mon("Reuniclus", "Life Orb", "Magic Guard", "Modest", ["Psyshock", "Focus Blast", "Shadow Ball", "Recover"],
+        "252 HP / 252 SpA / 4 Def", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Mewtwo", "Mewtwonite Y", "Pressure", "Timid", ["Psystrike", "Aura Sphere", "Ice Beam", "Calm Mind"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+]
+# Poison and pivots, the ninja's attrition. Toxapex lays Toxic Spikes and Regenerates; Pecharunt poisons into
+# confusion and Parting Shots out; Choice Specs Naganadel and Eternatus break walls; Mega Beedrill closes.
+KOGA = [
+    mon("Toxapex", "Black Sludge", "Regenerator", "Bold", ["Toxic Spikes", "Scald", "Recover", "Baneful Bunker"],
         "252 HP / 252 Def / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Pecharunt", "Rocky Helmet", "Poison Puppeteer", "Bold", ["Malignant Chain", "Shadow Ball", "Parting Shot", "Recover"],
+        "252 HP / 252 Def / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Naganadel", "Choice Specs", "Beast Boost", "Timid", ["Draco Meteor", "Sludge Wave", "Fire Blast", "U-turn"],
+        "4 HP / 252 SpA / 252 Spe"),
     mon("Muk Alola", "Assault Vest", "Poison Touch", "Adamant", ["Knock Off", "Poison Jab", "Ice Punch", "Shadow Sneak"],
         "252 HP / 252 Atk / 4 SpD"),
-    mon("Venomoth", "Focus Sash", "Tinted Lens", "Timid", ["Quiver Dance", "Bug Buzz", "Sludge Bomb", "Roost"],
-        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
-    mon("Munkidori", "Choice Specs", "Toxic Chain", "Timid", ["Sludge Bomb", "Psyshock", "Focus Blast", "U Turn"],
-        "4 HP / 252 SpA / 252 Spe"),
-    mon("Beedrill", "Beedrillite", "Sniper", "Jolly", ["Swords Dance", "Poison Jab", "U Turn", "Drill Run"],
+    mon("Eternatus", "Leftovers", "Pressure", "Modest", ["Dynamax Cannon", "Sludge Bomb", "Flamethrower", "Recover"],
+        "252 HP / 252 SpA / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Beedrill", "Beedrillite", "Sniper", "Jolly", ["Swords Dance", "Poison Jab", "U-turn", "Drill Run"],
         "4 HP / 252 Atk / 252 Spe"),
 ]
-# Fighting pressure with priority.
+# Fighting pressure with priority. Focus Sash Terrakion lays Stealth Rock; Hitmontop Fake Outs and Intimidates;
+# Koraidon's Orichalcum Pulse brings the sun for Choice Band Collision Course; Choice Scarf Urshifu's Wicked Blow
+# always crits; Bulk Up Conkeldurr and Mega Machamp, whose No Guard never misses.
 BRUNO = [
+    mon("Terrakion", "Focus Sash", "Justified", "Jolly", ["Stealth Rock", "Close Combat", "Stone Edge", "Earthquake"],
+        "4 HP / 252 Atk / 252 Spe"),
     mon("Hitmontop", "Rocky Helmet", "Intimidate", "Impish", ["Fake Out", "Close Combat", "Sucker Punch", "Rapid Spin"],
         "252 HP / 4 Atk / 252 Def"),
-    mon("Steelix", "Leftovers", "Sturdy", "Impish", ["Stealth Rock", "Heavy Slam", "Earthquake", "Stone Edge"],
-        "252 HP / 4 Atk / 252 Def"),
-    mon("Conkeldurr", "Flame Orb", "Guts", "Adamant", ["Facade", "Drain Punch", "Mach Punch", "Ice Punch"],
+    mon("Koraidon", "Choice Band", "Orichalcum Pulse", "Jolly", ["Collision Course", "Flare Blitz", "Outrage", "U-turn"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Urshifu Single Strike", "Choice Scarf", "Unseen Fist", "Jolly", ["Wicked Blow", "Close Combat", "Sucker Punch", "U-turn"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Conkeldurr", "Flame Orb", "Guts", "Adamant", ["Bulk Up", "Drain Punch", "Mach Punch", "Facade"],
         "252 HP / 252 Atk / 4 SpD"),
-    mon("Lucario", "Life Orb", "Justified", "Jolly", ["Swords Dance", "Close Combat", "Meteor Mash", "Bullet Punch"],
-        "4 HP / 252 Atk / 252 Spe"),
-    mon("Terrakion", "Choice Scarf", "Justified", "Jolly", ["Close Combat", "Stone Edge", "Earthquake", "Iron Head"],
-        "4 HP / 252 Atk / 252 Spe"),
     mon("Machamp", "Machampite", "No Guard", "Adamant", ["Close Combat", "Ice Punch", "Thunder Punch", "Bullet Punch"],
         "252 HP / 252 Atk / 4 SpD"),
 ]
-# Dark-type pressure, then Nasty Plot sweepers.
+# Dark-type pressure, then Nasty Plot sweepers. Ting-Lu lays Stealth Rock and Ruination halves; Umbreon Wishes; Swords
+# Dance Chien-Pao and Choice Band Honchkrow with Sucker Punch; Nasty Plot Darkrai, then Mega Houndoom.
 KAREN = [
+    mon("Ting Lu", "Leftovers", "Vessel Of Ruin", "Careful", ["Stealth Rock", "Ruination", "Earthquake", "Throat Chop"],
+        "252 HP / 4 Atk / 252 SpD"),
     mon("Umbreon", "Leftovers", "Inner Focus", "Calm", ["Foul Play", "Wish", "Protect", "Toxic"],
-        "252 HP / 4 Def / 252 SpD"),
-    mon("Vileplume", "Black Sludge", "Effect Spore", "Bold", ["Giga Drain", "Sludge Bomb", "Sleep Powder", "Leech Seed"],
-        "252 HP / 252 Def / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
-    mon("Honchkrow", "Choice Band", "Super Luck", "Adamant", ["Brave Bird", "Night Slash", "Sucker Punch", "U Turn"],
+        "252 HP / 4 Def / 252 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Chien Pao", "Focus Sash", "Sword Of Ruin", "Jolly", ["Swords Dance", "Icicle Crash", "Sucker Punch", "Sacred Sword"],
         "4 HP / 252 Atk / 252 Spe"),
-    mon("Gengar", "Focus Sash", "Levitate", "Timid", ["Nasty Plot", "Shadow Ball", "Sludge Bomb", "Focus Blast"],
-        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Honchkrow", "Choice Band", "Moxie", "Adamant", ["Brave Bird", "Night Slash", "Sucker Punch", "U-turn"],
+        "4 HP / 252 Atk / 252 Spe"),
     mon("Darkrai", "Life Orb", "Bad Dreams", "Timid", ["Nasty Plot", "Dark Pulse", "Sludge Bomb", "Focus Blast"],
         "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
-    mon("Houndoom", "Houndoominite", "Flash Fire", "Timid", ["Nasty Plot", "Dark Pulse", "Flamethrower", "Sludge Bomb"],
+    mon("Houndoom", "Houndoominite", "Flash Fire", "Timid", ["Nasty Plot", "Dark Pulse", "Fire Blast", "Sludge Bomb"],
         "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
 ]
-# The Champion's dragons, with his two legendary-tier Pokemon (P4). Mega Gyarados leads (Mold Breaker, Thunder Wave
-# for the fastest threat; tools/emurun/tests/mega_evolution.emu checks it Mega Evolves on turn 1); Focus Sash
-# Aerodactyl sets Stealth Rock and Taunts the player's own setters.
+# The Champion's dragons, with four legendary-tier Pokemon (P4). Mega Gyarados leads (Mold Breaker, Thunder Wave for
+# the fastest threat; tools/emurun/tests/mega_evolution.emu checks it Mega Evolves on turn 1); Dialga lays Stealth
+# Rock; Raging Bolt's Thunderclap strikes first and Volt Switch pivots; Latios; Dragon Dance Zygarde and Dragonite
+# close with Thousand Arrows and Extreme Speed.
 LANCE = [
     mon("Gyarados", "Gyaradosite", "Intimidate", "Jolly", ["Waterfall", "Crunch", "Earthquake", "Thunder Wave"],
         "4 HP / 252 Atk / 252 Spe"),
-    mon("Aerodactyl", "Focus Sash", "Unnerve", "Jolly", ["Stealth Rock", "Stone Edge", "Dual Wingbeat", "Taunt"],
-        "4 HP / 252 Atk / 252 Spe"),
-    mon("Charizard", "Heavy-Duty Boots", "Blaze", "Timid", ["Fire Blast", "Air Slash", "Dragon Pulse", "Scorching Sands"],
-        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
-    mon("Raging Bolt", "Booster Energy", "Protosynthesis", "Modest", ["Thunderclap", "Draco Meteor", "Thunderbolt", "Calm Mind"],
+    mon("Dialga", "Adamant Orb", "Pressure", "Modest", ["Draco Meteor", "Flash Cannon", "Fire Blast", "Stealth Rock"],
+        "252 HP / 252 SpA / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Raging Bolt", "Booster Energy", "Protosynthesis", "Modest", ["Thunderclap", "Draco Meteor", "Thunderbolt", "Volt Switch"],
         "252 HP / 252 SpA / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
     mon("Latios", "Soul Dew", "Levitate", "Timid", ["Draco Meteor", "Luster Purge", "Aura Sphere", "Recover"],
         "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Zygarde 50", "Life Orb", "Aura Break", "Adamant", ["Dragon Dance", "Thousand Arrows", "Outrage", "Extreme Speed"],
+        "4 HP / 252 Atk / 252 Spe"),
     mon("Dragonite", "Lum Berry", "Multiscale", "Adamant", ["Dragon Dance", "Extreme Speed", "Earthquake", "Outrage"],
         "4 HP / 252 Atk / 252 Spe"),
 ]
@@ -1508,35 +1531,38 @@ ROUTE_BOSSES = {
     ]),
 }
 
-# --- Red on Mt. Silver: the hardest battle in the game (DECISIONS.md D27) ------------------------
-# The hardest battle (D27), Heart & Soul's six. Pikachu leads with Fake Out and Volt Switch; Calm Mind Espeon, Curse
-# Snorlax, Venusaur (sleep) and Shell Smash Blastoise; Mega Charizard Y's Drought turns Mt. Silver's snow into sun for
-# its one-turn Solar Beam.
+# --- Red on Mt. Silver: the hardest battle in the game (DECISIONS.md D27, D70) -------------------
+# The hardest battle (D27): his classic six, maxed out in 0.22.0 (D70: "Red was super easy"). Every battle with him
+# starts in a permanent Psychic Terrain (STARTING_STATUS below): it blocks priority moves aimed at his grounded
+# Pokemon (Zippy Zap, Fake Out, Sucker Punch, Mach Punch...) and powers Espeon's Psychic moves, so he uses none of
+# his own. Pikachu leads and pivots out with Volt Switch; Calm Mind Espeon; Curse Snorlax; Venusaur puts a
+# Pokemon to sleep and drains; Shell Smash Blastoise; Mega Charizard Y's Drought turns Mt. Silver's snow into sun
+# for its one-turn Solar Beam (rule P6).
 RED_SIX = [
-    mon("Pikachu", "Light Ball", "Lightning Rod", "Hasty", ["Volt Tackle", "Surf", "Volt Switch", "Fake Out"],
-        "252 Atk / 4 SpA / 252 Spe"),
+    mon("Pikachu", "Light Ball", "Lightning Rod", "Timid", ["Thunderbolt", "Surf", "Grass Knot", "Volt Switch"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
     mon("Espeon", "Life Orb", "Magic Bounce", "Timid", ["Psychic", "Dazzling Gleam", "Shadow Ball", "Calm Mind"],
         "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
     mon("Snorlax", "Chesto Berry", "Thick Fat", "Careful", ["Curse", "Body Slam", "Earthquake", "Rest"],
         "252 HP / 4 Atk / 252 SpD"),
-    mon("Venusaur", "Life Orb", "Overgrow", "Modest", ["Sleep Powder", "Giga Drain", "Sludge Bomb", "Weather Ball"],
-        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Venusaur", "Black Sludge", "Overgrow", "Bold", ["Sleep Powder", "Giga Drain", "Sludge Bomb", "Synthesis"],
+        "252 HP / 252 Def / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
     mon("Blastoise", "White Herb", "Torrent", "Modest", ["Shell Smash", "Hydro Pump", "Ice Beam", "Aura Sphere"],
         "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
     mon("Charizard", "Charizardite Y", "Blaze", "Timid", ["Fire Blast", "Solar Beam", "Focus Blast", "Roost"],
         "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
 ]
-# Red's rematch after the Sinjoh story: the same six and plan as his first battle (D27), with Earth Power on
-# Venusaur for the Fire and Steel types.
+# Red's rematch after the Sinjoh story: the same six and plan (D27), Earth Power on Venusaur for the Fire and Steel
+# types.
 RED_POSTOBC = [
-    mon("Pikachu", "Light Ball", "Lightning Rod", "Hasty", ["Volt Tackle", "Surf", "Volt Switch", "Fake Out"],
-        "252 Atk / 4 SpA / 252 Spe"),
+    mon("Pikachu", "Light Ball", "Lightning Rod", "Timid", ["Thunderbolt", "Surf", "Grass Knot", "Volt Switch"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
     mon("Espeon", "Life Orb", "Magic Bounce", "Timid", ["Psychic", "Dazzling Gleam", "Shadow Ball", "Calm Mind"],
         "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
     mon("Snorlax", "Chesto Berry", "Thick Fat", "Careful", ["Curse", "Body Slam", "Earthquake", "Rest"],
         "252 HP / 4 Atk / 252 SpD"),
-    mon("Venusaur", "Life Orb", "Overgrow", "Modest", ["Sleep Powder", "Giga Drain", "Sludge Bomb", "Earth Power"],
-        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Venusaur", "Black Sludge", "Overgrow", "Bold", ["Sleep Powder", "Giga Drain", "Sludge Bomb", "Earth Power"],
+        "252 HP / 252 Def / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
     mon("Blastoise", "White Herb", "Torrent", "Modest", ["Shell Smash", "Hydro Pump", "Ice Beam", "Aura Sphere"],
         "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
     mon("Charizard", "Charizardite Y", "Blaze", "Timid", ["Fire Blast", "Solar Beam", "Focus Blast", "Roost"],
@@ -1911,156 +1937,155 @@ BLUE_POSTOBC = [
     mon("Marowak Alola", "Thick Club", "Rock Head", "Adamant", ["Shadow Bone", "Flare Blitz", "Earthquake", "Swords Dance"]),
 ]
 
-# Psychic Terrain: Focus Sash Azelf sets Stealth Rock, Taunts and U-turns; Choice Specs Tapu Lele, Assault Vest
-# Slowking, Magic Bounce Xatu, Swords Dance Gallade and Mega Gardevoir.
+# All six legendary (D68). Deoxys lays Stealth Rock and Taunts; Tapu Lele's Psychic Surge powers Choice Specs Psychic;
+# Hoopa breaks walls; Calm Mind Lunala; Solgaleo's Full Metal Body; Bulk Up Mega Mewtwo X closes.
 WILL_2 = [
-    mon("Azelf", "Focus Sash", "Levitate", "Hasty", ["Stealth Rock", "Taunt", "Psychic", "U Turn"],
+    mon("Deoxys Speed", "Focus Sash", "Pressure", "Timid", ["Stealth Rock", "Taunt", "Psycho Boost", "Extreme Speed"],
         "4 Atk / 252 SpA / 252 Spe"),
     mon("Tapu Lele", "Choice Specs", "Psychic Surge", "Timid", ["Psychic", "Moonblast", "Focus Blast", "Shadow Ball"],
         "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
-    mon("Slowking Galar", "Assault Vest", "Regenerator", "Calm", ["Sludge Bomb", "Psyshock", "Fire Blast", "Power Gem"],
-        "252 HP / 4 SpA / 252 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
-    mon("Xatu", "Rocky Helmet", "Magic Bounce", "Bold", ["Psychic", "Thunder Wave", "U Turn", "Roost"],
-        "252 HP / 252 Def / 4 SpD"),
-    mon("Gallade", "Life Orb", "Sharpness", "Jolly", ["Swords Dance", "Sacred Sword", "Psycho Cut", "Shadow Sneak"],
+    mon("Hoopa Unbound", "Choice Band", "Magician", "Adamant", ["Hyperspace Fury", "Zen Headbutt", "Drain Punch", "Gunk Shot"],
         "4 HP / 252 Atk / 252 Spe"),
-    mon("Gardevoir", "Gardevoirite", "Trace", "Timid", ["Hyper Voice", "Psyshock", "Mystical Fire", "Calm Mind"],
+    mon("Lunala", "Leftovers", "Shadow Shield", "Timid", ["Moongeist Beam", "Psyshock", "Calm Mind", "Roost"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Solgaleo", "Weakness Policy", "Full Metal Body", "Adamant", ["Sunsteel Strike", "Psychic Fangs", "Flare Blitz", "Morning Sun"],
+        "252 HP / 252 Atk / 4 SpD"),
+    mon("Mewtwo", "Mewtwonite X", "Pressure", "Jolly", ["Bulk Up", "Zen Headbutt", "Drain Punch", "Ice Punch"],
+        "4 HP / 252 Atk / 252 Spe"),
+]
+
+# All six legendary (D68), the stronger rematch. Deoxys lays Stealth Rock; Nasty Plot Azelf pivots; Calm Mind Lugia and
+# Necrozma; Lunala's Power Herb Meteor Beam; Mega Mewtwo Y closes.
+WILL_POSTOBC = [
+    mon("Deoxys Speed", "Focus Sash", "Pressure", "Hasty", ["Stealth Rock", "Psycho Boost", "Knock Off", "Extreme Speed"]),
+    mon("Azelf", "Life Orb", "Levitate", "Timid", ["Nasty Plot", "Psychic", "Flamethrower", "U-turn"]),
+    mon("Lugia", "Leftovers", "Multiscale", "Timid", ["Aeroblast", "Psychic", "Calm Mind", "Roost"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Necrozma", "Weakness Policy", "Prism Armor", "Modest", ["Photon Geyser", "Earth Power", "Calm Mind", "Moonlight"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Lunala", "Power Herb", "Shadow Shield", "Timid", ["Meteor Beam", "Moongeist Beam", "Moonblast", "Roost"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Mewtwo", "Mewtwonite Y", "Pressure", "Timid", ["Psystrike", "Aura Sphere", "Fire Blast", "Recover"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+]
+
+# All six legendary (D68): poison and attrition. Nihilego lays Stealth Rock and Toxic Spikes; Pecharunt Parting Shots;
+# Nasty Plot Naganadel; Eternatus; Okidogi; Swords Dance Arceus with Extreme Speed closes.
+KOGA_2 = [
+    mon("Nihilego", "Focus Sash", "Beast Boost", "Timid", ["Stealth Rock", "Toxic Spikes", "Power Gem", "Sludge Wave"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Pecharunt", "Black Sludge", "Poison Puppeteer", "Bold", ["Malignant Chain", "Hex", "Parting Shot", "Recover"],
+        "252 HP / 252 Def / 4 SpD"),
+    mon("Naganadel", "Life Orb", "Beast Boost", "Timid", ["Nasty Plot", "Draco Meteor", "Sludge Wave", "Fire Blast"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Eternatus", "Black Sludge", "Pressure", "Timid", ["Dynamax Cannon", "Sludge Bomb", "Fire Blast", "Recover"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Arceus Poison", "Toxic Plate", "Multitype", "Jolly", ["Swords Dance", "Extreme Speed", "Gunk Shot", "Earthquake"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Okidogi", "Assault Vest", "Toxic Chain", "Adamant", ["Drain Punch", "Gunk Shot", "Knock Off", "Ice Punch"],
+        "252 HP / 252 Atk / 4 SpD"),
+]
+
+# All six legendary (D68), the stronger rematch. Nihilego's Meteor Beam and Toxic Spikes; Eternatus; Munkidori
+# Fake Outs and pivots, as Fezandipiti does; Pecharunt; Calm Mind Arceus closes.
+KOGA_POSTOBC = [
+    mon("Nihilego", "Power Herb", "Beast Boost", "Timid", ["Meteor Beam", "Sludge Wave", "Power Gem", "Toxic Spikes"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Eternatus", "Leftovers", "Pressure", "Modest", ["Dynamax Cannon", "Sludge Wave", "Flamethrower", "Recover"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Arceus Poison", "Toxic Plate", "Multitype", "Timid", ["Calm Mind", "Sludge Bomb", "Earth Power", "Recover"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Munkidori", "Focus Sash", "Toxic Chain", "Timid", ["Fake Out", "Sludge Bomb", "Psychic", "U-turn"]),
+    mon("Fezandipiti", "Heavy-Duty Boots", "Toxic Chain", "Jolly", ["Play Rough", "Gunk Shot", "Roost", "U-turn"]),
+    mon("Pecharunt", "Leftovers", "Poison Puppeteer", "Bold", ["Malignant Chain", "Shadow Ball", "Parting Shot", "Recover"]),
+]
+
+# All six legendary (D68): Fighting pressure. Great Tusk lays Stealth Rock; Iron Hands Fake Outs; Swords Dance Koraidon
+# in its own sun; Urshifu's Surging Strikes always crit; Marshadow steals boosts; Zamazenta closes.
+BRUNO_2 = [
+    mon("Great Tusk", "Booster Energy", "Protosynthesis", "Jolly", ["Stealth Rock", "Headlong Rush", "Close Combat", "Rapid Spin"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Iron Hands", "Booster Energy", "Quark Drive", "Adamant", ["Fake Out", "Drain Punch", "Wild Charge", "Ice Punch"],
+        "252 HP / 252 Atk / 4 SpD"),
+    mon("Koraidon", "Life Orb", "Orichalcum Pulse", "Jolly", ["Swords Dance", "Collision Course", "Flare Blitz", "Dragon Claw"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Urshifu Rapid Strike", "Choice Band", "Unseen Fist", "Jolly", ["Surging Strikes", "Close Combat", "Aqua Jet", "U-turn"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Marshadow", "Lum Berry", "Technician", "Jolly", ["Spectral Thief", "Close Combat", "Shadow Sneak", "Bulk Up"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Zamazenta Hero", "Leftovers", "Dauntless Shield", "Jolly", ["Close Combat", "Crunch", "Stone Edge", "Howl"],
+        "4 HP / 252 Atk / 252 Spe"),
+]
+
+# All six legendary (D68), the stronger rematch. Terrakion lays Stealth Rock; Bulk Up Buzzwole; Choice Scarf Koraidon;
+# Choice Band Urshifu; Pheromosa; Crowned Zamazenta closes.
+BRUNO_POSTOBC = [
+    mon("Terrakion", "Focus Sash", "Justified", "Jolly", ["Stealth Rock", "Close Combat", "Stone Edge", "Quick Attack"]),
+    mon("Buzzwole", "Leftovers", "Beast Boost", "Impish", ["Bulk Up", "Drain Punch", "Leech Life", "Ice Punch"]),
+    mon("Koraidon", "Choice Scarf", "Orichalcum Pulse", "Jolly", ["Collision Course", "Flare Blitz", "Outrage", "U-turn"]),
+    mon("Urshifu Single Strike", "Choice Band", "Unseen Fist", "Jolly", ["Wicked Blow", "Close Combat", "Sucker Punch", "U-turn"]),
+    mon("Pheromosa", "Life Orb", "Beast Boost", "Jolly", ["Close Combat", "Lunge", "Ice Beam", "Poison Jab"]),
+    mon("Zamazenta Crowned", "Rusted Shield", "Dauntless Shield", "Jolly", ["Iron Head", "Close Combat", "Crunch", "Howl"]),
+]
+
+# All six legendary (D68): Dark pressure. Ting-Lu lays Spikes; Yveltal pivots; Choice Specs Hoopa; Swords Dance
+# Chien-Pao; Dragon Dance Roaring Moon; Nasty Plot Darkrai closes.
+KAREN_2 = [
+    mon("Ting Lu", "Leftovers", "Vessel Of Ruin", "Careful", ["Spikes", "Ruination", "Earthquake", "Whirlwind"],
+        "252 HP / 4 Atk / 252 SpD"),
+    mon("Yveltal", "Life Orb", "Dark Aura", "Naive", ["Dark Pulse", "Oblivion Wing", "Sucker Punch", "U-turn"],
+        "252 Atk / 4 SpA / 252 Spe"),
+    mon("Hoopa Unbound", "Choice Specs", "Magician", "Modest", ["Dark Pulse", "Psychic", "Focus Blast", "Gunk Shot"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Chien Pao", "Life Orb", "Sword Of Ruin", "Jolly", ["Swords Dance", "Icicle Crash", "Throat Chop", "Sacred Sword"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Roaring Moon", "Booster Energy", "Protosynthesis", "Jolly", ["Dragon Dance", "Knock Off", "Acrobatics", "Earthquake"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Darkrai", "Focus Sash", "Bad Dreams", "Timid", ["Nasty Plot", "Dark Pulse", "Ice Beam", "Hypnosis"],
         "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
 ]
 
-# Psychic legends behind screens.
-WILL_POSTOBC = [
-    mon("Uxie", "Light Clay", "Levitate", "Impish", ["Reflect", "Light Screen", "Stealth Rock", "U Turn"]),
-    mon("Espathra", "Leftovers", "Speed Boost", "Timid", ["Calm Mind", "Stored Power", "Dazzling Gleam", "Roost"],
-        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
-    mon("Reuniclus", "Life Orb", "Magic Guard", "Modest", ["Psyshock", "Focus Blast", "Shadow Ball", "Recover"],
-        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
-    mon("Iron Leaves", "Choice Band", "Sharpness", "Jolly", ["Psyblade", "Leaf Blade", "Sacred Sword", "X Scissor"]),
-    mon("Gallade", "Life Orb", "Sharpness", "Jolly", ["Sacred Sword", "Psycho Cut", "Night Slash", "Shadow Sneak"]),
-    mon("Latias", "Latiasite", "Levitate", "Timid", ["Calm Mind", "Mist Ball", "Dragon Pulse", "Recover"],
-        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
-]
-
-# Tentacruel lays Toxic Spikes and spins; Corrosion Crobat badly poisons even Steel types and
-# U-turns. Galarian Weezing burns and walls Dragons; Overqwil's Barb Barrage doubles on poisoned
-# foes. Sheer Force Nidoking breaks walls, and Mega Beedrill's Adaptability strikes last.
-KOGA_2 = [
-    mon("Tentacruel", "Black Sludge", "Clear Body", "Timid", ["Toxic Spikes", "Knock Off", "Rapid Spin", "Sludge Bomb"],
-        "252 HP / 4 SpA / 252 Spe"),
-    mon("Crobat", "Heavy Duty Boots", "Corrosion", "Jolly", ["Brave Bird", "U Turn", "Toxic", "Roost"],
-        "4 HP / 252 Atk / 252 Spe"),
-    mon("Weezing Galar", "Rocky Helmet", "Levitate", "Bold", ["Will O Wisp", "Strange Steam", "Fire Blast", "Pain Split"],
-        "252 HP / 252 Def / 4 SpD"),
-    mon("Overqwil", "Life Orb", "Intimidate", "Adamant", ["Swords Dance", "Barb Barrage", "Crunch", "Aqua Jet"],
-        "4 HP / 252 Atk / 252 Spe"),
-    mon("Nidoking", "Life Orb", "Sheer Force", "Timid", ["Earth Power", "Sludge Wave", "Ice Beam", "Flamethrower"],
-        "4 HP / 252 SpA / 252 Spe"),
-    mon("Beedrill", "Beedrillite", "Sniper", "Jolly", ["Poison Jab", "U Turn", "Drill Run", "Knock Off"],
-        "252 Atk / 4 SpD / 252 Spe"),
-]
-
-# Poison legends: the Loyal Three. Focus Sash Munkidori leads with Fake Out and U-turns; Crobat (Taunt) and
-# Fezandipiti U-turn; Bulk Up Okidogi, Sniper Drapion and Mega Beedrill Swords Dance; Toxic Chain on all three of
-# the Loyal Three.
-KOGA_POSTOBC = [
-    mon("Munkidori", "Focus Sash", "Toxic Chain", "Timid", ["Fake Out", "Sludge Bomb", "Psyshock", "U Turn"]),
-    mon("Crobat", "Heavy Duty Boots", "Infiltrator", "Jolly", ["Brave Bird", "U Turn", "Taunt", "Roost"]),
-    mon("Okidogi", "Leftovers", "Toxic Chain", "Careful", ["Bulk Up", "Drain Punch", "Gunk Shot", "Knock Off"]),
-    mon("Drapion", "Scope Lens", "Sniper", "Jolly", ["Swords Dance", "Night Slash", "Cross Poison", "Earthquake"]),
-    mon("Fezandipiti", "Heavy Duty Boots", "Toxic Chain", "Careful", ["Play Rough", "Gunk Shot", "U Turn", "Roost"]),
-    mon("Beedrill", "Beedrillite", "Sniper", "Jolly", ["Swords Dance", "Poison Jab", "Drill Run", "Knock Off"]),
-]
-
-# Focus Sash Cobalion (Steel blunts Psychic and Fairy moves) sets Stealth Rock and Volt Switches.
-# White Herb Hawlucha's Close Combat turns on Unburden after Swords Dance; Guts Conkeldurr has Mach
-# Punch; Nasty Plot Infernape hits physical walls. Choice Scarf Urshifu revenge-kills Psychics, and
-# Mega Lucario's Adaptability (his Mega, as in his first team) closes.
-BRUNO_2 = [
-    mon("Cobalion", "Focus Sash", "Sharpness", "Jolly", ["Stealth Rock", "Sacred Sword", "Iron Head", "Volt Switch"],
-        "4 HP / 252 Atk / 252 Spe"),
-    mon("Hawlucha", "White Herb", "Unburden", "Jolly", ["Swords Dance", "Close Combat", "Acrobatics", "Poison Jab"],
-        "4 HP / 252 Atk / 252 Spe"),
-    mon("Conkeldurr", "Flame Orb", "Guts", "Adamant", ["Mach Punch", "Drain Punch", "Knock Off", "Ice Punch"],
-        "252 HP / 252 Atk / 4 SpD"),
-    mon("Infernape", "Life Orb", "Blaze", "Timid", ["Nasty Plot", "Fire Blast", "Aura Sphere", "Grass Knot"],
-        "4 HP / 252 SpA / 252 Spe"),
-    mon("Urshifu Single Strike", "Choice Scarf", "Unseen Fist", "Jolly", ["Wicked Blow", "Close Combat", "U Turn", "Iron Head"],
-        "4 HP / 252 Atk / 252 Spe"),
-    mon("Lucario", "Lucarionite", "Inner Focus", "Jolly", ["Swords Dance", "Close Combat", "Meteor Mash", "Extreme Speed"],
-        "4 HP / 252 Atk / 252 Spe"),
-]
-
-# Booster Energy Great Tusk sets Stealth Rock and spins away hazards; Bulk Up Buzzwole heals with
-# Drain Punch and Leech Life. Choice Band No Guard Machamp and Choice Specs Lucario break physical
-# and special walls; Scrappy Flamigo U-turns. Huge Power Mega Medicham finishes, with Bullet Punch
-# for Fairies.
-BRUNO_POSTOBC = [
-    mon("Great Tusk", "Booster Energy", "Protosynthesis", "Jolly", ["Stealth Rock", "Rapid Spin", "Headlong Rush", "Close Combat"]),
-    mon("Buzzwole", "Leftovers", "Beast Boost", "Careful", ["Bulk Up", "Drain Punch", "Leech Life", "Ice Punch"]),
-    mon("Machamp", "Choice Band", "No Guard", "Adamant", ["Close Combat", "Stone Edge", "Knock Off", "Bullet Punch"]),
-    mon("Lucario", "Choice Specs", "Inner Focus", "Timid", ["Dark Pulse", "Aura Sphere", "Flash Cannon", "Vacuum Wave"]),
-    mon("Flamigo", "Life Orb", "Scrappy", "Jolly", ["Brave Bird", "Close Combat", "U Turn", "Roost"]),
-    mon("Medicham", "Medichamite", "Huge Power", "Jolly", ["High Jump Kick", "Zen Headbutt", "Ice Punch", "Bullet Punch"]),
-]
-
-# Prankster Grimmsnarl sets Reflect and Light Screen, then Parting Shots into a sweeper. Focus Sash
-# Weavile Swords Dances and has Ice Shard for Dragons; Booster Energy Iron Jugulis and Choice Scarf
-# Moxie Krookodile attack behind the screens, then Mega Houndoom's Dark Aura Nasty Plot. Supreme
-# Overlord Kingambit comes last, stronger for every fallen ally.
-KAREN_2 = [
-    mon("Grimmsnarl", "Light Clay", "Prankster", "Careful", ["Reflect", "Light Screen", "Parting Shot", "Spirit Break"],
-        "252 HP / 4 Atk / 252 SpD"),
-    mon("Weavile", "Focus Sash", "Infiltrator", "Jolly", ["Swords Dance", "Knock Off", "Triple Axel", "Ice Shard"],
-        "4 HP / 252 Atk / 252 Spe"),
-    mon("Iron Jugulis", "Booster Energy", "Quark Drive", "Timid", ["Hurricane", "Dark Pulse", "Earth Power", "Flamethrower"],
-        "4 HP / 252 SpA / 252 Spe"),
-    mon("Krookodile", "Choice Scarf", "Moxie", "Jolly", ["Earthquake", "Knock Off", "Close Combat", "Stone Edge"],
-        "4 HP / 252 Atk / 252 Spe"),
-    mon("Houndoom", "Houndoominite", "Flash Fire", "Timid", ["Nasty Plot", "Dark Pulse", "Fire Blast", "Sludge Bomb"],
-        "4 HP / 252 SpA / 252 Spe"),
-    mon("Kingambit", "Leftovers", "Supreme Overlord", "Adamant", ["Kowtow Cleave", "Sucker Punch", "Iron Head", "Low Kick"],
-        "252 HP / 252 Atk / 4 SpD"),
-]
-
-# Ting-Lu sets Stealth Rock, halves HP with Ruination and Heavy Slams Fairies; it and Chien-Pao
-# weaken the player with their Ruin abilities. Protean Meowscarada's Play Rough hits Fighting
-# types, Incineroar Fake Outs and Parting Shots, Nasty Plot Galarian Moltres sweeps, and Mega
-# Tyranitar Dragon Dances to finish.
+# All six legendary (D68), the stronger rematch. Ting-Lu lays Stealth Rock; Choice Specs Yveltal and Choice Band
+# Chien-Pao; Iron Jugulis pivots; Choice Scarf Darkrai; Dragon Dance Roaring Moon closes.
 KAREN_POSTOBC = [
-    mon("Ting Lu", "Leftovers", "Vessel Of Ruin", "Careful", ["Stealth Rock", "Ruination", "Earthquake", "Heavy Slam"]),
-    mon("Chien Pao", "Life Orb", "Sword Of Ruin", "Jolly", ["Swords Dance", "Icicle Crash", "Sucker Punch", "Sacred Sword"]),
-    mon("Meowscarada", "Choice Band", "Protean", "Jolly", ["Flower Trick", "Knock Off", "Play Rough", "U Turn"]),
-    mon("Incineroar", "Heavy Duty Boots", "Intimidate", "Careful", ["Fake Out", "Knock Off", "Flare Blitz", "Parting Shot"]),
-    mon("Moltres Galar", "Heavy Duty Boots", "Berserk", "Timid", ["Nasty Plot", "Fiery Wrath", "Air Slash", "Agility"]),
-    mon("Tyranitar", "Tyranitarite", "Sand Stream", "Jolly", ["Dragon Dance", "Stone Edge", "Knock Off", "Earthquake"]),
-]
-
-# Dragons behind screens: Latias sets Reflect and Light Screen and paralyses; Choice Specs Hydreigon U-turns;
-# Gouging Fire, Choice Scarf Haxorus, Mega Salamence (Dragon Dance) and Choice Band Dragonite (Extreme Speed) hit.
-LANCE_2 = [
-    mon("Latias", "Light Clay", "Levitate", "Timid", ["Reflect", "Light Screen", "Draco Meteor", "Thunder Wave"],
-        "252 HP / 4 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
-    mon("Hydreigon", "Choice Specs", "Levitate", "Timid", ["Draco Meteor", "Dark Pulse", "Fire Blast", "U Turn"],
-        "4 HP / 252 SpA / 252 Spe"),
-    mon("Gouging Fire", "Booster Energy", "Protosynthesis", "Adamant", ["Flare Blitz", "Dragon Claw", "Earthquake", "Morning Sun"],
-        "252 HP / 252 Atk / 4 SpD"),
-    mon("Haxorus", "Choice Scarf", "Mold Breaker", "Jolly", ["Outrage", "Earthquake", "Close Combat", "Poison Jab"],
-        "4 HP / 252 Atk / 252 Spe"),
-    mon("Salamence", "Salamencite", "Intimidate", "Adamant", ["Dragon Dance", "Double Edge", "Earthquake", "Dragon Claw"],
-        "4 HP / 252 Atk / 252 Spe"),
-    mon("Dragonite", "Choice Band", "Multiscale", "Adamant", ["Extreme Speed", "Outrage", "Earthquake", "Iron Head"],
-        "252 HP / 252 Atk / 4 Def"),
-]
-
-# The postgame Champion's dragons at 100, without EVs (V4: only Red has them at K).
-LANCE_POSTOBC = [
-    mon("Archaludon", "Custap Berry", "Sturdy", "Modest", ["Stealth Rock", "Draco Meteor", "Flash Cannon", "Thunderbolt"],
+    mon("Ting Lu", "Leftovers", "Vessel Of Ruin", "Careful", ["Stealth Rock", "Ruination", "Heavy Slam", "Whirlwind"]),
+    mon("Yveltal", "Choice Specs", "Dark Aura", "Timid", ["Dark Pulse", "Oblivion Wing", "Focus Blast", "U-turn"]),
+    mon("Chien Pao", "Choice Band", "Sword Of Ruin", "Jolly", ["Icicle Crash", "Throat Chop", "Sucker Punch", "Sacred Sword"]),
+    mon("Iron Jugulis", "Booster Energy", "Quark Drive", "Timid", ["Hurricane", "Dark Pulse", "Earth Power", "U-turn"]),
+    mon("Darkrai", "Choice Scarf", "Bad Dreams", "Timid", ["Dark Pulse", "Sludge Bomb", "Focus Blast", "Ice Beam"],
         ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
-    mon("Baxcalibur", "Choice Band", "Thermal Exchange", "Jolly", ["Glaive Rush", "Icicle Crash", "Earthquake", "Ice Shard"]),
-    mon("Walking Wake", "Booster Energy", "Protosynthesis", "Timid", ["Surf", "Draco Meteor", "Flamethrower", "Flip Turn"]),
-    mon("Dragonite", "Heavy-Duty Boots", "Multiscale", "Adamant", ["Extreme Speed", "Dual Wingbeat", "Earthquake", "Roost"]),
-    mon("Noivern", "Choice Specs", "Infiltrator", "Timid", ["Draco Meteor", "Air Slash", "Flamethrower", "U-turn"]),
-    mon("Charizard", "Charizardite X", "Blaze", "Jolly", ["Dragon Dance", "Flare Blitz", "Dragon Claw", "Thunder Punch"]),
+    mon("Roaring Moon", "Life Orb", "Protosynthesis", "Jolly", ["Dragon Dance", "Knock Off", "Acrobatics", "Iron Head"]),
+]
+
+# All six legendary (D68): the Champion's dragons. Dialga lays Stealth Rock; Palkia; Dragon Dance Rayquaza with
+# Extreme Speed; Raging Bolt's Thunderclap; Choice Specs Regidrago; Mega Latios closes.
+LANCE_2 = [
+    mon("Dialga", "Leftovers", "Pressure", "Modest", ["Stealth Rock", "Draco Meteor", "Flash Cannon", "Thunderbolt"],
+        "252 HP / 252 SpA / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Palkia", "Lustrous Orb", "Pressure", "Modest", ["Spacial Rend", "Hydro Pump", "Thunderbolt", "Fire Blast"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Rayquaza", "Life Orb", "Air Lock", "Adamant", ["Dragon Dance", "Extreme Speed", "Outrage", "Earthquake"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Raging Bolt", "Booster Energy", "Protosynthesis", "Modest", ["Thunderclap", "Draco Meteor", "Thunderbolt", "Calm Mind"],
+        "252 HP / 252 SpA / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Regidrago", "Choice Specs", "Dragons Maw", "Modest", ["Dragon Energy", "Draco Meteor", "Earth Power", "Dragon Pulse"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Latios", "Latiosite", "Levitate", "Timid", ["Draco Meteor", "Psychic", "Aura Sphere", "Recover"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+]
+
+# All six legendary (D68), the stronger rematch: the Origin forms. Dialga lays Stealth Rock; Palkia; Giratina Defogs and
+# burns; Choice Band Rayquaza; Dragon Dance Zygarde; Mega Latias closes.
+LANCE_POSTOBC = [
+    mon("Dialga Origin", "Adamant Crystal", "Pressure", "Modest", ["Stealth Rock", "Draco Meteor", "Flash Cannon", "Fire Blast"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Palkia Origin", "Lustrous Globe", "Pressure", "Modest", ["Spacial Rend", "Hydro Pump", "Thunder", "Fire Blast"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Giratina Origin", "Griseous Core", "Levitate", "Timid", ["Shadow Force", "Draco Meteor", "Will-O-Wisp", "Defog"]),
+    mon("Rayquaza", "Choice Band", "Air Lock", "Adamant", ["Outrage", "Extreme Speed", "Earthquake", "Dragon Claw"]),
+    mon("Zygarde 50", "Leftovers", "Aura Break", "Adamant", ["Dragon Dance", "Thousand Arrows", "Outrage", "Substitute"]),
+    mon("Latias", "Latiasite", "Levitate", "Timid", ["Draco Meteor", "Psyshock", "Calm Mind", "Recover"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
 ]
 
 # A temple bell, a haunted stump and the tower's Bellsprout. Eviolite Bronzor leads with Stealth Rock, Rock Tomb for
@@ -2071,20 +2096,17 @@ LI = [
     mon("Weepinbell", "Liechi Berry", "Gluttony", "Adamant", ["Sleep Powder", "Bullet Seed", "Poison Jab", "Strength Sap"]),
 ]
 
-# The rival's 6th battle: Mt. Moon, his Victory Road six grown up: Boots Crobat Taunts and U-turns,
-# Life Orb Weavile
-# strips items and has Ice Shard, Gengar burns the Fighting types Weavile and Tyranitar fear.
-# Guts Ursaluna (his Ursaring evolved) and Dragon Dance Mega Tyranitar break walls;
-# Choice Specs Typhlosion closes with Eruption.
+# The rival's 6th battle, on Mt. Moon after the Johto League. Since 0.22.0 (D69) four legendaries: Yveltal pivots,
+# Choice Scarf Spectrier, Swords Dance Chien-Pao with Sucker Punch and Ice Shard, Hoopa, then Mega Tyranitar.
 RIVAL_TEAM[6] = [
-    mon("Crobat", "Heavy Duty Boots", "Infiltrator", "Jolly", ["Brave Bird", "Cross Poison", "U Turn", "Taunt"],
-        "252 Atk / 4 SpD / 252 Spe"),
-    mon("Weavile", "Life Orb", "Infiltrator", "Jolly", ["Knock Off", "Triple Axel", "Ice Shard", "Low Kick"],
-        "252 Atk / 4 SpD / 252 Spe"),
-    mon("Gengar", "Life Orb", "Levitate", "Timid", ["Shadow Ball", "Sludge Wave", "Dazzling Gleam", "Will O Wisp"],
-        "252 SpA / 4 SpD / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
-    mon("Ursaluna", "Flame Orb", "Guts", "Adamant", ["Facade", "Headlong Rush", "Ice Punch", "Fire Punch"],
-        "252 HP / 252 Atk / 4 SpD"),
+    mon("Yveltal", "Heavy-Duty Boots", "Dark Aura", "Timid", ["Oblivion Wing", "Dark Pulse", "Roost", "U-turn"],
+        "4 Atk / 252 SpA / 252 Spe"),
+    mon("Spectrier", "Choice Scarf", "Grim Neigh", "Timid", ["Shadow Ball", "Dark Pulse", "Hex", "Snarl"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Chien Pao", "Focus Sash", "Sword Of Ruin", "Jolly", ["Swords Dance", "Icicle Crash", "Sucker Punch", "Ice Shard"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Hoopa Unbound", "Life Orb", "Magician", "Adamant", ["Hyperspace Fury", "Gunk Shot", "Drain Punch", "Zen Headbutt"],
+        "4 HP / 252 Atk / 252 Spe"),
     mon("Tyranitar", "Tyranitarite", "Sand Stream", "Jolly", ["Dragon Dance", "Stone Edge", "Knock Off", "Ice Punch"],
         "252 Atk / 4 SpD / 252 Spe"),
 ]
@@ -2097,22 +2119,20 @@ RIVAL_STARTER[6] = {
                      "252 HP / 252 SpA / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
 }
 
-# The rival's 7th battle: Indigo Plateau, his best: Focus Sash Crobat sets Tailwind and Taunts,
-# Weavile has Fake Out
-# and Ice Shard, Choice Specs Gengar breaks the walls his physical attackers can't. Booster
-# Energy Roaring Moon Dragon Dances (Iron Head for Fairies), Mega Tyranitar lays Stealth Rock;
-# Choice Scarf Typhlosion's Eruption closes.
+# The rival's 7th battle, at the Indigo Plateau, his best. Since 0.22.0 (D69) four legendaries: Mega Tyranitar lays
+# Stealth Rock; Dragon Dance Roaring Moon; Yveltal; Nasty Plot Spectrier; Swords Dance Chien-Pao with Ice Shard; his
+# starter's line closes.
 RIVAL_TEAM[7] = [
-    mon("Crobat", "Focus Sash", "Infiltrator", "Jolly", ["Tailwind", "Taunt", "Brave Bird", "U Turn"],
-        "252 Atk / 4 SpD / 252 Spe"),
-    mon("Weavile", "Life Orb", "Infiltrator", "Jolly", ["Fake Out", "Knock Off", "Triple Axel", "Ice Shard"],
-        "252 Atk / 4 SpD / 252 Spe"),
-    mon("Gengar", "Choice Specs", "Levitate", "Timid", ["Shadow Ball", "Sludge Wave", "Focus Blast", "Thunderbolt"],
-        "252 SpA / 4 SpD / 252 Spe"),
-    mon("Roaring Moon", "Booster Energy", "Protosynthesis", "Jolly", ["Dragon Dance", "Knock Off", "Acrobatics", "Iron Head"],
-        "252 Atk / 4 SpD / 252 Spe"),
     mon("Tyranitar", "Tyranitarite", "Sand Stream", "Adamant", ["Stealth Rock", "Stone Edge", "Crunch", "Earthquake"],
         "252 HP / 252 Atk / 4 SpD"),
+    mon("Roaring Moon", "Booster Energy", "Protosynthesis", "Jolly", ["Dragon Dance", "Knock Off", "Acrobatics", "Iron Head"],
+        "252 Atk / 4 SpD / 252 Spe"),
+    mon("Yveltal", "Life Orb", "Dark Aura", "Timid", ["Dark Pulse", "Hurricane", "Focus Blast", "Roost"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Spectrier", "Leftovers", "Grim Neigh", "Timid", ["Nasty Plot", "Shadow Ball", "Dark Pulse", "Substitute"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Chien Pao", "Focus Sash", "Sword Of Ruin", "Jolly", ["Swords Dance", "Icicle Crash", "Throat Chop", "Ice Shard"],
+        "4 HP / 252 Atk / 252 Spe"),
 ]
 RIVAL_STARTER[7] = {
     "CYNDAQUIL": mon("Typhlosion", "Choice Scarf", "Flash Fire", "Timid", ["Eruption", "Fire Blast", "Focus Blast", "Scorching Sands"],
@@ -2204,12 +2224,16 @@ TEAMS.update({
 TEAMS.update(SIDE_BATTLES)
 TEAMS.update({tid: (8, "", mons) for tid, mons in KIMONO.items()})
 TEAMS.update({tid: (stage, "", mons) for tid, (stage, mons) in ROUTE_BOSSES.items()})
-for _n, _stage, _items in ((2, 2, "Super Potion"), (3, 3, "Super Potion / Super Potion"),
-                           (4, 7, "Full Restore / Full Restore"), (5, 8, "Full Restore / Full Restore"),
-                           (6, JOHTO_CHAMPION, "Full Restore / Full Restore"),
-                           (7, JOHTO_CHAMPION, "Full Restore / Full Restore")):
+# Since 0.22.0 (D69) his first battle is designed too, and from the second he has Red's AI (with Prediction) and more
+# potions
+for _n, _stage, _items in ((1, 0, ""), (2, 2, "Super Potion / Super Potion"),
+                           (3, 3, "Hyper Potion / Hyper Potion"),
+                           (4, 7, "Full Restore / Full Restore / Full Restore"),
+                           (5, 8, "Full Restore / Full Restore / Full Restore"),
+                           (6, JOHTO_CHAMPION, "Full Restore / Full Restore / Full Restore"),
+                           (7, JOHTO_CHAMPION, "Full Restore / Full Restore / Full Restore")):
     for _starter, _ace in RIVAL_STARTER[_n].items():
-        TEAMS[f"TRAINER_RIVAL_{_starter}_{_n}_HNS"] = (_stage, _items, RIVAL_TEAM[_n] + [_ace])
+        TEAMS[f"TRAINER_RIVAL_{_starter}_{_n}_HNS"] = (_stage, _items, RIVAL_TEAM[_n] + [_ace]) + ((RED_AI,) if _n >= 2 else ())
 
 # Heart & Soul's own teams for the other bosses: only their levels change, to the cap of the stage.
 #   Sprout Tower (Li), Falkner, the rival in Cherrygrove: no badges. Bugsy: 1. Whitney: 2. Eusine in
@@ -2224,7 +2248,6 @@ KANTO_LEADERS = ["BROCK", "MISTY", "LTSURGE", "ERIKA", "JANINE", "SABRINA", "BLA
 ELITE_FOUR = ["WILL", "KOGA", "BRUNO", "KAREN", "LANCE"]
 STARTERS = ["CYNDAQUIL", "TOTODILE", "CHIKORITA"]
 LEVEL_ONLY = {}
-LEVEL_ONLY.update({f"TRAINER_RIVAL_{s}_1_HNS": 0 for s in STARTERS})
 
 # Every boss and its stage
 STAGES = {tid: entry[0] for tid, entry in TEAMS.items()}
@@ -2261,9 +2284,19 @@ def raised_items():
             for i, m in enumerate(mons) if m.get("raised_item")]
 
 
+# Permanent field effects a trainer starts every battle with (trainerproc's Starting Status; rule P7: rematch and
+# postgame bosses only)
+STARTING_STATUS = {
+    "TRAINER_RED_HNS": "Psychic Terrain / Tailwind Opponent",
+    "TRAINER_RED_POSTOBC_HNS": "Psychic Terrain / Tailwind Opponent",
+}
+
+
 def render(tid, header, stage, items, mons, ai=BOSS_AI):
     lines = []
     for line in header.splitlines():
+        if line.startswith("Starting Status:"):
+            continue
         if line.startswith("AI:"):
             line = "AI: " + ai
         elif line.startswith("Items:"):
@@ -2273,6 +2306,8 @@ def render(tid, header, stage, items, mons, ai=BOSS_AI):
         lines.append(line)
     if items and not any(l.startswith("Items:") for l in lines):
         lines.append("Items: " + items)
+    if tid in STARTING_STATUS:
+        lines.append("Starting Status: " + STARTING_STATUS[tid])
     return "\n".join(lines) + "\n" + team_kit.render_mons(mons, cap(stage))
 
 

@@ -365,8 +365,10 @@ u16 GetRandomizerOption(enum RandomizerOption option)
         case RANDOMIZER_OPTION_SPECIES_MODE:
         {
             struct ChallengeSettings *settings = &gSaveBlock3Ptr->challengeSettings;
+            // Crystal Imperium (DECISIONS.md D71): BALANCING no longer hides LEGENDARIES. With both on,
+            // legendaries join the evolution-stage groups instead of only replacing each other
             if (settings->tx_Random_Similar)
-                return MON_EVOLUTION;
+                return settings->tx_Random_IncludeLegendaries ? MON_EVOLUTION_WITH_LEGENDARIES : MON_EVOLUTION;
             if (settings->tx_Random_IncludeLegendaries)
                 return MON_RANDOM;
             return MON_RANDOM_LEGEND_AWARE;
@@ -713,7 +715,7 @@ static void MarkEvolutions(struct SpeciesTable *entries, u16 species, u16 stage)
     entries->groupData[species] = stage;
 }
 
-static void FillSpeciesGroupsEvolution(struct SpeciesTable* entries)
+static void FillSpeciesGroupsEvolution(struct SpeciesTable* entries, bool32 includeLegendaries)
 {
     u16 i;
     static const u8 EVO_GROUP_LEGENDARY = 0x81;
@@ -738,7 +740,7 @@ static void FillSpeciesGroupsEvolution(struct SpeciesTable* entries)
             entries->groupIndexToSpecies[i] = i;
             if (!IsSpeciesPermitted(i))
                 entries->groupData[i] = GROUP_INVALID;
-            else if (IsRandomizerLegendary(i))
+            else if (!includeLegendaries && IsRandomizerLegendary(i))
                 entries->groupData[i] = EVO_GROUP_LEGENDARY;
             else
             {
@@ -783,7 +785,10 @@ static void BuildRandomizerSpeciesTable(enum RandomizerSpeciesMode mode)
             FillSpeciesGroupsBST(speciesTable);
             break;
         case MON_EVOLUTION:
-            FillSpeciesGroupsEvolution(speciesTable);
+            FillSpeciesGroupsEvolution(speciesTable, FALSE);
+            break;
+        case MON_EVOLUTION_WITH_LEGENDARIES:
+            FillSpeciesGroupsEvolution(speciesTable, TRUE);
             break;
         case MON_RANDOM:
         default:

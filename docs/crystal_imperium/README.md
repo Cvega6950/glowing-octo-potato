@@ -208,10 +208,18 @@ From the first step of a new game:
   nature, ability and four moves that fit a plan), a setup move, priority and a pivot or hazards on
   the boss and side-battle teams from the 3rd badge, EV spreads from the 3rd badge through the Johto
   League (none after the Kanto League but Red's; they count with Minimal Grinding off, as yours do),
-  and a legendary-tier Pokémon for each Elite Four member.
-- **Red is the hardest battle in the game:** all six at level 100, competitive EVs that only his
-  Pokémon keep under Minimal Grinding, the boss AI with move and switch prediction, four Full
-  Restores, and a sun team around Mega Charizard Y. He battles only the Kanto Champion, so win
+  and legendaries: three for each of the Elite Four and four for Lance in the first battle, box
+  legendaries such as Mewtwo, Lunala, Eternatus, Koraidon and Dialga among them, and all six on every
+  Elite Four rematch (since 0.22.0). Other bosses may have two from the 7th badge, three from the 8th
+  and four after the Johto League.
+- **The rival** (since 0.22.0, much harder): three Pokémon already in Cherrygrove, Red's AI and more
+  potions from Azalea on, and legendaries from the Goldenrod Underground (Darkrai, Spectrier,
+  Chien-Pao, Yveltal...).
+- **Red is the hardest battle in the game:** his classic six at level 100, competitive EVs that only
+  his Pokémon keep under Minimal Grinding, the boss AI with move and switch prediction, four Full
+  Restores and Mega Charizard Y. Since 0.22.0 every battle with him starts in a permanent Psychic
+  Terrain (no priority move works on his grounded Pokémon, Zippy Zap included) and a permanent
+  Tailwind on his side (his six move at double Speed). He battles only the Kanto Champion, so win
   the Kanto League first (the level cap is gone by then).
 - **Side battles, Emerald Imperium-style:** Gym Leaders from newer regions wait around the map.
   Talk to one, answer YES, and win for a reward, once: ten Gems of their type and items such as
