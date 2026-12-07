@@ -16,7 +16,8 @@
   - Giovanni in Cerulean Cave once the Kanto League is won (Groudon, Zygarde, Landorus, Great Tusk, Ting-Lu,
     Mega Garchomp).
 - Two legendaries each by the 4th badge, four at the 8th and five after a League. One reward each: ten Gems of
-  their type and an evolution stone, Rare Candies, an Ability Capsule or Patch, PP Maxes or a Gold Bottle Cap.
+  their type and an evolution stone, Rare Candies, an Ability Capsule or Patch, PP Maxes, a Gold Bottle Cap or
+  (Steven) a Master Ball.
 
 ### The Mt. Silver gauntlet (D72)
 - Hoenn's Elite Four and Steven wait on the way up Mt. Silver once the Kanto League is won, five legendaries

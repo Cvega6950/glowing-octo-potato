@@ -30,6 +30,11 @@ cartridge clock starts at a fixed time (2026-10-24 01:30 UTC, night in the game)
 with emulated time on both emulators. Battle results depend on the RNG, which depends on the
 code and on the emulator, so balance checks sample several battles and accept a range.
 
+0.23.0 ROM (SHA-1 `74dd2604149f4d68391aeda301136d7f1f7c564c`), 2026-12-07: `legendary_guardians` (new, 0 failures in
+54 checks), `boss_tracker`, `designed_species` and the old-save test pass on mGBA; `make check BUILD=hns
+TESTS="Boss tracker"` passes 10 of 10. The other play tests are unchanged by 0.23.0 and were last run in full on
+0.22.0, below.
+
 Results on the 0.22.0 ROM (SHA-1 `31f345807054f0c40e4aa7e445ce3969cc7815fa`), 2026-12-07:
 All 87 play tests pass on both emulators (mGBA here; VBA-M in CI, run 47895962374, as this session could not build its core). Numbers in brackets are sampled counts (hits/runs)
 that each test requires to be inside its accepted range.
@@ -87,6 +92,7 @@ that each test requires to be inside its accepted range.
 | `infinite_repel` | Infinite Repel on: 80 grass steps without a battle, also with a level-2 lead no stronger than Route 29's Pokémon (D57); saved with it on, reset and continued: still on and no battle; off: a battle | **PASS** | **PASS** |
 | `l_menu` | Start menu with the Pokédex and Pokégear: eight entries, no DEXNAV, EXIT last. L menu: all nine entries (BOSSES after STATS since 0.21.0); with `FLAG_LIMIT_TO_50` (the Trainer Hill) and one Pokémon in the party, the PC's WITHDRAW gives a message and opens no boxes (D66); REPEL, FOLLOWER and AUTO RUN switch with A and stay; B and L close it; no menu with BUTTON MODE L=A; POKéVIAL heals HP and poison; PC opens SOMEONE'S PC's Pokémon Storage System and logs off; AUTO RUN on turns a 2-tile walk into a 4-tile run | **PASS** | **PASS** |
 | `l_menu_time` | TIME from 1:3x AM: MORNING 8:00, DAY 12:00, EVENING 6:30 PM, NIGHT 8:00 PM the same day, then MORNING the next day (never back); the map reloads with the time of day's light and the day/night Pokémon flags; the DexNav chain is kept; the current time of day changes nothing; surfing in New Bark Town, still surfing on the same tile after the reload | **PASS** | **PASS** |
+| `legendary_guardians` | The legendary guardians and the Mt. Silver gauntlet (0.23.0, D72): Flannery (Burned Tower 1F), Juan (Whirl Islands 1F), Winona (Tin Tower 1F), Roxanne (Mt. Moon), Wattson (the Power Plant's entrance) and Lorelei (Seafoam Islands 1F) each talked to without their gate (2, 3 and 7 badges; Brock's, Lt. Surge's and Blaine's badge missing after the Johto League): a not-yet line and no battle; with it, the battle starts against `TRAINER_SIDE_<NAME>_HNS` with six Pokémon. Giovanni (Cerulean Cave 1F) and Sidney, Phoebe, Drake, Glacia and Steven on Mt. Silver after the Kanto League: the battle against them, six Pokémon each | **PASS** | not run yet |
 | `level_cap_wild` | Nothing above the level cap: DexNav with a chain of 100 (search window and battle), a level-50 outbreak (also with catching off), Zapdos and the Cianwood fisher's Tentacool gift all at 15 with NORMAL caps; the DexNav Pokémon and the gift at 12 with HARD caps | **PASS** | **PASS** |
 | `mega_evolution` | Player's Ampharos Mega Evolves with R; Lance's Gyarados Mega Evolves on turn 1 (against a Golem lead) | **PASS** | **PASS** |
 | `mega_specialist` | Mega Ring gift after badge 3; the stone shop's four lists (D9, D58): 65 stones with eight badges, then 20 with three, 56 with six and 70 for the Johto Champion, CANCEL after the last; each list has its tier's Emerald Imperium stones and none of the later tiers' (Diancite only for the Champion) | **PASS** | **PASS** |
