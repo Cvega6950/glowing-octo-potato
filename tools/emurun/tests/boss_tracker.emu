@@ -4,8 +4,8 @@
 # goes back to the L menu with its cursor still on BOSSES, and B again to the field.
 # A Gym whose badge was won and a visitor whose reward was given show a tick; a visitor beaten whose
 # reward waits shows a "!". The rows (src/data/boss_tracker.h, from boss_tracker.py's pages): JOHTO 0
-# CANDICE, 1 FALKNER, 2 BUGSY, 3 GARDENIA, 4 WHITNEY, 5 FANTINA, 6 MORTY, 7 MAYLENE ... 16 the JOHTO
-# LEAGUE; KANTO 17 BROCK ... 33 the KANTO LEAGUE; TO RED 34 WALLACE ... 43 RED. sBossTracker: +0 the
+# CANDICE, 1 FALKNER, 2 BUGSY, 3 GARDENIA, 4 WHITNEY, 5 FANTINA, 6 FLANNERY, 7 MORTY ... 19 the JOHTO
+# LEAGUE; KANTO 20 BROCK ... 39 the KANTO LEAGUE; TO RED 40 WALLACE ... 55 RED. sBossTracker: +0 the
 # page, +1 the next boss's row (255: none), +2 the cursor's row. The list's window starts at (8, 24),
 # a row is 16 pixels high and its mark is at (16, 28 + 16 * the row on the screen).
 !new_game()
@@ -38,12 +38,12 @@ press R
 wait 30
 shot 03_kanto.png
 expect8 *{sBossTracker}+0 1 r_to_kanto
-expect8 *{sBossTracker}+2 17 kanto_cursor_on_brock
+expect8 *{sBossTracker}+2 20 kanto_cursor_on_brock
 press R
 wait 30
 shot 04_to_red.png
 expect8 *{sBossTracker}+0 2 r_to_to_red
-expect8 *{sBossTracker}+2 34 to_red_cursor_on_wallace
+expect8 *{sBossTracker}+2 40 to_red_cursor_on_wallace
 press R
 wait 30
 expect8 *{sBossTracker}+0 2 r_stays_on_to_red
@@ -105,9 +105,11 @@ waituntil32 {gMain+4} {CB2_BossTracker+1} 600 - bosses_opens_again
 wait 30
 shot 08_johto_three_badges.png
 expect8 *{sBossTracker}+0 0 three_badges_opens_on_johto
-expect8 *{sBossTracker}+1 6 next_is_morty
-expect8 *{sBossTracker}+2 6 cursor_on_morty
+expect8 *{sBossTracker}+1 7 next_is_morty
+expect8 *{sBossTracker}+2 7 cursor_on_morty
 # Up to CANDICE: the list scrolls back to the top
+press UP
+wait 10
 press UP
 wait 10
 press UP
@@ -150,6 +152,8 @@ press UP
 wait 10
 press UP
 wait 10
+press UP
+wait 10
 shot 10_candice_rewarded.png
 expect8 *{sBossTracker}+2 0 cursor_on_candice_again
 expectrectne candice_reward_mark candice_tick_not_reward_mark
@@ -172,8 +176,8 @@ waituntil32 {gMain+4} {CB2_BossTracker+1} 600 - bosses_opens_kanto
 wait 30
 shot 11_kanto_next_brock.png
 expect8 *{sBossTracker}+0 1 opens_on_kanto
-expect8 *{sBossTracker}+1 17 next_is_brock
-expect8 *{sBossTracker}+2 17 cursor_on_brock
+expect8 *{sBossTracker}+1 20 next_is_brock
+expect8 *{sBossTracker}+2 20 cursor_on_brock
 press B
 waituntil32 {gMain+4} {CB2_Overworld+1} 600 - back_in_the_field_4
 wait 60
@@ -195,8 +199,8 @@ waituntil32 {gMain+4} {CB2_BossTracker+1} 600 - bosses_opens_to_red
 wait 30
 shot 12_to_red_next_red.png
 expect8 *{sBossTracker}+0 2 opens_on_to_red
-expect8 *{sBossTracker}+1 43 next_is_red
-expect8 *{sBossTracker}+2 43 cursor_on_red
+expect8 *{sBossTracker}+1 55 next_is_red
+expect8 *{sBossTracker}+2 55 cursor_on_red
 press B
 waituntil32 {gMain+4} {CB2_Overworld+1} 600 - back_in_the_field_5
 wait 60
@@ -211,7 +215,7 @@ wait 30
 shot 13_red_beaten.png
 expect8 *{sBossTracker}+0 2 red_beaten_opens_on_to_red
 expect8 *{sBossTracker}+1 255 no_next
-expect8 *{sBossTracker}+2 43 cursor_on_red_again
+expect8 *{sBossTracker}+2 55 cursor_on_red_again
 press B
 waituntil32 {gMain+4} {CB2_Overworld+1} 600 - back_in_the_field_6
 wait 60

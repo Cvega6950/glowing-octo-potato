@@ -702,6 +702,18 @@
 #define TRAINER_SIDE_MAXIE_HNS                676
 #define TRAINER_SIDE_ARCHIE_HNS               677
 #define TRAINER_SIDE_WALLY_HNS                678
+#define TRAINER_SIDE_FLANNERY_HNS             738
+#define TRAINER_SIDE_JUAN_HNS                 739
+#define TRAINER_SIDE_WINONA_HNS               740
+#define TRAINER_SIDE_ROXANNE_HNS              741
+#define TRAINER_SIDE_WATTSON_HNS              742
+#define TRAINER_SIDE_LORELEI_HNS              743
+#define TRAINER_SIDE_GIOVANNI_HNS             744
+#define TRAINER_SIDE_SIDNEY_HNS               745
+#define TRAINER_SIDE_PHOEBE_HNS               746
+#define TRAINER_SIDE_DRAKE_HNS                747
+#define TRAINER_SIDE_GLACIA_HNS               748
+#define TRAINER_SIDE_STEVEN_HNS               749
 // End of the side battles
 
 // Crystal Imperium Ace Trainers (DECISIONS.md D47): written by tools/crystal_imperium/ace_trainers.py
@@ -766,7 +778,7 @@
 #define TRAINER_ACE_R28_ROWAN_HNS             737
 // End of the Ace Trainers
 
-#define TRAINERS_COUNT_HNS                       738
+#define TRAINERS_COUNT_HNS                       750
 #define MAX_TRAINERS_COUNT_HNS                   864
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_HNS_H

@@ -1562,3 +1562,749 @@ SideBattle_Text_Wally_NotYet:
 	.string "When you've won the KANTO LEAGUE, will\n"
 	.string "you battle me? I've gotten a lot\l"
 	.string "stronger!$"
+
+SideBattle_Flannery_EventScript::
+	lock
+	faceplayer
+	goto_if_set FLAG_SIDE_REWARD_FLANNERY, SideBattle_Flannery_After
+	goto_if_defeated TRAINER_SIDE_FLANNERY_HNS, SideBattle_Flannery_Reward
+	specialvar VAR_RESULT, GetBadgeCount
+	goto_if_lt VAR_RESULT, 3, SideBattle_Flannery_NotYet
+	msgbox SideBattle_Text_Flannery_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SideBattle_Flannery_Declined
+	trainerbattle_no_intro TRAINER_SIDE_FLANNERY_HNS, SideBattle_Text_Flannery_Defeat
+	goto SideBattle_Flannery_Reward
+
+SideBattle_Flannery_Reward:
+	msgbox SideBattle_Text_Flannery_Reward, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 25
+	call SideBattle_EventScript_GiveReward
+	goto_if_eq VAR_RESULT, FALSE, SideBattle_EventScript_Release
+	setflag FLAG_SIDE_REWARD_FLANNERY
+SideBattle_Flannery_After:
+	msgbox SideBattle_Text_Flannery_After, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Flannery_NotYet:
+	msgbox SideBattle_Text_Flannery_NotYet, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Flannery_Declined:
+	msgbox SideBattle_Text_Flannery_Declined, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Text_Flannery_Challenge:
+	.string "I'm FLANNERY, LAVARIDGE's GYM LEADER!\n"
+	.string "The fire that burned this tower still\l"
+	.string "calls to me!\p"
+	.string "Three BADGES? Then let's see if you\n"
+	.string "can stand the heat of the legends!$"
+
+SideBattle_Text_Flannery_Declined:
+	.string "Cooling off? Don't take too long!$"
+
+SideBattle_Text_Flannery_Defeat:
+	.string "Whew! You put out my fire... but I'm\n"
+	.string "still burning to get stronger!$"
+
+SideBattle_Text_Flannery_Reward:
+	.string "Here! Take these, and keep that fire\n"
+	.string "of yours burning!$"
+
+SideBattle_Text_Flannery_After:
+	.string "The legends of this tower rose from\n"
+	.string "the flames. Maybe you will too!$"
+
+SideBattle_Text_Flannery_NotYet:
+	.string "I'm FLANNERY, LAVARIDGE's GYM LEADER!\n"
+	.string "The fire that burned this tower still\l"
+	.string "calls to me!\p"
+	.string "Come back with three BADGES, and I'll\n"
+	.string "show you some real heat!$"
+
+SideBattle_Juan_EventScript::
+	lock
+	faceplayer
+	goto_if_set FLAG_SIDE_REWARD_JUAN, SideBattle_Juan_After
+	goto_if_defeated TRAINER_SIDE_JUAN_HNS, SideBattle_Juan_Reward
+	specialvar VAR_RESULT, GetBadgeCount
+	goto_if_lt VAR_RESULT, 4, SideBattle_Juan_NotYet
+	msgbox SideBattle_Text_Juan_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SideBattle_Juan_Declined
+	trainerbattle_no_intro TRAINER_SIDE_JUAN_HNS, SideBattle_Text_Juan_Defeat
+	goto SideBattle_Juan_Reward
+
+SideBattle_Juan_Reward:
+	msgbox SideBattle_Text_Juan_Reward, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 26
+	call SideBattle_EventScript_GiveReward
+	goto_if_eq VAR_RESULT, FALSE, SideBattle_EventScript_Release
+	setflag FLAG_SIDE_REWARD_JUAN
+SideBattle_Juan_After:
+	msgbox SideBattle_Text_Juan_After, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Juan_NotYet:
+	msgbox SideBattle_Text_Juan_NotYet, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Juan_Declined:
+	msgbox SideBattle_Text_Juan_Declined, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Text_Juan_Challenge:
+	.string "I am JUAN of SOOTOPOLIS. The currents\n"
+	.string "of these islands sing of a great\l"
+	.string "guardian.\p"
+	.string "Four BADGES... Then allow me to show\n"
+	.string "you the elegance of the legends of\l"
+	.string "the sea!$"
+
+SideBattle_Text_Juan_Declined:
+	.string "The tide waits for no one... but I shall\n"
+	.string "wait for you.$"
+
+SideBattle_Text_Juan_Defeat:
+	.string "Ahahaha! Splendid! Your style flows\n"
+	.string "like the sea itself!$"
+
+SideBattle_Text_Juan_Reward:
+	.string "Please, accept these, with my\n"
+	.string "compliments.$"
+
+SideBattle_Text_Juan_After:
+	.string "Water shapes even stone, given time.\n"
+	.string "So too will you shape your legend.$"
+
+SideBattle_Text_Juan_NotYet:
+	.string "I am JUAN of SOOTOPOLIS. The currents\n"
+	.string "of these islands sing of a great\l"
+	.string "guardian.\p"
+	.string "Return with four BADGES, and we shall\n"
+	.string "dance upon the waves.$"
+
+SideBattle_Winona_EventScript::
+	lock
+	faceplayer
+	goto_if_set FLAG_SIDE_REWARD_WINONA, SideBattle_Winona_After
+	goto_if_defeated TRAINER_SIDE_WINONA_HNS, SideBattle_Winona_Reward
+	specialvar VAR_RESULT, GetBadgeCount
+	goto_if_lt VAR_RESULT, 8, SideBattle_Winona_NotYet
+	msgbox SideBattle_Text_Winona_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SideBattle_Winona_Declined
+	trainerbattle_no_intro TRAINER_SIDE_WINONA_HNS, SideBattle_Text_Winona_Defeat
+	goto SideBattle_Winona_Reward
+
+SideBattle_Winona_Reward:
+	msgbox SideBattle_Text_Winona_Reward, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 27
+	call SideBattle_EventScript_GiveReward
+	goto_if_eq VAR_RESULT, FALSE, SideBattle_EventScript_Release
+	setflag FLAG_SIDE_REWARD_WINONA
+SideBattle_Winona_After:
+	msgbox SideBattle_Text_Winona_After, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Winona_NotYet:
+	msgbox SideBattle_Text_Winona_NotYet, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Winona_Declined:
+	msgbox SideBattle_Text_Winona_Declined, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Text_Winona_Challenge:
+	.string "I'm WINONA of FORTREE. This tower\n"
+	.string "reaches for the sky where the legends\l"
+	.string "fly.\p"
+	.string "Eight BADGES. Then let us soar\n"
+	.string "together, with the legends of the sky!$"
+
+SideBattle_Text_Winona_Declined:
+	.string "Rest your wings, then. The sky will\n"
+	.string "still be here.$"
+
+SideBattle_Text_Winona_Defeat:
+	.string "Never before have I seen anyone fly\n"
+	.string "so gracefully...$"
+
+SideBattle_Text_Winona_Reward:
+	.string "Take these, and may the wind always be\n"
+	.string "at your back.$"
+
+SideBattle_Text_Winona_After:
+	.string "The bird that rests atop this tower\n"
+	.string "watches the worthy. I think it\l"
+	.string "watches you.$"
+
+SideBattle_Text_Winona_NotYet:
+	.string "I'm WINONA of FORTREE. This tower\n"
+	.string "reaches for the sky where the legends\l"
+	.string "fly.\p"
+	.string "With all eight of JOHTO's BADGES, you\n"
+	.string "may test your wings against mine.$"
+
+SideBattle_Roxanne_EventScript::
+	lock
+	faceplayer
+	goto_if_set FLAG_SIDE_REWARD_ROXANNE, SideBattle_Roxanne_After
+	goto_if_defeated TRAINER_SIDE_ROXANNE_HNS, SideBattle_Roxanne_Reward
+	goto_if_unset FLAG_BADGE09_GET, SideBattle_Roxanne_NotYet
+	msgbox SideBattle_Text_Roxanne_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SideBattle_Roxanne_Declined
+	trainerbattle_no_intro TRAINER_SIDE_ROXANNE_HNS, SideBattle_Text_Roxanne_Defeat
+	goto SideBattle_Roxanne_Reward
+
+SideBattle_Roxanne_Reward:
+	msgbox SideBattle_Text_Roxanne_Reward, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 28
+	call SideBattle_EventScript_GiveReward
+	goto_if_eq VAR_RESULT, FALSE, SideBattle_EventScript_Release
+	setflag FLAG_SIDE_REWARD_ROXANNE
+SideBattle_Roxanne_After:
+	msgbox SideBattle_Text_Roxanne_After, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Roxanne_NotYet:
+	msgbox SideBattle_Text_Roxanne_NotYet, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Roxanne_Declined:
+	msgbox SideBattle_Text_Roxanne_Declined, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Text_Roxanne_Challenge:
+	.string "I'm ROXANNE of RUSTBORO. I came to\n"
+	.string "study MT. MOON's stones... and the\l"
+	.string "legends of rock.\p"
+	.string "You beat BROCK? Then this lesson is a\n"
+	.string "hard one. Are you ready?$"
+
+SideBattle_Text_Roxanne_Declined:
+	.string "Study a little more, then. I'll be here.$"
+
+SideBattle_Text_Roxanne_Defeat:
+	.string "So... I lost. I still have much to learn.\n"
+	.string "Thank you for the lesson.$"
+
+SideBattle_Text_Roxanne_Reward:
+	.string "You've earned these. Please, take\n"
+	.string "them.$"
+
+SideBattle_Text_Roxanne_After:
+	.string "Even the hardest stone wears away.\n"
+	.string "Keep chipping at your goals!$"
+
+SideBattle_Text_Roxanne_NotYet:
+	.string "I'm ROXANNE of RUSTBORO. I came to\n"
+	.string "study MT. MOON's stones... and the\l"
+	.string "legends of rock.\p"
+	.string "Beat BROCK in PEWTER CITY first. Then\n"
+	.string "I'll give you a lesson in battle.$"
+
+SideBattle_Wattson_EventScript::
+	lock
+	faceplayer
+	goto_if_set FLAG_SIDE_REWARD_WATTSON, SideBattle_Wattson_After
+	goto_if_defeated TRAINER_SIDE_WATTSON_HNS, SideBattle_Wattson_Reward
+	goto_if_unset FLAG_BADGE11_GET, SideBattle_Wattson_NotYet
+	msgbox SideBattle_Text_Wattson_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SideBattle_Wattson_Declined
+	trainerbattle_no_intro TRAINER_SIDE_WATTSON_HNS, SideBattle_Text_Wattson_Defeat
+	goto SideBattle_Wattson_Reward
+
+SideBattle_Wattson_Reward:
+	msgbox SideBattle_Text_Wattson_Reward, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 29
+	call SideBattle_EventScript_GiveReward
+	goto_if_eq VAR_RESULT, FALSE, SideBattle_EventScript_Release
+	setflag FLAG_SIDE_REWARD_WATTSON
+SideBattle_Wattson_After:
+	msgbox SideBattle_Text_Wattson_After, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Wattson_NotYet:
+	msgbox SideBattle_Text_Wattson_NotYet, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Wattson_Declined:
+	msgbox SideBattle_Text_Wattson_Declined, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Text_Wattson_Challenge:
+	.string "Wahahahah! I'm WATTSON of MAUVILLE!\n"
+	.string "This power plant is positively\l"
+	.string "buzzing!\p"
+	.string "You beat LT. SURGE, eh? Then brace\n"
+	.string "yourself for a shocking battle!$"
+
+SideBattle_Text_Wattson_Declined:
+	.string "Wahahahah! Charge up first, then!$"
+
+SideBattle_Text_Wattson_Defeat:
+	.string "Wahahahah! Fine, I lost! You've got me\n"
+	.string "all charged up!$"
+
+SideBattle_Text_Wattson_Reward:
+	.string "Here! Take these, and keep that spark\n"
+	.string "alive! Wahahahah!$"
+
+SideBattle_Text_Wattson_After:
+	.string "The legendary bird of thunder nests\n"
+	.string "near here. Wahahahah! What a sight!$"
+
+SideBattle_Text_Wattson_NotYet:
+	.string "Wahahahah! I'm WATTSON of MAUVILLE!\n"
+	.string "This power plant is positively\l"
+	.string "buzzing!\p"
+	.string "Beat LT. SURGE in VERMILION first, and\n"
+	.string "I'll give you a real jolt!$"
+
+SideBattle_Lorelei_EventScript::
+	lock
+	faceplayer
+	goto_if_set FLAG_SIDE_REWARD_LORELEI, SideBattle_Lorelei_After
+	goto_if_defeated TRAINER_SIDE_LORELEI_HNS, SideBattle_Lorelei_Reward
+	goto_if_unset FLAG_BADGE15_GET, SideBattle_Lorelei_NotYet
+	msgbox SideBattle_Text_Lorelei_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SideBattle_Lorelei_Declined
+	trainerbattle_no_intro TRAINER_SIDE_LORELEI_HNS, SideBattle_Text_Lorelei_Defeat
+	goto SideBattle_Lorelei_Reward
+
+SideBattle_Lorelei_Reward:
+	msgbox SideBattle_Text_Lorelei_Reward, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 30
+	call SideBattle_EventScript_GiveReward
+	goto_if_eq VAR_RESULT, FALSE, SideBattle_EventScript_Release
+	setflag FLAG_SIDE_REWARD_LORELEI
+SideBattle_Lorelei_After:
+	msgbox SideBattle_Text_Lorelei_After, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Lorelei_NotYet:
+	msgbox SideBattle_Text_Lorelei_NotYet, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Lorelei_Declined:
+	msgbox SideBattle_Text_Lorelei_Declined, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Text_Lorelei_Challenge:
+	.string "I'm LORELEI. I once served KANTO's\n"
+	.string "ELITE FOUR. These icy caves feel like\l"
+	.string "home.\p"
+	.string "You beat BLAINE? Very well. No one can\n"
+	.string "best me when it comes to icy POKéMON!$"
+
+SideBattle_Text_Lorelei_Declined:
+	.string "Don't keep me waiting too long. The\n"
+	.string "cold doesn't bother me, but it may\l"
+	.string "bother you.$"
+
+SideBattle_Text_Lorelei_Defeat:
+	.string "...Things shouldn't be this way! You're\n"
+	.string "better than I thought.$"
+
+SideBattle_Text_Lorelei_Reward:
+	.string "Take these. You've earned them.$"
+
+SideBattle_Text_Lorelei_After:
+	.string "The bird of ice sleeps deep in these\n"
+	.string "caves. You've the strength to face it\l"
+	.string "now.$"
+
+SideBattle_Text_Lorelei_NotYet:
+	.string "I'm LORELEI. I once served KANTO's\n"
+	.string "ELITE FOUR. These icy caves feel like\l"
+	.string "home.\p"
+	.string "Beat BLAINE first. Then I'll freeze\n"
+	.string "you solid.$"
+
+SideBattle_Giovanni_EventScript::
+	lock
+	faceplayer
+	goto_if_set FLAG_SIDE_REWARD_GIOVANNI, SideBattle_Giovanni_After
+	goto_if_defeated TRAINER_SIDE_GIOVANNI_HNS, SideBattle_Giovanni_Reward
+	goto_if_unset FLAG_IS_KANTO_CHAMPION, SideBattle_Giovanni_NotYet
+	msgbox SideBattle_Text_Giovanni_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SideBattle_Giovanni_Declined
+	trainerbattle_no_intro TRAINER_SIDE_GIOVANNI_HNS, SideBattle_Text_Giovanni_Defeat
+	goto SideBattle_Giovanni_Reward
+
+SideBattle_Giovanni_Reward:
+	msgbox SideBattle_Text_Giovanni_Reward, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 31
+	call SideBattle_EventScript_GiveReward
+	goto_if_eq VAR_RESULT, FALSE, SideBattle_EventScript_Release
+	setflag FLAG_SIDE_REWARD_GIOVANNI
+SideBattle_Giovanni_After:
+	msgbox SideBattle_Text_Giovanni_After, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Giovanni_NotYet:
+	msgbox SideBattle_Text_Giovanni_NotYet, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Giovanni_Declined:
+	msgbox SideBattle_Text_Giovanni_Declined, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Text_Giovanni_Challenge:
+	.string "...So, you found me. This cave holds a\n"
+	.string "POKéMON of unmatched power.\p"
+	.string "A CHAMPION. I have been waiting. Now,\n"
+	.string "let us see whose power reigns\l"
+	.string "supreme!$"
+
+SideBattle_Text_Giovanni_Declined:
+	.string "Hmph. Fear is a wise teacher.$"
+
+SideBattle_Text_Giovanni_Defeat:
+	.string "Ha! That was a truly intense fight.\n"
+	.string "You have won. As a result, I concede.$"
+
+SideBattle_Text_Giovanni_Reward:
+	.string "Take these. TEAM ROCKET always pays\n"
+	.string "its debts.$"
+
+SideBattle_Text_Giovanni_After:
+	.string "I will train in solitude once more. We\n"
+	.string "will meet again, CHAMPION.$"
+
+SideBattle_Text_Giovanni_NotYet:
+	.string "...So, you found me. This cave holds a\n"
+	.string "POKéMON of unmatched power.\p"
+	.string "Win the KANTO LEAGUE. Then you may\n"
+	.string "face the boss of TEAM ROCKET.$"
+
+SideBattle_Sidney_EventScript::
+	lock
+	faceplayer
+	goto_if_set FLAG_SIDE_REWARD_SIDNEY, SideBattle_Sidney_After
+	goto_if_defeated TRAINER_SIDE_SIDNEY_HNS, SideBattle_Sidney_Reward
+	goto_if_unset FLAG_IS_KANTO_CHAMPION, SideBattle_Sidney_NotYet
+	msgbox SideBattle_Text_Sidney_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SideBattle_Sidney_Declined
+	trainerbattle_no_intro TRAINER_SIDE_SIDNEY_HNS, SideBattle_Text_Sidney_Defeat
+	goto SideBattle_Sidney_Reward
+
+SideBattle_Sidney_Reward:
+	msgbox SideBattle_Text_Sidney_Reward, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 32
+	call SideBattle_EventScript_GiveReward
+	goto_if_eq VAR_RESULT, FALSE, SideBattle_EventScript_Release
+	setflag FLAG_SIDE_REWARD_SIDNEY
+SideBattle_Sidney_After:
+	msgbox SideBattle_Text_Sidney_After, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Sidney_NotYet:
+	msgbox SideBattle_Text_Sidney_NotYet, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Sidney_Declined:
+	msgbox SideBattle_Text_Sidney_Declined, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Text_Sidney_Challenge:
+	.string "I'm SIDNEY of HOENN's ELITE FOUR. Word\n"
+	.string "is the strongest trainer of all lives\l"
+	.string "up this mountain.\p"
+	.string "Want to see RED? Then get past\n"
+	.string "HOENN's ELITE FOUR first. I'm up!$"
+
+SideBattle_Text_Sidney_Declined:
+	.string "Heh. Come back when you've got your\n"
+	.string "nerve.$"
+
+SideBattle_Text_Sidney_Defeat:
+	.string "Well, how do you like that? I lost! Eh,\n"
+	.string "it was fun.$"
+
+SideBattle_Text_Sidney_Reward:
+	.string "Here. You earned these. Now go on,\n"
+	.string "PHOEBE's waiting.$"
+
+SideBattle_Text_Sidney_After:
+	.string "PHOEBE's further up. She's tougher\n"
+	.string "than she looks.$"
+
+SideBattle_Text_Sidney_NotYet:
+	.string "I'm SIDNEY of HOENN's ELITE FOUR. Word\n"
+	.string "is the strongest trainer of all lives\l"
+	.string "up this mountain.\p"
+	.string "Win the KANTO LEAGUE, and I'll see if\n"
+	.string "you've got what it takes.$"
+
+SideBattle_Phoebe_EventScript::
+	lock
+	faceplayer
+	goto_if_set FLAG_SIDE_REWARD_PHOEBE, SideBattle_Phoebe_After
+	goto_if_defeated TRAINER_SIDE_PHOEBE_HNS, SideBattle_Phoebe_Reward
+	goto_if_unset FLAG_IS_KANTO_CHAMPION, SideBattle_Phoebe_NotYet
+	msgbox SideBattle_Text_Phoebe_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SideBattle_Phoebe_Declined
+	trainerbattle_no_intro TRAINER_SIDE_PHOEBE_HNS, SideBattle_Text_Phoebe_Defeat
+	goto SideBattle_Phoebe_Reward
+
+SideBattle_Phoebe_Reward:
+	msgbox SideBattle_Text_Phoebe_Reward, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 33
+	call SideBattle_EventScript_GiveReward
+	goto_if_eq VAR_RESULT, FALSE, SideBattle_EventScript_Release
+	setflag FLAG_SIDE_REWARD_PHOEBE
+SideBattle_Phoebe_After:
+	msgbox SideBattle_Text_Phoebe_After, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Phoebe_NotYet:
+	msgbox SideBattle_Text_Phoebe_NotYet, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Phoebe_Declined:
+	msgbox SideBattle_Text_Phoebe_Declined, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Text_Phoebe_Challenge:
+	.string "Ahahaha! I'm PHOEBE of HOENN's ELITE\n"
+	.string "FOUR. The spirits of this mountain are\l"
+	.string "restless.\p"
+	.string "You beat SIDNEY? Then let's see if you\n"
+	.string "can beat the legendary spirits too!$"
+
+SideBattle_Text_Phoebe_Declined:
+	.string "The spirits will wait. They're very\n"
+	.string "patient.$"
+
+SideBattle_Text_Phoebe_Defeat:
+	.string "Oh, darn. I've gone and lost.$"
+
+SideBattle_Text_Phoebe_Reward:
+	.string "Take these. The spirits want you to\n"
+	.string "have them.$"
+
+SideBattle_Text_Phoebe_After:
+	.string "DRAKE's next. He's a sailor... and a\n"
+	.string "dragon master.$"
+
+SideBattle_Text_Phoebe_NotYet:
+	.string "Ahahaha! I'm PHOEBE of HOENN's ELITE\n"
+	.string "FOUR. The spirits of this mountain are\l"
+	.string "restless.\p"
+	.string "Win the KANTO LEAGUE first. Then the\n"
+	.string "spirits and I will battle you!$"
+
+SideBattle_Drake_EventScript::
+	lock
+	faceplayer
+	goto_if_set FLAG_SIDE_REWARD_DRAKE, SideBattle_Drake_After
+	goto_if_defeated TRAINER_SIDE_DRAKE_HNS, SideBattle_Drake_Reward
+	goto_if_unset FLAG_IS_KANTO_CHAMPION, SideBattle_Drake_NotYet
+	msgbox SideBattle_Text_Drake_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SideBattle_Drake_Declined
+	trainerbattle_no_intro TRAINER_SIDE_DRAKE_HNS, SideBattle_Text_Drake_Defeat
+	goto SideBattle_Drake_Reward
+
+SideBattle_Drake_Reward:
+	msgbox SideBattle_Text_Drake_Reward, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 34
+	call SideBattle_EventScript_GiveReward
+	goto_if_eq VAR_RESULT, FALSE, SideBattle_EventScript_Release
+	setflag FLAG_SIDE_REWARD_DRAKE
+SideBattle_Drake_After:
+	msgbox SideBattle_Text_Drake_After, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Drake_NotYet:
+	msgbox SideBattle_Text_Drake_NotYet, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Drake_Declined:
+	msgbox SideBattle_Text_Drake_Declined, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Text_Drake_Challenge:
+	.string "I am DRAKE of HOENN's ELITE FOUR. On\n"
+	.string "this mountain, only the strong\l"
+	.string "survive.\p"
+	.string "Do you know what POKéMON need to\n"
+	.string "battle? Show me, against DRAGONS of\l"
+	.string "legend!$"
+
+SideBattle_Text_Drake_Declined:
+	.string "Hmph. Hesitation will sink you,\n"
+	.string "landlubber.$"
+
+SideBattle_Text_Drake_Defeat:
+	.string "Superb, it should be said. You have\n"
+	.string "what it takes.$"
+
+SideBattle_Text_Drake_Reward:
+	.string "Take these. A sailor always pays his\n"
+	.string "dues.$"
+
+SideBattle_Text_Drake_After:
+	.string "GLACIA waits in the snow above. Steel\n"
+	.string "yourself against the cold.$"
+
+SideBattle_Text_Drake_NotYet:
+	.string "I am DRAKE of HOENN's ELITE FOUR. On\n"
+	.string "this mountain, only the strong\l"
+	.string "survive.\p"
+	.string "Win the KANTO LEAGUE. Then you will\n"
+	.string "face DRAGONS of legend.$"
+
+SideBattle_Glacia_EventScript::
+	lock
+	faceplayer
+	goto_if_set FLAG_SIDE_REWARD_GLACIA, SideBattle_Glacia_After
+	goto_if_defeated TRAINER_SIDE_GLACIA_HNS, SideBattle_Glacia_Reward
+	goto_if_unset FLAG_IS_KANTO_CHAMPION, SideBattle_Glacia_NotYet
+	msgbox SideBattle_Text_Glacia_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SideBattle_Glacia_Declined
+	trainerbattle_no_intro TRAINER_SIDE_GLACIA_HNS, SideBattle_Text_Glacia_Defeat
+	goto SideBattle_Glacia_Reward
+
+SideBattle_Glacia_Reward:
+	msgbox SideBattle_Text_Glacia_Reward, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 35
+	call SideBattle_EventScript_GiveReward
+	goto_if_eq VAR_RESULT, FALSE, SideBattle_EventScript_Release
+	setflag FLAG_SIDE_REWARD_GLACIA
+SideBattle_Glacia_After:
+	msgbox SideBattle_Text_Glacia_After, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Glacia_NotYet:
+	msgbox SideBattle_Text_Glacia_NotYet, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Glacia_Declined:
+	msgbox SideBattle_Text_Glacia_Declined, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Text_Glacia_Challenge:
+	.string "Welcome. I am GLACIA of HOENN's ELITE\n"
+	.string "FOUR. This snowfield is lovely, don't\l"
+	.string "you think?\p"
+	.string "Let us see if your passion can melt\n"
+	.string "the ice of legends!$"
+
+SideBattle_Text_Glacia_Declined:
+	.string "Do not freeze up now. Come back when\n"
+	.string "you are ready.$"
+
+SideBattle_Text_Glacia_Defeat:
+	.string "You and your POKéMON... How hot your\n"
+	.string "spirits burn!$"
+
+SideBattle_Text_Glacia_Reward:
+	.string "Please, take these. You have earned\n"
+	.string "them.$"
+
+SideBattle_Text_Glacia_After:
+	.string "STEVEN waits further on. He is the\n"
+	.string "last before RED.$"
+
+SideBattle_Text_Glacia_NotYet:
+	.string "Welcome. I am GLACIA of HOENN's ELITE\n"
+	.string "FOUR. This snowfield is lovely, don't\l"
+	.string "you think?\p"
+	.string "Win the KANTO LEAGUE, and perhaps you\n"
+	.string "will warm this cold heart of mine.$"
+
+SideBattle_Steven_EventScript::
+	lock
+	faceplayer
+	goto_if_set FLAG_SIDE_REWARD_STEVEN, SideBattle_Steven_After
+	goto_if_defeated TRAINER_SIDE_STEVEN_HNS, SideBattle_Steven_Reward
+	goto_if_unset FLAG_IS_KANTO_CHAMPION, SideBattle_Steven_NotYet
+	msgbox SideBattle_Text_Steven_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SideBattle_Steven_Declined
+	trainerbattle_no_intro TRAINER_SIDE_STEVEN_HNS, SideBattle_Text_Steven_Defeat
+	goto SideBattle_Steven_Reward
+
+SideBattle_Steven_Reward:
+	msgbox SideBattle_Text_Steven_Reward, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 36
+	call SideBattle_EventScript_GiveReward
+	goto_if_eq VAR_RESULT, FALSE, SideBattle_EventScript_Release
+	setflag FLAG_SIDE_REWARD_STEVEN
+SideBattle_Steven_After:
+	msgbox SideBattle_Text_Steven_After, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Steven_NotYet:
+	msgbox SideBattle_Text_Steven_NotYet, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Steven_Declined:
+	msgbox SideBattle_Text_Steven_Declined, MSGBOX_DEFAULT
+	release
+	end
+
+SideBattle_Text_Steven_Challenge:
+	.string "I'm STEVEN. I came to MT. SILVER\n"
+	.string "looking for rare stones... and found a\l"
+	.string "legend instead.\p"
+	.string "You made it past HOENN's ELITE FOUR.\n"
+	.string "Then show me your power, before you\l"
+	.string "face RED!$"
+
+SideBattle_Text_Steven_Declined:
+	.string "I understand. RED's not going\n"
+	.string "anywhere.$"
+
+SideBattle_Text_Steven_Defeat:
+	.string "I, the CHAMPION, fall in defeat...\n"
+	.string "Congratulations. You're truly strong.$"
+
+SideBattle_Text_Steven_Reward:
+	.string "Please, take these. You'll need\n"
+	.string "everything you have for RED.$"
+
+SideBattle_Text_Steven_After:
+	.string "RED is waiting at the summit. Show him\n"
+	.string "everything you showed me.$"
+
+SideBattle_Text_Steven_NotYet:
+	.string "I'm STEVEN. I came to MT. SILVER\n"
+	.string "looking for rare stones... and found a\l"
+	.string "legend instead.\p"
+	.string "Win the KANTO LEAGUE. Then I'd like to\n"
+	.string "battle you.$"

@@ -1,0 +1,306 @@
+# Crystal Imperium play test: the legendary guardians and the Mt. Silver gauntlet (0.23.0, DECISIONS.md D72).
+# Flannery, Juan and Winona wait at Johto's legendary spots for the 3rd, 4th and 8th badge; Roxanne, Wattson
+# and Lorelei at Kanto's for Brock's, Lt. Surge's and Blaine's badges. Talk without the gate: a not-yet line, no
+# battle; with it: the battle starts against them, six Pokemon. Giovanni (Cerulean Cave) and Hoenn's Elite Four
+# and Steven on Mt. Silver are there once the Kanto League is won, and battle at once.
+!new_game()
+!battle_style_set()
+!no_care_packages()
+!set_flag("FLAG_DISABLE_TRAINERS")
+!set_flag("FLAG_DISABLE_ENCOUNTERS")
+!prepared_team(100)
+savestate team.ss
+
+# Flannery: not yet, then the battle
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!talk_to_side_battle("FLANNERY")
+wait 60
+shot flannery_not_yet.png
+mash B 400
+wait 30
+expect8 {gBattleOutcome} 0 flannery_no_battle_before_the_gate
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!set_flag("FLAG_BADGE03_GET")
+!talk_to_side_battle("FLANNERY")
+!yes_no(True, "flannery_asks")
+waituntil32 {gBattlerControllerFuncs} {HandleInputChooseAction@battle_controller_player} 4000 B flannery_action_menu
+shot flannery_battle.png
+!expect_const("{gTrainerBattleParameter+2}", "TRAINER_SIDE_FLANNERY_HNS", "opponent_is_flannery")
+expect8 {gEnemyPartyCount} 6 flannery_has_6
+
+# Juan: not yet, then the battle
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!set_flag("FLAG_BADGE03_GET")
+!talk_to_side_battle("JUAN")
+wait 60
+shot juan_not_yet.png
+mash B 400
+wait 30
+expect8 {gBattleOutcome} 0 juan_no_battle_before_the_gate
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!set_flag("FLAG_BADGE03_GET")
+!set_flag("FLAG_BADGE04_GET")
+!talk_to_side_battle("JUAN")
+!yes_no(True, "juan_asks")
+waituntil32 {gBattlerControllerFuncs} {HandleInputChooseAction@battle_controller_player} 4000 B juan_action_menu
+shot juan_battle.png
+!expect_const("{gTrainerBattleParameter+2}", "TRAINER_SIDE_JUAN_HNS", "opponent_is_juan")
+expect8 {gEnemyPartyCount} 6 juan_has_6
+
+# Winona: not yet, then the battle
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!set_flag("FLAG_BADGE03_GET")
+!set_flag("FLAG_BADGE04_GET")
+!set_flag("FLAG_BADGE05_GET")
+!set_flag("FLAG_BADGE06_GET")
+!set_flag("FLAG_BADGE07_GET")
+!talk_to_side_battle("WINONA")
+wait 60
+shot winona_not_yet.png
+mash B 400
+wait 30
+expect8 {gBattleOutcome} 0 winona_no_battle_before_the_gate
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!set_flag("FLAG_BADGE03_GET")
+!set_flag("FLAG_BADGE04_GET")
+!set_flag("FLAG_BADGE05_GET")
+!set_flag("FLAG_BADGE06_GET")
+!set_flag("FLAG_BADGE07_GET")
+!set_flag("FLAG_BADGE08_GET")
+!talk_to_side_battle("WINONA")
+!yes_no(True, "winona_asks")
+waituntil32 {gBattlerControllerFuncs} {HandleInputChooseAction@battle_controller_player} 4000 B winona_action_menu
+shot winona_battle.png
+!expect_const("{gTrainerBattleParameter+2}", "TRAINER_SIDE_WINONA_HNS", "opponent_is_winona")
+expect8 {gEnemyPartyCount} 6 winona_has_6
+
+# Roxanne: not yet, then the battle
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!set_flag("FLAG_BADGE03_GET")
+!set_flag("FLAG_BADGE04_GET")
+!set_flag("FLAG_BADGE05_GET")
+!set_flag("FLAG_BADGE06_GET")
+!set_flag("FLAG_BADGE07_GET")
+!set_flag("FLAG_BADGE08_GET")
+!set_flag("FLAG_IS_CHAMPION")
+!talk_to_side_battle("ROXANNE")
+wait 60
+shot roxanne_not_yet.png
+mash B 400
+wait 30
+expect8 {gBattleOutcome} 0 roxanne_no_battle_before_the_gate
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!set_flag("FLAG_BADGE03_GET")
+!set_flag("FLAG_BADGE04_GET")
+!set_flag("FLAG_BADGE05_GET")
+!set_flag("FLAG_BADGE06_GET")
+!set_flag("FLAG_BADGE07_GET")
+!set_flag("FLAG_BADGE08_GET")
+!set_flag("FLAG_IS_CHAMPION")
+!set_flag("FLAG_BADGE09_GET")
+!talk_to_side_battle("ROXANNE")
+!yes_no(True, "roxanne_asks")
+waituntil32 {gBattlerControllerFuncs} {HandleInputChooseAction@battle_controller_player} 4000 B roxanne_action_menu
+shot roxanne_battle.png
+!expect_const("{gTrainerBattleParameter+2}", "TRAINER_SIDE_ROXANNE_HNS", "opponent_is_roxanne")
+expect8 {gEnemyPartyCount} 6 roxanne_has_6
+
+# Wattson: not yet, then the battle
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!set_flag("FLAG_BADGE03_GET")
+!set_flag("FLAG_BADGE04_GET")
+!set_flag("FLAG_BADGE05_GET")
+!set_flag("FLAG_BADGE06_GET")
+!set_flag("FLAG_BADGE07_GET")
+!set_flag("FLAG_BADGE08_GET")
+!set_flag("FLAG_IS_CHAMPION")
+!talk_to_side_battle("WATTSON")
+wait 60
+shot wattson_not_yet.png
+mash B 400
+wait 30
+expect8 {gBattleOutcome} 0 wattson_no_battle_before_the_gate
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!set_flag("FLAG_BADGE03_GET")
+!set_flag("FLAG_BADGE04_GET")
+!set_flag("FLAG_BADGE05_GET")
+!set_flag("FLAG_BADGE06_GET")
+!set_flag("FLAG_BADGE07_GET")
+!set_flag("FLAG_BADGE08_GET")
+!set_flag("FLAG_IS_CHAMPION")
+!set_flag("FLAG_BADGE11_GET")
+!talk_to_side_battle("WATTSON")
+!yes_no(True, "wattson_asks")
+waituntil32 {gBattlerControllerFuncs} {HandleInputChooseAction@battle_controller_player} 4000 B wattson_action_menu
+shot wattson_battle.png
+!expect_const("{gTrainerBattleParameter+2}", "TRAINER_SIDE_WATTSON_HNS", "opponent_is_wattson")
+expect8 {gEnemyPartyCount} 6 wattson_has_6
+
+# Lorelei: not yet, then the battle
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!set_flag("FLAG_BADGE03_GET")
+!set_flag("FLAG_BADGE04_GET")
+!set_flag("FLAG_BADGE05_GET")
+!set_flag("FLAG_BADGE06_GET")
+!set_flag("FLAG_BADGE07_GET")
+!set_flag("FLAG_BADGE08_GET")
+!set_flag("FLAG_IS_CHAMPION")
+!talk_to_side_battle("LORELEI")
+wait 60
+shot lorelei_not_yet.png
+mash B 400
+wait 30
+expect8 {gBattleOutcome} 0 lorelei_no_battle_before_the_gate
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!set_flag("FLAG_BADGE03_GET")
+!set_flag("FLAG_BADGE04_GET")
+!set_flag("FLAG_BADGE05_GET")
+!set_flag("FLAG_BADGE06_GET")
+!set_flag("FLAG_BADGE07_GET")
+!set_flag("FLAG_BADGE08_GET")
+!set_flag("FLAG_IS_CHAMPION")
+!set_flag("FLAG_BADGE15_GET")
+!talk_to_side_battle("LORELEI")
+!yes_no(True, "lorelei_asks")
+waituntil32 {gBattlerControllerFuncs} {HandleInputChooseAction@battle_controller_player} 4000 B lorelei_action_menu
+shot lorelei_battle.png
+!expect_const("{gTrainerBattleParameter+2}", "TRAINER_SIDE_LORELEI_HNS", "opponent_is_lorelei")
+expect8 {gEnemyPartyCount} 6 lorelei_has_6
+
+# Giovanni: after the Kanto League
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!set_flag("FLAG_BADGE03_GET")
+!set_flag("FLAG_BADGE04_GET")
+!set_flag("FLAG_BADGE05_GET")
+!set_flag("FLAG_BADGE06_GET")
+!set_flag("FLAG_BADGE07_GET")
+!set_flag("FLAG_BADGE08_GET")
+!set_flag("FLAG_IS_CHAMPION")
+!set_flag("FLAG_IS_KANTO_CHAMPION")
+!talk_to_side_battle("GIOVANNI")
+!yes_no(True, "giovanni_asks")
+waituntil32 {gBattlerControllerFuncs} {HandleInputChooseAction@battle_controller_player} 4000 B giovanni_action_menu
+shot giovanni_battle.png
+!expect_const("{gTrainerBattleParameter+2}", "TRAINER_SIDE_GIOVANNI_HNS", "opponent_is_giovanni")
+expect8 {gEnemyPartyCount} 6 giovanni_has_6
+
+# Sidney: after the Kanto League
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!set_flag("FLAG_BADGE03_GET")
+!set_flag("FLAG_BADGE04_GET")
+!set_flag("FLAG_BADGE05_GET")
+!set_flag("FLAG_BADGE06_GET")
+!set_flag("FLAG_BADGE07_GET")
+!set_flag("FLAG_BADGE08_GET")
+!set_flag("FLAG_IS_CHAMPION")
+!set_flag("FLAG_IS_KANTO_CHAMPION")
+!talk_to_side_battle("SIDNEY")
+!yes_no(True, "sidney_asks")
+waituntil32 {gBattlerControllerFuncs} {HandleInputChooseAction@battle_controller_player} 4000 B sidney_action_menu
+shot sidney_battle.png
+!expect_const("{gTrainerBattleParameter+2}", "TRAINER_SIDE_SIDNEY_HNS", "opponent_is_sidney")
+expect8 {gEnemyPartyCount} 6 sidney_has_6
+
+# Phoebe: after the Kanto League
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!set_flag("FLAG_BADGE03_GET")
+!set_flag("FLAG_BADGE04_GET")
+!set_flag("FLAG_BADGE05_GET")
+!set_flag("FLAG_BADGE06_GET")
+!set_flag("FLAG_BADGE07_GET")
+!set_flag("FLAG_BADGE08_GET")
+!set_flag("FLAG_IS_CHAMPION")
+!set_flag("FLAG_IS_KANTO_CHAMPION")
+!talk_to_side_battle("PHOEBE")
+!yes_no(True, "phoebe_asks")
+waituntil32 {gBattlerControllerFuncs} {HandleInputChooseAction@battle_controller_player} 4000 B phoebe_action_menu
+shot phoebe_battle.png
+!expect_const("{gTrainerBattleParameter+2}", "TRAINER_SIDE_PHOEBE_HNS", "opponent_is_phoebe")
+expect8 {gEnemyPartyCount} 6 phoebe_has_6
+
+# Drake: after the Kanto League
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!set_flag("FLAG_BADGE03_GET")
+!set_flag("FLAG_BADGE04_GET")
+!set_flag("FLAG_BADGE05_GET")
+!set_flag("FLAG_BADGE06_GET")
+!set_flag("FLAG_BADGE07_GET")
+!set_flag("FLAG_BADGE08_GET")
+!set_flag("FLAG_IS_CHAMPION")
+!set_flag("FLAG_IS_KANTO_CHAMPION")
+!talk_to_side_battle("DRAKE")
+!yes_no(True, "drake_asks")
+waituntil32 {gBattlerControllerFuncs} {HandleInputChooseAction@battle_controller_player} 4000 B drake_action_menu
+shot drake_battle.png
+!expect_const("{gTrainerBattleParameter+2}", "TRAINER_SIDE_DRAKE_HNS", "opponent_is_drake")
+expect8 {gEnemyPartyCount} 6 drake_has_6
+
+# Glacia: after the Kanto League
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!set_flag("FLAG_BADGE03_GET")
+!set_flag("FLAG_BADGE04_GET")
+!set_flag("FLAG_BADGE05_GET")
+!set_flag("FLAG_BADGE06_GET")
+!set_flag("FLAG_BADGE07_GET")
+!set_flag("FLAG_BADGE08_GET")
+!set_flag("FLAG_IS_CHAMPION")
+!set_flag("FLAG_IS_KANTO_CHAMPION")
+!talk_to_side_battle("GLACIA")
+!yes_no(True, "glacia_asks")
+waituntil32 {gBattlerControllerFuncs} {HandleInputChooseAction@battle_controller_player} 4000 B glacia_action_menu
+shot glacia_battle.png
+!expect_const("{gTrainerBattleParameter+2}", "TRAINER_SIDE_GLACIA_HNS", "opponent_is_glacia")
+expect8 {gEnemyPartyCount} 6 glacia_has_6
+
+# Steven: after the Kanto League
+loadstate team.ss
+!set_flag("FLAG_BADGE01_GET")
+!set_flag("FLAG_BADGE02_GET")
+!set_flag("FLAG_BADGE03_GET")
+!set_flag("FLAG_BADGE04_GET")
+!set_flag("FLAG_BADGE05_GET")
+!set_flag("FLAG_BADGE06_GET")
+!set_flag("FLAG_BADGE07_GET")
+!set_flag("FLAG_BADGE08_GET")
+!set_flag("FLAG_IS_CHAMPION")
+!set_flag("FLAG_IS_KANTO_CHAMPION")
+!talk_to_side_battle("STEVEN")
+!yes_no(True, "steven_asks")
+waituntil32 {gBattlerControllerFuncs} {HandleInputChooseAction@battle_controller_player} 4000 B steven_action_menu
+shot steven_battle.png
+!expect_const("{gTrainerBattleParameter+2}", "TRAINER_SIDE_STEVEN_HNS", "opponent_is_steven")
+expect8 {gEnemyPartyCount} 6 steven_has_6

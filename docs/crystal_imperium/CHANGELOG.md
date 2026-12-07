@@ -1,5 +1,35 @@
 # Crystal Imperium changelog
 
+## 0.23.0-experimental (2026-12-07)
+
+### Legendary guardians (DECISIONS.md D72)
+- "more boss fights in the game with more legendaries as well": seven new optional bosses wait at the game's
+  legendary spots, each with legendaries for its point in the game and a Mega Evolution, their Pokémon at your
+  level cap:
+  - Flannery in the Burned Tower from the 3rd badge (Heatran, Chi-Yu, Mega Camerupt);
+  - Juan on the Whirl Islands from the 4th (Walking Wake, Keldeo, Mega Swampert);
+  - Winona in the Tin Tower from the 8th (Rayquaza, Tornadus, Galarian Zapdos and Moltres, Mega Altaria);
+  - after the Johto League, Roxanne on Mt. Moon after Brock's badge (Mega Diancie, Terrakion, Nihilego, Iron
+    Thorns, Regirock), Wattson at the Power Plant after Lt. Surge's (Tapu Koko, Raging Bolt, Iron Hands,
+    Zeraora, Xurkitree, Mega Ampharos) and Lorelei in the Seafoam Islands after Blaine's (Kyurem, Suicune, Iron
+    Bundle, Tapu Fini, Regice, Mega Lapras);
+  - Giovanni in Cerulean Cave once the Kanto League is won (Groudon, Zygarde, Landorus, Great Tusk, Ting-Lu,
+    Mega Garchomp).
+- Two legendaries each by the 4th badge, four at the 8th and five after a League. One reward each: ten Gems of
+  their type and an evolution stone, Rare Candies, an Ability Capsule or Patch, PP Maxes or a Gold Bottle Cap.
+
+### The Mt. Silver gauntlet (D72)
+- Hoenn's Elite Four and Steven wait on the way up Mt. Silver once the Kanto League is won, five legendaries
+  each at level 100: Sidney outside (Mega Absol, Darkrai, Yveltal, Hoopa, Urshifu, Iron Jugulis), Phoebe in the
+  waterfall cave (Mega Banette, Giratina, Lunala, Marshadow, Flutter Mane, Blacephalon), Drake on 2F (Mega
+  Salamence, Arceus, Dialga, Palkia, Latios, Naganadel), Glacia in the snow (Mega Glalie, Articuno, Arceus,
+  Regice, Glastrier, Chien-Pao) and Steven on 3F before the summit (Mega Metagross, Solgaleo, Jirachi, Kartana,
+  Magearna, Registeel). Optional like the other visitors: Red still needs only the Kanto League.
+- BOSSES (L menu) lists all twelve with the other challengers (37 now), in play order, with what opens each.
+- Tests: `legendary_guardians` (new play test: each of the twelve talked to; the guardians say not yet without
+  their badge and battle with it; every battle is against the right trainer with six Pokémon), `boss_tracker`
+  (play test and unit tests with the new rows).
+
 ## 0.22.0-experimental (2026-12-07)
 
 ### The Elite Four and Lance with legendaries (DECISIONS.md D68)

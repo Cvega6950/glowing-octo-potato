@@ -6122,6 +6122,8 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Daisy = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+#endif // IS_FRLG
+// Crystal Imperium: Lorelei's FRLG sprite is in the HnS build too, for her guardian side battle (D72)
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lorelei = {
     .tileTag = TAG_NONE,
     .paletteTag = OBJ_EVENT_PAL_TAG_NPC_WHITE,
@@ -6140,6 +6142,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lorelei = {
     .images = sPicTable_Lorelei,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
+#if IS_FRLG
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lance = {
     .tileTag = TAG_NONE,

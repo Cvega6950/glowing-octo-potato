@@ -83,15 +83,15 @@ static const u8 *const sGymLeaders[NUM_BADGES] =
     COMPOUND_STRING("SABRINA"), COMPOUND_STRING("JANINE"), COMPOUND_STRING("BLAINE"), COMPOUND_STRING("BLUE"),
 };
 
-TEST("Boss tracker: JOHTO, KANTO and TO RED list the 16 Gym Leaders, both Leagues, the 25 visitors and RED in play order")
+TEST("Boss tracker: JOHTO, KANTO and TO RED list the 16 Gym Leaders, both Leagues, the 37 visitors and RED in play order")
 {
     u32 row, page, gyms = 0, visitors = 0, leagues = 0, reds = 0;
 
-    EXPECT_EQ(BossTracker_GetRowCount(), 44);
+    EXPECT_EQ(BossTracker_GetRowCount(), 56);
     EXPECT_EQ(BossTracker_GetPageStart(BOSS_TRACKER_JOHTO), 0);
-    EXPECT_EQ(BossTracker_GetPageStart(BOSS_TRACKER_KANTO), 17);
-    EXPECT_EQ(BossTracker_GetPageStart(BOSS_TRACKER_TO_RED), 34);
-    EXPECT_EQ(BossTracker_GetPageStart(BOSS_TRACKER_PAGE_COUNT), 44);
+    EXPECT_EQ(BossTracker_GetPageStart(BOSS_TRACKER_KANTO), 20);
+    EXPECT_EQ(BossTracker_GetPageStart(BOSS_TRACKER_TO_RED), 40);
+    EXPECT_EQ(BossTracker_GetPageStart(BOSS_TRACKER_PAGE_COUNT), 56);
     for (row = 0; row < BossTracker_GetRowCount(); row++)
     {
         const struct BossTrackerRow *r = BossTracker_GetRow(row);
@@ -137,7 +137,7 @@ TEST("Boss tracker: JOHTO, KANTO and TO RED list the 16 Gym Leaders, both League
     EXPECT_EQ(gyms, 16);
     EXPECT_EQ(leagues, 2);
     EXPECT_EQ(reds, 1);
-    EXPECT_EQ(visitors, 25);
+    EXPECT_EQ(visitors, 37);
     // GARDENIA's second team (from four badges) is hers too
     row = RowNamed(COMPOUND_STRING("GARDENIA"));
     EXPECT_EQ(BossTracker_GetRow(row)->trainers[0], TRAINER_SIDE_GARDENIA_HNS);
@@ -232,7 +232,7 @@ TEST("Boss tracker: the visitors are optional: all of them beaten, the next boss
     }
     EXPECT_EQ(BossTracker_GetNextRow(), RowNamed(COMPOUND_STRING("FALKNER")));
     EXPECT_EQ(BossTracker_CountBeaten(BOSS_TRACKER_JOHTO), visitors);
-    EXPECT_EQ(BossTracker_CountBeaten(BOSS_TRACKER_TO_RED), 9);
+    EXPECT_EQ(BossTracker_CountBeaten(BOSS_TRACKER_TO_RED), 15);
 }
 
 // For each visitor, from its own gate in the generated rows: LOCKED until it opens, then OPEN (a badge

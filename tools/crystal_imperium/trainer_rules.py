@@ -166,6 +166,10 @@ M6_ACCURACY = 51
 JOHTO_LEADERS = ("FALKNER", "BUGSY", "WHITNEY", "MORTY", "CHUCK", "JASMINE", "PRYCE", "CLAIR")
 KANTO_LEADERS = ("BROCK", "MISTY", "LTSURGE", "ERIKA", "JANINE", "SABRINA", "BLAINE", "BLUE")
 ELITE_FOUR = ("WILL", "KOGA", "BRUNO", "KAREN", "LANCE")
+# The legendary guardians and the Mt. Silver gauntlet (D72): side battles whose teams have exactly two legendary-tier
+# Pokemon by stage 4, three at 5 to 7, four at 8 and five after a League, of any kind (rule P4)
+GUARDIANS = ("SIDE_FLANNERY", "SIDE_JUAN", "SIDE_WINONA", "SIDE_ROXANNE", "SIDE_WATTSON", "SIDE_LORELEI", "SIDE_GIOVANNI",
+             "SIDE_SIDNEY", "SIDE_PHOEBE", "SIDE_DRAKE", "SIDE_GLACIA", "SIDE_STEVEN")
 ROCKETS = ("PROTON", "PETREL", "ARIANA", "ARCHER")
 
 
@@ -982,7 +986,7 @@ def check_team(db, f, team, maps, all_teams, encounters):
         f.add("P3", team, "no Mega Evolution (required on every boss and side battle from stage 3)")
     # ---- P4: legendary-tier Pokemon (0.22.0, D68: restricted legendaries count like the other kinds; the Elite Four's
     # first battle three each and Lance four, their rematches six; other bosses up to 2 at stage 7, 3 at stage 8 and
-    # 4 after the Johto League; Red keeps his classic six, D70)
+    # 4 after the Johto League; Red keeps his classic six, D70; the legendary guardians exactly 2, 3, 4 or 5, D72)
     legends = [(m, db.legend_kind(m.species)) for m in mons if db.legend_kind(m.species)]
     tiered = [m for m, _ in legends]
     e4 = team.kind == "boss" and team.name.split("_")[0] in ELITE_FOUR
@@ -990,6 +994,11 @@ def check_team(db, f, team, maps, all_teams, encounters):
     e4_rematch = e4 and boss_role(team.name) == "rematch"  # _2 and _POSTOBC
     if team.name.startswith("RED") and tiered:
         f.add("P4", team, f"Red keeps his classic six (D70): {', '.join(m.name for m in tiered)}")
+    elif team.name in GUARDIANS:
+        want = 2 if st <= 4 else 3 if st <= 7 else 4 if st == 8 else 5
+        if len(tiered) != want:
+            f.add("P4", team, f"{len(tiered)} legendary-tier Pokemon; a legendary guardian at stage {label(team.stage)} "
+                              f"has {want} (D72)")
     elif league and team.stage == 8:
         want = 4 if team.name.startswith("LANCE") else 3
         if len(tiered) != want:

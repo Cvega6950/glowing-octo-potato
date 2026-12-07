@@ -26656,3 +26656,892 @@ Nature: Modest
 - Sparkling Aria
 - Psychic Noise
 
+
+=== TRAINER_SIDE_FLANNERY_HNS ===
+Name: FLANNERY
+Class: Leader
+Pic: Leader Flannery
+Gender: Female
+Music: Hg Girl 1
+Double Battle: No
+AI: Smart Trainer / Ace Pokemon / HP Aware
+Mugshot: Orange
+Items: Hyper Potion / Hyper Potion
+
+Torkoal @ Heat Rock
+Level: 42
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Ability: Drought
+Nature: Quiet
+- Eruption
+- Solar Beam
+- Earth Power
+- Rapid Spin
+
+Camerupt @ Cameruptite
+Level: 42
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Ability: Solid Rock
+Nature: Modest
+- Fire Blast
+- Earth Power
+- Stealth Rock
+- Yawn
+
+Heatran @ Leftovers
+Level: 42
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Ability: Flash Fire
+Nature: Modest
+- Magma Storm
+- Earth Power
+- Flash Cannon
+- Will O Wisp
+
+Chi Yu @ Life Orb
+Level: 42
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Beads Of Ruin
+Nature: Timid
+- Nasty Plot
+- Dark Pulse
+- Flamethrower
+- Psychic
+
+Arcanine Hisui @ Choice Band
+Level: 42
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Rock Head
+Nature: Adamant
+- Flare Blitz
+- Head Smash
+- Extreme Speed
+- Wild Charge
+
+Talonflame @ Focus Sash
+Level: 42
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Gale Wings
+Nature: Jolly
+- Brave Bird
+- Flare Blitz
+- U Turn
+- Tailwind
+
+=== TRAINER_SIDE_JUAN_HNS ===
+Name: JUAN
+Class: Leader
+Pic: Leader Juan
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Ace Pokemon / HP Aware
+Mugshot: Light Blue
+Items: Hyper Potion / Hyper Potion
+
+Pelipper @ Damp Rock
+Level: 50
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Ability: Drizzle
+Nature: Bold
+- Scald
+- Hurricane
+- U Turn
+- Roost
+
+Swampert @ Swampertite
+Level: 50
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Torrent
+Nature: Adamant
+- Waterfall
+- Earthquake
+- Ice Punch
+- Stealth Rock
+
+Walking Wake @ Wise Glasses
+Level: 50
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Protosynthesis
+Nature: Modest
+- Hydro Steam
+- Dragon Pulse
+- Flamethrower
+- Agility
+
+Keldeo Ordinary @ Mystic Water
+Level: 50
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Justified
+Nature: Timid
+- Calm Mind
+- Secret Sword
+- Hydro Pump
+- Vacuum Wave
+
+Kingdra @ Life Orb
+Level: 50
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Swift Swim
+Nature: Adamant
+- Dragon Dance
+- Waterfall
+- Outrage
+- Iron Head
+
+Ludicolo @ Expert Belt
+Level: 50
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Swift Swim
+Nature: Modest
+- Hydro Pump
+- Leaf Storm
+- Ice Beam
+- Fake Out
+
+=== TRAINER_SIDE_WINONA_HNS ===
+Name: WINONA
+Class: Leader
+Pic: Leader Winona
+Gender: Female
+Music: Hg Girl 1
+Double Battle: No
+AI: Smart Trainer / Ace Pokemon / HP Aware
+Mugshot: Light Blue
+Items: Full Restore / Full Restore
+
+Altaria @ Altarianite
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Natural Cure
+Nature: Adamant
+- Dragon Dance
+- Double Edge
+- Dragon Claw
+- Roost
+
+Skarmory @ Leftovers
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Ability: Sturdy
+Nature: Impish
+- Spikes
+- Body Press
+- Iron Defense
+- Roost
+
+Tornadus Therian @ Heavy Duty Boots
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Regenerator
+Nature: Timid
+- Hurricane
+- Heat Wave
+- Grass Knot
+- U Turn
+
+Zapdos Galar @ Choice Band
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Defiant
+Nature: Jolly
+- Thunderous Kick
+- Brave Bird
+- Close Combat
+- U Turn
+
+Moltres Galar @ Leftovers
+Level: 85
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Berserk
+Nature: Modest
+- Nasty Plot
+- Fiery Wrath
+- Hurricane
+- Agility
+
+Rayquaza @ Lum Berry
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Air Lock
+Nature: Jolly
+- Dragon Dance
+- Dragon Ascent
+- Extreme Speed
+- Earthquake
+
+=== TRAINER_SIDE_ROXANNE_HNS ===
+Name: ROXANNE
+Class: Leader
+Pic: Leader Roxanne
+Gender: Female
+Music: Hg Girl 1
+Double Battle: No
+AI: Smart Trainer / Ace Pokemon / HP Aware
+Mugshot: Yellow
+Items: Full Restore / Full Restore
+
+Diancie @ Diancite
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 Atk / 252 SpA / 252 Spe
+Ability: Clear Body
+Nature: Hasty
+- Diamond Storm
+- Moonblast
+- Earth Power
+- Stealth Rock
+
+Terrakion @ Life Orb
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Justified
+Nature: Jolly
+- Swords Dance
+- Stone Edge
+- Close Combat
+- Quick Attack
+
+Nihilego @ Focus Sash
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Beast Boost
+Nature: Timid
+- Power Gem
+- Sludge Wave
+- Grass Knot
+- Toxic Spikes
+
+Iron Thorns @ Booster Energy
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Quark Drive
+Nature: Jolly
+- Dragon Dance
+- Stone Edge
+- Thunder Punch
+- Earthquake
+
+Regirock @ Leftovers
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 4 Atk / 252 SpD
+Ability: Clear Body
+Nature: Careful
+- Curse
+- Stone Edge
+- Body Press
+- Drain Punch
+
+Probopass @ Air Balloon
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Ability: Magnet Pull
+Nature: Modest
+- Volt Switch
+- Power Gem
+- Earth Power
+- Flash Cannon
+
+=== TRAINER_SIDE_WATTSON_HNS ===
+Name: WATTSON
+Class: Leader
+Pic: Leader Wattson
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Ace Pokemon / HP Aware
+Mugshot: Yellow
+Items: Full Restore / Full Restore
+
+Ampharos @ Ampharosite
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Ability: Static
+Nature: Modest
+- Volt Switch
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Tapu Koko @ Choice Specs
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Electric Surge
+Nature: Timid
+- Thunderbolt
+- Dazzling Gleam
+- Volt Switch
+- Grass Knot
+
+Raging Bolt @ Booster Energy
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Ability: Protosynthesis
+Nature: Modest
+- Calm Mind
+- Thunderclap
+- Dragon Pulse
+- Volt Switch
+
+Iron Hands @ Assault Vest
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Ability: Quark Drive
+Nature: Adamant
+- Drain Punch
+- Thunder Punch
+- Fake Out
+- Ice Punch
+
+Zeraora @ Life Orb
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Volt Absorb
+Nature: Jolly
+- Bulk Up
+- Plasma Fists
+- Close Combat
+- Knock Off
+
+Xurkitree @ Leftovers
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Beast Boost
+Nature: Timid
+- Tail Glow
+- Thunderbolt
+- Energy Ball
+- Dazzling Gleam
+
+=== TRAINER_SIDE_LORELEI_HNS ===
+Name: LORELEI
+Class: Elite Four Hns
+Pic: Elite Four Lorelei Frlg
+Gender: Female
+Music: Hg Girl 1
+Double Battle: No
+AI: Smart Trainer / Ace Pokemon / HP Aware
+Mugshot: Light Blue
+Items: Full Restore / Full Restore
+
+Lapras @ Laprasite
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Ability: Water Absorb
+Nature: Modest
+- Hyper Voice
+- Freeze Dry
+- Sparkling Aria
+- Ice Shard
+
+Kyurem @ Loaded Dice
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Pressure
+Nature: Jolly
+- Dragon Dance
+- Icicle Spear
+- Scale Shot
+- Iron Head
+
+Iron Bundle @ Choice Specs
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Ability: Quark Drive
+Nature: Timid
+- Freeze Dry
+- Hydro Pump
+- Ice Beam
+- Flip Turn
+
+Suicune @ Chesto Berry
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Ability: Pressure
+Nature: Bold
+- Calm Mind
+- Scald
+- Ice Beam
+- Rest
+
+Tapu Fini @ Rocky Helmet
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Ability: Misty Surge
+Nature: Bold
+- Moonblast
+- Scald
+- Taunt
+- Haze
+
+Regice @ Leftovers
+Level: 90
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 4 Def / 252 SpD
+Ability: Clear Body
+Nature: Calm
+- Ice Beam
+- Thunderbolt
+- Thunder Wave
+- Focus Blast
+
+=== TRAINER_SIDE_GIOVANNI_HNS ===
+Name: GIOVANNI
+Class: Boss Frlg
+Pic: Giovanni Hns
+Gender: Male
+Music: Rocket
+Double Battle: No
+AI: Smart Trainer / Ace Pokemon / HP Aware
+Mugshot: Dark Red
+Items: Full Restore / Full Restore / Full Restore
+
+Garchomp @ Garchompite
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Rough Skin
+Nature: Jolly
+- Swords Dance
+- Earthquake
+- Dragon Claw
+- Stone Edge
+
+Groudon @ Life Orb
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Drought
+Nature: Adamant
+- Swords Dance
+- Precipice Blades
+- Stone Edge
+- Heat Crash
+
+Landorus Therian @ Choice Scarf
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Intimidate
+Nature: Jolly
+- Earthquake
+- Stone Edge
+- U Turn
+- Knock Off
+
+Great Tusk @ Booster Energy
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Protosynthesis
+Nature: Jolly
+- Bulk Up
+- Headlong Rush
+- Ice Spinner
+- Rapid Spin
+
+Ting Lu @ Leftovers
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Vessel Of Ruin
+Nature: Impish
+- Stealth Rock
+- Ruination
+- Earthquake
+- Body Press
+
+Zygarde 50 @ Choice Band
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Aura Break
+Nature: Adamant
+- Thousand Arrows
+- Outrage
+- Extreme Speed
+- Stone Edge
+
+=== TRAINER_SIDE_SIDNEY_HNS ===
+Name: SIDNEY
+Class: Elite Four
+Pic: Elite Four Sidney
+Gender: Male
+Music: Hg Elite Four
+Double Battle: No
+AI: Smart Trainer / Ace Pokemon / HP Aware
+Mugshot: Purple
+Items: Full Restore / Full Restore / Full Restore
+
+Absol @ Absolite
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Justified
+Nature: Adamant
+- Swords Dance
+- Knock Off
+- Sucker Punch
+- Superpower
+
+Darkrai @ Life Orb
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Bad Dreams
+Nature: Timid
+- Nasty Plot
+- Dark Pulse
+- Ice Beam
+- Focus Blast
+
+Hoopa Unbound @ Expert Belt
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Magician
+Nature: Adamant
+- Hyperspace Fury
+- Zen Headbutt
+- Drain Punch
+- Ice Punch
+
+Iron Jugulis @ Choice Specs
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Quark Drive
+Nature: Timid
+- Dark Pulse
+- Hurricane
+- Earth Power
+- U Turn
+
+Urshifu Single Strike @ Choice Band
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Unseen Fist
+Nature: Jolly
+- Wicked Blow
+- Close Combat
+- Sucker Punch
+- Iron Head
+
+Yveltal @ Heavy Duty Boots
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Dark Aura
+Nature: Modest
+- Oblivion Wing
+- Dark Pulse
+- Heat Wave
+- Roost
+
+=== TRAINER_SIDE_PHOEBE_HNS ===
+Name: PHOEBE
+Class: Elite Four
+Pic: Elite Four Phoebe
+Gender: Female
+Music: Hg Elite Four
+Double Battle: No
+AI: Smart Trainer / Ace Pokemon / HP Aware
+Mugshot: Purple
+Items: Full Restore / Full Restore / Full Restore
+
+Banette @ Banettite
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Insomnia
+Nature: Adamant
+- Swords Dance
+- Poltergeist
+- Gunk Shot
+- Sucker Punch
+
+Giratina Altered @ Leftovers
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Pressure
+Nature: Calm
+- Will O Wisp
+- Hex
+- Dragon Tail
+- Defog
+
+Marshadow @ Life Orb
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Technician
+Nature: Jolly
+- Bulk Up
+- Spectral Thief
+- Close Combat
+- Shadow Sneak
+
+Flutter Mane @ Booster Energy
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Protosynthesis
+Nature: Timid
+- Calm Mind
+- Moonblast
+- Shadow Ball
+- Thunderbolt
+
+Blacephalon @ Choice Scarf
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Beast Boost
+Nature: Timid
+- Shadow Ball
+- Fire Blast
+- Psyshock
+- Trick
+
+Lunala @ Leftovers
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Shadow Shield
+Nature: Timid
+- Moongeist Beam
+- Psyshock
+- Moonlight
+- Teleport
+
+=== TRAINER_SIDE_DRAKE_HNS ===
+Name: DRAKE
+Class: Elite Four
+Pic: Elite Four Drake
+Gender: Male
+Music: Hg Elite Four
+Double Battle: No
+AI: Smart Trainer / Ace Pokemon / HP Aware
+Mugshot: Dark Red
+Items: Full Restore / Full Restore / Full Restore
+
+Salamence @ Salamencite
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Intimidate
+Nature: Adamant
+- Dragon Dance
+- Double Edge
+- Earthquake
+- Fire Fang
+
+Arceus Dragon @ Draco Plate
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Multitype
+Nature: Jolly
+- Swords Dance
+- Extreme Speed
+- Outrage
+- Earthquake
+
+Dialga @ Leftovers
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Pressure
+Nature: Modest
+- Draco Meteor
+- Flash Cannon
+- Fire Blast
+- Stealth Rock
+
+Palkia @ Life Orb
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Pressure
+Nature: Timid
+- Spacial Rend
+- Hydro Pump
+- Thunderbolt
+- Fire Blast
+
+Naganadel @ Focus Sash
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Beast Boost
+Nature: Timid
+- Nasty Plot
+- Sludge Wave
+- Draco Meteor
+- U Turn
+
+Latios @ Choice Specs
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Levitate
+Nature: Timid
+- Draco Meteor
+- Luster Purge
+- Aura Sphere
+- Trick
+
+=== TRAINER_SIDE_GLACIA_HNS ===
+Name: GLACIA
+Class: Elite Four
+Pic: Elite Four Glacia
+Gender: Female
+Music: Hg Elite Four
+Double Battle: No
+AI: Smart Trainer / Ace Pokemon / HP Aware
+Mugshot: Light Blue
+Items: Full Restore / Full Restore / Full Restore
+
+Glalie @ Glalitite
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Inner Focus
+Nature: Jolly
+- Double Edge
+- Earthquake
+- Ice Shard
+- Spikes
+
+Articuno @ Heavy Duty Boots
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Pressure
+Nature: Timid
+- Freeze Dry
+- Hurricane
+- U Turn
+- Roost
+
+Regice @ Leftovers
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Clear Body
+Nature: Modest
+- Blizzard
+- Thunderbolt
+- Focus Blast
+- Rock Polish
+
+Arceus Ice @ Icicle Plate
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Multitype
+Nature: Timid
+- Calm Mind
+- Ice Beam
+- Earth Power
+- Recover
+
+Glastrier @ Life Orb
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Chilling Neigh
+Nature: Adamant
+- Swords Dance
+- Icicle Crash
+- High Horsepower
+- Close Combat
+
+Chien Pao @ Choice Band
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Sword Of Ruin
+Nature: Jolly
+- Icicle Crash
+- Sucker Punch
+- Sacred Sword
+- Ice Shard
+
+=== TRAINER_SIDE_STEVEN_HNS ===
+Name: STEVEN
+Class: Champion
+Pic: Steven
+Gender: Male
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Ace Pokemon / HP Aware
+Mugshot: Light Blue
+Items: Full Restore / Full Restore / Full Restore
+
+Metagross @ Metagrossite
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Clear Body
+Nature: Jolly
+- Meteor Mash
+- Psychic Fangs
+- Bullet Punch
+- Ice Punch
+
+Jirachi @ Leftovers
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Serene Grace
+Nature: Jolly
+- Iron Head
+- Zen Headbutt
+- U Turn
+- Stealth Rock
+
+Solgaleo @ Weakness Policy
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Full Metal Body
+Nature: Adamant
+- Sunsteel Strike
+- Flare Blitz
+- Close Combat
+- Morning Sun
+
+Kartana @ Choice Band
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Beast Boost
+Nature: Jolly
+- Leaf Blade
+- Sacred Sword
+- Smart Strike
+- Knock Off
+
+Magearna @ Sitrus Berry
+Level: 100
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Soul Heart
+Nature: Modest
+- Calm Mind
+- Flash Cannon
+- Dazzling Gleam
+- Aura Sphere
+
+Registeel @ Leftovers
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Clear Body
+Nature: Careful
+- Iron Defense
+- Body Press
+- Iron Head
+- Thunder Wave
+

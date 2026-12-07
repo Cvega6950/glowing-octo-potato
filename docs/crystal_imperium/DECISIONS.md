@@ -2970,3 +2970,31 @@ follows is the first build's; D45 lists what changed.)
 - Evidence: `test/randomizer_legendaries.c` (3 unit tests: with BALANCING on and LEGENDARIES off no Pokémon
   becomes a legendary over three seeds; with both on some do; with BALANCING off and LEGENDARIES on some do, as
   before).
+
+## D72. Legendary guardians and the Mt. Silver gauntlet
+
+- The user: "more boss fights in the game with more legendaries as well" and "Red was super easy"; asked, they
+  chose both legendary guardian bosses at legendary spots, scaled to that point's level cap, and a postgame
+  gauntlet of legendary-heavy bosses before Red, all in BOSSES, with box legendaries everywhere legendaries are.
+- **Now** (`tools/crystal_imperium/side_battles.py` GUARDIANS and GAUNTLET, `boss_teams.py`): twelve new side
+  battles (trainers 738 to 749, rewards `FLAG_SIDE_REWARD_<NAME>` in the free flags 125 to 136):
+  - Guardians: Flannery (Burned Tower 1F, 3 badges), Juan (Whirl Islands 1F, 4), Winona (Tin Tower 1F, 8), Roxanne
+    (Mt. Moon's square, Brock's badge), Wattson (Route 10's Power Plant entrance, Lt. Surge's), Lorelei (Seafoam
+    Islands 1F, Blaine's) and Giovanni (Cerulean Cave 1F, the Kanto League). Hoenn's Gym Leaders and Kanto's old
+    Elite Four and its old boss, none of whom HnS uses; the Frontier Brains are left out because HnS has them in
+    its Battle Frontier.
+  - The gauntlet: Sidney (Mt. Silver's outside), Phoebe (1F's waterfall room), Drake (2F), Glacia (the snowfield,
+    in its snow) and Steven (3F, before the summit), there once the Kanto League is won (`FLAG_HIDE_SIDE_POSTGAME`,
+    like the postgame visitors of D41).
+  - Each team: six, its stage's EVs (none after the Kanto League, as the other visitors), one Mega, a setup move,
+    priority and a pivot or hazards, and exactly two legendary-tier Pokémon by stage 4, three at 5 to 7, four at 8
+    and five after a League, of any kind (rule P4's new branch for `trainer_rules.GUARDIANS`). No legendary the
+    player meets on the same or the next map (P5: no beasts in the Burned Tower or Tin Tower, no Lugia, Articuno,
+    Zapdos or Mewtwo by their own spots).
+  - Their objects are added at the end of each map's object list, so a save made on one of these maps keeps its
+    objects' slots. The battles are optional: the story and Red need none of them. BOSSES lists them by where they
+    come in the game (JOHTO, KANTO, TO RED).
+- Evidence: `tools/emurun/tests/legendary_guardians.emu` (each of the twelve talked to on its map: the six with a
+  badge gate give a not-yet line without it and no battle; with the gate every battle is against
+  `TRAINER_SIDE_<NAME>_HNS` with six Pokémon), `boss_tracker.emu` and `test/boss_tracker.c` (56 rows, 37 visitors),
+  `validate.py` (0 errors), `side_battles.py --check`, `boss_teams.py --check`, `boss_tracker.py --check`.

@@ -2434,6 +2434,8 @@ static const struct SpriteFrameImage sPicTable_Daisy[] = {
     overworld_frame(gObjectEventPic_Daisy, 2, 4, 8),
 };
 
+#endif // IS_FRLG
+// Crystal Imperium: Lorelei's FRLG sprite is in the HnS build too, for her guardian side battle (D72)
 static const struct SpriteFrameImage sPicTable_Lorelei[] = {
     overworld_frame(gObjectEventPic_Lorelei, 2, 4, 0),
     overworld_frame(gObjectEventPic_Lorelei, 2, 4, 1),
@@ -2445,6 +2447,7 @@ static const struct SpriteFrameImage sPicTable_Lorelei[] = {
     overworld_frame(gObjectEventPic_Lorelei, 2, 4, 7),
     overworld_frame(gObjectEventPic_Lorelei, 2, 4, 8),
 };
+#if IS_FRLG
 
 static const struct SpriteFrameImage sPicTable_Lance[] = {
     overworld_frame(gObjectEventPic_Lance, 2, 4, 0),

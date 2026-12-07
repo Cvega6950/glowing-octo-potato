@@ -4,7 +4,7 @@ The Johto and Kanto adventure of **Pokémon Heart & Soul** (a Gen 2 remake on th
 pokeemerald-expansion GBA engine), rebuilt around the team building, quality of life and
 competitive difficulty of **Pokémon Emerald Imperium**, with every Gen 1–9 Pokémon catchable.
 
-> **Status: in development (0.20.0-experimental).** The full Heart & Soul story is in and playable.
+> **Status: in development (0.23.0-experimental).** The full Heart & Soul story is in and playable.
 > All the systems listed below work and are tested in an emulator. Every trainer fights at your
 > level cap (on NORMAL and HARD with Emerald Imperium's boss AI), every boss from the rival to Red, rematches and postgame included,
 > has a team built to a trainer standard on Radical Red's and Emerald Imperium's level (as are the
@@ -232,6 +232,13 @@ From the first step of a new game:
   after Blue); and, once you've won the Kanto League, nine visitors at level 100 on the way to Red:
   Cynthia, Iris, Geeta, N, Cyrus, Wallace, Maxie, Archie and Wally. All are optional: Red needs only
   the Kanto League. Each has their own sprites (Credits).
+- **Legendary guardians and the Mt. Silver gauntlet** (since 0.23.0): seven more optional bosses at the
+  game's legendary spots, with legendaries for their point in the game (two by the 4th badge, four at the
+  8th, five after a League): Flannery in the Burned Tower (3 badges), Juan on the Whirl Islands (4),
+  Winona in the Tin Tower (8), Roxanne on Mt. Moon (after Brock), Wattson at the Power Plant (after
+  Lt. Surge), Lorelei in the Seafoam Islands (after Blaine) and Giovanni in Cerulean Cave (after the
+  Kanto League). Once you've won the Kanto League, Hoenn's Elite Four and Steven wait on the way up
+  Mt. Silver, five legendaries each at level 100 (Sidney, Phoebe, Drake, Glacia, Steven).
 
 All of these are in the challenge menu at the start of a new game (and on the settings PC in
 your house), except Auto Run, which is in the Options menu and the L menu.

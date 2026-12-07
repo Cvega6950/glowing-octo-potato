@@ -1156,6 +1156,28 @@ def talk_to_trainer(trainer):
     return out + teleport(v["group"], v["num"], tx, ty) + [f"press {toward} 2", "wait 20", "press A", "wait 10"]
 
 
+def talk_to_side_battle(key):
+    """Arrive on the tile in front of a side battle's object (side_battles.py BATTLES, its first place), or another free
+    tile next to it, face it and press A. The object's hide flag is cleared first."""
+    sys.path.insert(0, os.path.join(HERE, "..", "crystal_imperium"))
+    import side_battles
+    b = next(b for b in side_battles.BATTLES if b.key == key)
+    folder, x, y, facing = b.places[0][:4]
+    m = side_battles.MapData(folder)
+    script = f"SideBattle_{key.title().replace('_', '')}_EventScript"
+    dirs = {"down": (0, 1), "up": (0, -1), "left": (-1, 0), "right": (1, 0)}
+    for d in [facing] + [d for d in dirs if d != facing]:
+        tx, ty = x + dirs[d][0], y + dirs[d][1]
+        if 0 <= tx < m.w and 0 <= ty < m.h and not m.tile(tx, ty)[0] and not m.taken(tx, ty, script):
+            break
+    else:
+        raise ValueError(f"{key}: no free tile next to its object on {folder}")
+    toward = {"down": "UP", "up": "DOWN", "left": "RIGHT", "right": "LEFT"}[d]
+    v = probe.resolve({"group": f"({m.json['id']}) >> 8", "num": f"({m.json['id']}) & 0xFF"})
+    out = set_flag(b.hide, 0) if b.hide else []
+    return out + teleport(v["group"], v["num"], tx, ty) + [f"press {toward} 2", "wait 20", "press A", "wait 10"]
+
+
 def rematch_battle(first, stage, beaten, label):
     """From base.ss: the player at a stage with the first `beaten` tiers of a family beaten, the trainer wanting
     a rematch; talk to them, and the battle is against the tier the gate gives (expected_rematch)."""

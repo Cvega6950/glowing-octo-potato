@@ -672,6 +672,189 @@ POST_WALLY = [
     mon("Gallade", "Galladite", "Sharpness", "Jolly", ["Close Combat", "Psycho Cut", "Leaf Blade", "Swords Dance"]),
 ]
 # Trainer -> (stage, bag items, Pokemon)
+# --- Side battles: the legendary guardians (D72), Hoenn's Gym Leaders and Kanto's old Elite Four and
+# Giovanni at the game's legendary spots, each with legendaries for its stage: two by 4 badges, four at 8,
+# five after a League (trainer_rules P4).
+#   Flannery (Burned Tower, 3 badges): Drought Torkoal starts the sun for Eruption and Solar Beam; Mega
+#   Camerupt lays Stealth Rock; Heatran and Nasty Plot Chi-Yu guard the tower with her; Hisuian Arcanine has
+#   Extreme Speed, Talonflame U-turns and sets Tailwind.
+SIDE_FLANNERY = [
+    mon("Torkoal", "Heat Rock", "Drought", "Quiet", ["Eruption", "Solar Beam", "Earth Power", "Rapid Spin"],
+        "252 HP / 252 SpA / 4 SpD"),
+    mon("Camerupt", "Cameruptite", "Solid Rock", "Modest", ["Fire Blast", "Earth Power", "Stealth Rock", "Yawn"],
+        "252 HP / 252 SpA / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Heatran", "Leftovers", "Flash Fire", "Modest", ["Magma Storm", "Earth Power", "Flash Cannon", "Will O Wisp"],
+        "252 HP / 252 SpA / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Chi Yu", "Life Orb", "Beads Of Ruin", "Timid", ["Nasty Plot", "Dark Pulse", "Flamethrower", "Psychic"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Arcanine Hisui", "Choice Band", "Rock Head", "Adamant", ["Flare Blitz", "Head Smash", "Extreme Speed", "Wild Charge"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Talonflame", "Focus Sash", "Gale Wings", "Jolly", ["Brave Bird", "Flare Blitz", "U Turn", "Tailwind"],
+        "4 HP / 252 Atk / 252 Spe"),
+]
+#   Juan (Whirl Islands, 4 badges): Drizzle Pelipper U-turns into the rain; Mega Swampert (Swift Swim) lays
+#   Stealth Rock; Walking Wake and Calm Mind Keldeo (Vacuum Wave) guard the islands with him; Dragon Dance
+#   Kingdra and Fake Out Ludicolo swim fast in the rain.
+SIDE_JUAN = [
+    mon("Pelipper", "Damp Rock", "Drizzle", "Bold", ["Scald", "Hurricane", "U Turn", "Roost"],
+        "252 HP / 252 Def / 4 SpD"),
+    mon("Swampert", "Swampertite", "Torrent", "Adamant", ["Waterfall", "Earthquake", "Ice Punch", "Stealth Rock"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Walking Wake", "Wise Glasses", "Protosynthesis", "Modest", ["Hydro Steam", "Dragon Pulse", "Flamethrower", "Agility"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Keldeo Ordinary", "Mystic Water", "Justified", "Timid", ["Calm Mind", "Secret Sword", "Hydro Pump", "Vacuum Wave"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Kingdra", "Life Orb", "Swift Swim", "Adamant", ["Dragon Dance", "Waterfall", "Outrage", "Iron Head"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Ludicolo", "Expert Belt", "Swift Swim", "Modest", ["Hydro Pump", "Leaf Storm", "Ice Beam", "Fake Out"],
+        "4 HP / 252 SpA / 252 Spe"),
+]
+#   Winona (Tin Tower, 8 badges): Mega Altaria Dragon Dances; Skarmory lays Spikes and Iron Defenses;
+#   Tornadus and Galarian Zapdos U-turn, Galarian Moltres Nasty Plots and Rayquaza Dragon Dances behind
+#   Extreme Speed.
+SIDE_WINONA = [
+    mon("Altaria", "Altarianite", "Natural Cure", "Adamant", ["Dragon Dance", "Double Edge", "Dragon Claw", "Roost"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Skarmory", "Leftovers", "Sturdy", "Impish", ["Spikes", "Body Press", "Iron Defense", "Roost"],
+        "252 HP / 252 Def / 4 SpD"),
+    mon("Tornadus Therian", "Heavy Duty Boots", "Regenerator", "Timid", ["Hurricane", "Heat Wave", "Grass Knot", "U Turn"],
+        "4 HP / 252 SpA / 252 Spe"),
+    mon("Zapdos Galar", "Choice Band", "Defiant", "Jolly", ["Thunderous Kick", "Brave Bird", "Close Combat", "U Turn"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Moltres Galar", "Leftovers", "Berserk", "Modest", ["Nasty Plot", "Fiery Wrath", "Hurricane", "Agility"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Rayquaza", "Lum Berry", "Air Lock", "Jolly", ["Dragon Dance", "Dragon Ascent", "Extreme Speed", "Earthquake"],
+        "4 HP / 252 Atk / 252 Spe"),
+]
+#   Roxanne (Mt. Moon, after the Johto League): Mega Diancie lays Stealth Rock and Nihilego Toxic Spikes;
+#   Terrakion Swords Dances behind Quick Attack, Iron Thorns Dragon Dances, Regirock Curses, and Air Balloon
+#   Probopass Volt Switches and traps Steel types.
+SIDE_ROXANNE = [
+    mon("Diancie", "Diancite", "Clear Body", "Hasty", ["Diamond Storm", "Moonblast", "Earth Power", "Stealth Rock"],
+        "4 Atk / 252 SpA / 252 Spe"),
+    mon("Terrakion", "Life Orb", "Justified", "Jolly", ["Swords Dance", "Stone Edge", "Close Combat", "Quick Attack"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Nihilego", "Focus Sash", "Beast Boost", "Timid", ["Power Gem", "Sludge Wave", "Grass Knot", "Toxic Spikes"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Iron Thorns", "Booster Energy", "Quark Drive", "Jolly", ["Dragon Dance", "Stone Edge", "Thunder Punch", "Earthquake"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Regirock", "Leftovers", "Clear Body", "Careful", ["Curse", "Stone Edge", "Body Press", "Drain Punch"],
+        "252 HP / 4 Atk / 252 SpD"),
+    mon("Probopass", "Air Balloon", "Magnet Pull", "Modest", ["Volt Switch", "Power Gem", "Earth Power", "Flash Cannon"],
+        "252 HP / 252 SpA / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+]
+#   Wattson (Power Plant, after the Johto League): Mega Ampharos and Choice Specs Tapu Koko Volt Switch in
+#   Electric Terrain, which powers Iron Hands (Fake Out); Raging Bolt Calm Minds behind Thunderclap, Zeraora
+#   Bulks Up and Xurkitree Tail Glows.
+SIDE_WATTSON = [
+    mon("Ampharos", "Ampharosite", "Static", "Modest", ["Volt Switch", "Dragon Pulse", "Focus Blast", "Power Gem"],
+        "252 HP / 252 SpA / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Tapu Koko", "Choice Specs", "Electric Surge", "Timid", ["Thunderbolt", "Dazzling Gleam", "Volt Switch", "Grass Knot"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Raging Bolt", "Booster Energy", "Protosynthesis", "Modest", ["Calm Mind", "Thunderclap", "Dragon Pulse", "Volt Switch"],
+        "252 HP / 252 SpA / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Iron Hands", "Assault Vest", "Quark Drive", "Adamant", ["Drain Punch", "Thunder Punch", "Fake Out", "Ice Punch"],
+        "252 HP / 252 Atk / 4 SpD"),
+    mon("Zeraora", "Life Orb", "Volt Absorb", "Jolly", ["Bulk Up", "Plasma Fists", "Close Combat", "Knock Off"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Xurkitree", "Leftovers", "Beast Boost", "Timid", ["Tail Glow", "Thunderbolt", "Energy Ball", "Dazzling Gleam"],
+        "4 HP / 252 SpA / 252 Spe", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+]
+#   Lorelei (Seafoam Islands, after the Johto League): Mega Lapras (Liquid Voice) has Ice Shard; Kyurem
+#   Dragon Dances with Loaded Dice; Iron Bundle Flip Turns; Suicune Calm Minds and Rests, Tapu Fini Taunts and
+#   Hazes, Regice spreads paralysis.
+SIDE_LORELEI = [
+    mon("Lapras", "Laprasite", "Water Absorb", "Modest", ["Hyper Voice", "Freeze Dry", "Sparkling Aria", "Ice Shard"],
+        "252 HP / 252 SpA / 4 SpD"),
+    mon("Kyurem", "Loaded Dice", "Pressure", "Jolly", ["Dragon Dance", "Icicle Spear", "Scale Shot", "Iron Head"],
+        "4 HP / 252 Atk / 252 Spe"),
+    mon("Iron Bundle", "Choice Specs", "Quark Drive", "Timid", ["Freeze Dry", "Hydro Pump", "Ice Beam", "Flip Turn"],
+        "4 HP / 252 SpA / 252 Spe"),
+    mon("Suicune", "Chesto Berry", "Pressure", "Bold", ["Calm Mind", "Scald", "Ice Beam", "Rest"],
+        "252 HP / 252 Def / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Tapu Fini", "Rocky Helmet", "Misty Surge", "Bold", ["Moonblast", "Scald", "Taunt", "Haze"],
+        "252 HP / 252 Def / 4 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Regice", "Leftovers", "Clear Body", "Calm", ["Ice Beam", "Thunderbolt", "Thunder Wave", "Focus Blast"],
+        "252 HP / 4 Def / 252 SpD", ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+]
+#   Giovanni (Cerulean Cave): Ground. Mega Garchomp and Groudon Swords Dance in Groudon's sun, which
+#   powers Great Tusk too (Bulk Up, Rapid Spin); Ting-Lu lays Stealth Rock, Choice Scarf Landorus U-turns and
+#   Choice Band Zygarde has Extreme Speed.
+POST_GIOVANNI = [
+    mon("Garchomp", "Garchompite", "Rough Skin", "Jolly", ["Swords Dance", "Earthquake", "Dragon Claw", "Stone Edge"]),
+    mon("Groudon", "Life Orb", "Drought", "Adamant", ["Swords Dance", "Precipice Blades", "Stone Edge", "Heat Crash"]),
+    mon("Landorus Therian", "Choice Scarf", "Intimidate", "Jolly", ["Earthquake", "Stone Edge", "U Turn", "Knock Off"]),
+    mon("Great Tusk", "Booster Energy", "Protosynthesis", "Jolly", ["Bulk Up", "Headlong Rush", "Ice Spinner", "Rapid Spin"]),
+    mon("Ting Lu", "Leftovers", "Vessel Of Ruin", "Impish", ["Stealth Rock", "Ruination", "Earthquake", "Body Press"]),
+    mon("Zygarde 50", "Choice Band", "Aura Break", "Adamant", ["Thousand Arrows", "Outrage", "Extreme Speed", "Stone Edge"]),
+]
+# --- Side battles: the Mt. Silver gauntlet (D72), Hoenn's Elite Four and Steven on the way to Red, once
+# the Kanto League is won. Level 100, no EVs and three Full Restores like the other visitors: Red stays
+# the hardest battle (D27). Five legendaries each.
+#   Sidney (Mt. Silver, the gauntlet's first): Dark. Mega Absol Swords Dances behind Sucker Punch;
+#   Darkrai Nasty Plots; Hoopa Unbound and Urshifu break through; Iron Jugulis U-turns; Yveltal Roosts.
+POST_SIDNEY = [
+    mon("Absol", "Absolite", "Justified", "Adamant", ["Swords Dance", "Knock Off", "Sucker Punch", "Superpower"]),
+    mon("Darkrai", "Life Orb", "Bad Dreams", "Timid", ["Nasty Plot", "Dark Pulse", "Ice Beam", "Focus Blast"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Hoopa Unbound", "Expert Belt", "Magician", "Adamant", ["Hyperspace Fury", "Zen Headbutt", "Drain Punch", "Ice Punch"]),
+    mon("Iron Jugulis", "Choice Specs", "Quark Drive", "Timid", ["Dark Pulse", "Hurricane", "Earth Power", "U Turn"]),
+    mon("Urshifu Single Strike", "Choice Band", "Unseen Fist", "Jolly", ["Wicked Blow", "Close Combat", "Sucker Punch", "Iron Head"]),
+    mon("Yveltal", "Heavy Duty Boots", "Dark Aura", "Modest", ["Oblivion Wing", "Dark Pulse", "Heat Wave", "Roost"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+]
+#   Phoebe (Mt. Silver): Ghost. Mega Banette (Prankster) Swords Dances; Giratina burns and Hexes; Marshadow Bulks Up
+#   behind Shadow Sneak; Flutter Mane Calm Minds; Choice Scarf Blacephalon Tricks; Lunala Teleports out.
+POST_PHOEBE = [
+    mon("Banette", "Banettite", "Insomnia", "Adamant", ["Swords Dance", "Poltergeist", "Gunk Shot", "Sucker Punch"]),
+    mon("Giratina Altered", "Leftovers", "Pressure", "Calm", ["Will O Wisp", "Hex", "Dragon Tail", "Defog"]),
+    mon("Marshadow", "Life Orb", "Technician", "Jolly", ["Bulk Up", "Spectral Thief", "Close Combat", "Shadow Sneak"]),
+    mon("Flutter Mane", "Booster Energy", "Protosynthesis", "Timid", ["Calm Mind", "Moonblast", "Shadow Ball", "Thunderbolt"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Blacephalon", "Choice Scarf", "Beast Boost", "Timid", ["Shadow Ball", "Fire Blast", "Psyshock", "Trick"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Lunala", "Leftovers", "Shadow Shield", "Timid", ["Moongeist Beam", "Psyshock", "Moonlight", "Teleport"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+]
+#   Drake (Mt. Silver): Dragon. Mega Salamence Dragon Dances; Arceus Swords Dances behind Extreme Speed;
+#   Dialga lays Stealth Rock; Palkia, Choice Specs Latios and Nasty Plot Naganadel (U-turn) break through.
+POST_DRAKE = [
+    mon("Salamence", "Salamencite", "Intimidate", "Adamant", ["Dragon Dance", "Double Edge", "Earthquake", "Fire Fang"]),
+    mon("Arceus Dragon", "Draco Plate", "Multitype", "Jolly", ["Swords Dance", "Extreme Speed", "Outrage", "Earthquake"]),
+    mon("Dialga", "Leftovers", "Pressure", "Modest", ["Draco Meteor", "Flash Cannon", "Fire Blast", "Stealth Rock"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Palkia", "Life Orb", "Pressure", "Timid", ["Spacial Rend", "Hydro Pump", "Thunderbolt", "Fire Blast"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Naganadel", "Focus Sash", "Beast Boost", "Timid", ["Nasty Plot", "Sludge Wave", "Draco Meteor", "U Turn"]),
+    mon("Latios", "Choice Specs", "Levitate", "Timid", ["Draco Meteor", "Luster Purge", "Aura Sphere", "Trick"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+]
+#   Glacia (Mt. Silver's snowfield): Ice in the snow, which raises their Defense. Mega Glalie lays Spikes
+#   and has Ice Shard; Articuno U-turns; Regice Rock Polishes, Arceus Calm Minds, Glastrier Swords Dances and
+#   Chien-Pao breaks through with Choice Band.
+POST_GLACIA = [
+    mon("Glalie", "Glalitite", "Inner Focus", "Jolly", ["Double Edge", "Earthquake", "Ice Shard", "Spikes"]),
+    mon("Articuno", "Heavy Duty Boots", "Pressure", "Timid", ["Freeze Dry", "Hurricane", "U Turn", "Roost"]),
+    mon("Regice", "Leftovers", "Clear Body", "Modest", ["Blizzard", "Thunderbolt", "Focus Blast", "Rock Polish"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Arceus Ice", "Icicle Plate", "Multitype", "Timid", ["Calm Mind", "Ice Beam", "Earth Power", "Recover"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Glastrier", "Life Orb", "Chilling Neigh", "Adamant", ["Swords Dance", "Icicle Crash", "High Horsepower", "Close Combat"]),
+    mon("Chien Pao", "Choice Band", "Sword Of Ruin", "Jolly", ["Icicle Crash", "Sucker Punch", "Sacred Sword", "Ice Shard"]),
+]
+#   Steven (Mt. Silver, the gauntlet's last before Red): Steel. Mega Metagross has Bullet Punch; Jirachi
+#   lays Stealth Rock and U-turns; Solgaleo, Kartana and Magearna (Calm Mind) break through; Registeel Iron
+#   Defenses.
+POST_STEVEN = [
+    mon("Metagross", "Metagrossite", "Clear Body", "Jolly", ["Meteor Mash", "Psychic Fangs", "Bullet Punch", "Ice Punch"]),
+    mon("Jirachi", "Leftovers", "Serene Grace", "Jolly", ["Iron Head", "Zen Headbutt", "U Turn", "Stealth Rock"]),
+    mon("Solgaleo", "Weakness Policy", "Full Metal Body", "Adamant", ["Sunsteel Strike", "Flare Blitz", "Close Combat", "Morning Sun"]),
+    mon("Kartana", "Choice Band", "Beast Boost", "Jolly", ["Leaf Blade", "Sacred Sword", "Smart Strike", "Knock Off"]),
+    mon("Magearna", "Sitrus Berry", "Soul Heart", "Modest", ["Calm Mind", "Flash Cannon", "Dazzling Gleam", "Aura Sphere"],
+        ivs="31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe"),
+    mon("Registeel", "Leftovers", "Clear Body", "Careful", ["Iron Defense", "Body Press", "Iron Head", "Thunder Wave"]),
+]
+
 SIDE_BATTLES = {
     "TRAINER_SIDE_CANDICE_HNS": (0, "", SIDE_CANDICE),
     "TRAINER_SIDE_GARDENIA_HNS": (2, "Potion", SIDE_GARDENIA),
@@ -699,6 +882,18 @@ SIDE_BATTLES = {
     "TRAINER_SIDE_MAXIE_HNS": (KANTO_CHAMPION, POST_ITEMS, POST_MAXIE),
     "TRAINER_SIDE_ARCHIE_HNS": (KANTO_CHAMPION, POST_ITEMS, POST_ARCHIE),
     "TRAINER_SIDE_WALLY_HNS": (KANTO_CHAMPION, POST_ITEMS, POST_WALLY),
+    "TRAINER_SIDE_FLANNERY_HNS": (3, "Hyper Potion / Hyper Potion", SIDE_FLANNERY),
+    "TRAINER_SIDE_JUAN_HNS": (4, "Hyper Potion / Hyper Potion", SIDE_JUAN),
+    "TRAINER_SIDE_WINONA_HNS": (8, "Full Restore / Full Restore", SIDE_WINONA),
+    "TRAINER_SIDE_ROXANNE_HNS": (JOHTO_CHAMPION, "Full Restore / Full Restore", SIDE_ROXANNE),
+    "TRAINER_SIDE_WATTSON_HNS": (JOHTO_CHAMPION, "Full Restore / Full Restore", SIDE_WATTSON),
+    "TRAINER_SIDE_LORELEI_HNS": (JOHTO_CHAMPION, "Full Restore / Full Restore", SIDE_LORELEI),
+    "TRAINER_SIDE_GIOVANNI_HNS": (KANTO_CHAMPION, POST_ITEMS, POST_GIOVANNI),
+    "TRAINER_SIDE_SIDNEY_HNS": (KANTO_CHAMPION, POST_ITEMS, POST_SIDNEY),
+    "TRAINER_SIDE_PHOEBE_HNS": (KANTO_CHAMPION, POST_ITEMS, POST_PHOEBE),
+    "TRAINER_SIDE_DRAKE_HNS": (KANTO_CHAMPION, POST_ITEMS, POST_DRAKE),
+    "TRAINER_SIDE_GLACIA_HNS": (KANTO_CHAMPION, POST_ITEMS, POST_GLACIA),
+    "TRAINER_SIDE_STEVEN_HNS": (KANTO_CHAMPION, POST_ITEMS, POST_STEVEN),
 }
 
 # --- Rival (Silver): TRAINER_RIVAL_<his starter>_<n>_HNS ------------------------------------------

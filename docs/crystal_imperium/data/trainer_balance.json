@@ -6800,16 +6800,52 @@
    "starting_status": "Psychic Terrain / Tailwind Opponent"
   },
   "TRAINER_RIVAL_CHIKORITA_1_HNS": {
-   "ai": "Basic Trainer",
+   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_CHIKORITA_1_HNS",
    "mons": [
     {
-     "ivs": "0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe",
+     "ability": "Levitate",
+     "item": "Eviolite",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 15,
-     "moves": [],
+     "moves": [
+      "Hypnosis",
+      "Hex",
+      "Night Shade",
+      "Curse"
+     ],
+     "nature": "Timid",
+     "species": "Gastly"
+    },
+    {
+     "ability": "Inner Focus",
+     "item": "Eviolite",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 15,
+     "moves": [
+      "Ice Shard",
+      "Quick Attack",
+      "Knock Off",
+      "Icy Wind"
+     ],
+     "nature": "Jolly",
+     "species": "Sneasel"
+    },
+    {
+     "ability": "Overgrow",
+     "item": "Oran Berry",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 15,
+     "moves": [
+      "Razor Leaf",
+      "Poison Powder",
+      "Reflect",
+      "Synthesis"
+     ],
+     "nature": "Bold",
      "species": "Chikorita"
     }
    ],
@@ -6819,12 +6855,12 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_CHIKORITA_2_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_CHIKORITA_2_HNS",
-   "items": "Super Potion",
+   "items": "Super Potion / Super Potion",
    "mons": [
     {
      "ability": "Shed Skin",
@@ -6918,12 +6954,12 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_CHIKORITA_3_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_CHIKORITA_3_HNS",
-   "items": "Super Potion / Super Potion",
+   "items": "Hyper Potion / Hyper Potion",
    "mons": [
     {
      "ability": "Shed Skin",
@@ -7022,12 +7058,12 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_CHIKORITA_4_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_CHIKORITA_4_HNS",
-   "items": "Full Restore / Full Restore",
+   "items": "Full Restore / Full Restore / Full Restore",
    "mons": [
     {
      "ability": "Infiltrator",
@@ -7060,34 +7096,34 @@
      "species": "Weavile"
     },
     {
-     "ability": "Magic Guard",
+     "ability": "Bad Dreams",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Choice Specs",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 75,
+     "moves": [
+      "Dark Pulse",
+      "Sludge Bomb",
+      "Focus Blast",
+      "Ice Beam"
+     ],
+     "nature": "Timid",
+     "species": "Darkrai"
+    },
+    {
+     "ability": "Grim Neigh",
      "evs": "4 HP / 252 SpA / 252 Spe",
      "item": "Life Orb",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 75,
      "moves": [
       "Nasty Plot",
-      "Psychic",
       "Shadow Ball",
-      "Dazzling Gleam"
+      "Dark Pulse",
+      "Will-O-Wisp"
      ],
      "nature": "Timid",
-     "species": "Alakazam"
-    },
-    {
-     "ability": "Levitate",
-     "evs": "4 HP / 252 SpA / 252 Spe",
-     "item": "Choice Specs",
-     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 75,
-     "moves": [
-      "Shadow Ball",
-      "Sludge Wave",
-      "Energy Ball",
-      "Thunderbolt"
-     ],
-     "nature": "Timid",
-     "species": "Gengar"
+     "species": "Spectrier"
     },
     {
      "ability": "Sand Stream",
@@ -7126,12 +7162,12 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_CHIKORITA_5_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_CHIKORITA_5_HNS",
-   "items": "Full Restore / Full Restore",
+   "items": "Full Restore / Full Restore / Full Restore",
    "mons": [
     {
      "ability": "Sand Stream",
@@ -7164,49 +7200,49 @@
      "species": "Crobat"
     },
     {
-     "ability": "Infiltrator",
+     "ability": "Sword Of Ruin",
      "evs": "4 HP / 252 Atk / 252 Spe",
-     "item": "Life Orb",
+     "item": "Choice Scarf",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
-      "Swords Dance",
+      "Icicle Crash",
       "Throat Chop",
-      "Triple Axel",
+      "Sacred Sword",
       "Ice Shard"
      ],
      "nature": "Jolly",
-     "species": "Weavile"
+     "species": "Chien Pao"
     },
     {
-     "ability": "Levitate",
+     "ability": "Grim Neigh",
      "evs": "4 HP / 252 SpA / 252 Spe",
-     "item": "Black Sludge",
+     "item": "Choice Specs",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
       "Shadow Ball",
-      "Sludge Wave",
-      "Energy Ball",
-      "Destiny Bond"
+      "Dark Pulse",
+      "Hex",
+      "Snarl"
      ],
      "nature": "Timid",
-     "species": "Gengar"
+     "species": "Spectrier"
     },
     {
-     "ability": "Guts",
-     "evs": "252 HP / 252 Atk / 4 SpD",
-     "item": "Flame Orb",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "ability": "Bad Dreams",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Focus Sash",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
-      "Bulk Up",
-      "Facade",
-      "Headlong Rush",
-      "Crunch"
+      "Nasty Plot",
+      "Dark Pulse",
+      "Sludge Bomb",
+      "Hypnosis"
      ],
-     "nature": "Adamant",
-     "species": "Ursaluna"
+     "nature": "Timid",
+     "species": "Darkrai"
     },
     {
      "ability": "Triage",
@@ -7230,72 +7266,72 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_CHIKORITA_6_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_CHIKORITA_6_HNS",
-   "items": "Full Restore / Full Restore",
+   "items": "Full Restore / Full Restore / Full Restore",
    "mons": [
     {
-     "ability": "Infiltrator",
-     "evs": "252 Atk / 4 SpD / 252 Spe",
-     "item": "Heavy Duty Boots",
+     "ability": "Dark Aura",
+     "evs": "4 Atk / 252 SpA / 252 Spe",
+     "item": "Heavy-Duty Boots",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Brave Bird",
-      "Cross Poison",
-      "U Turn",
-      "Taunt"
+      "Oblivion Wing",
+      "Dark Pulse",
+      "Roost",
+      "U-turn"
      ],
-     "nature": "Jolly",
-     "species": "Crobat"
+     "nature": "Timid",
+     "species": "Yveltal"
     },
     {
-     "ability": "Infiltrator",
-     "evs": "252 Atk / 4 SpD / 252 Spe",
-     "item": "Life Orb",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Knock Off",
-      "Triple Axel",
-      "Ice Shard",
-      "Low Kick"
-     ],
-     "nature": "Jolly",
-     "species": "Weavile"
-    },
-    {
-     "ability": "Levitate",
-     "evs": "252 SpA / 4 SpD / 252 Spe",
-     "item": "Life Orb",
+     "ability": "Grim Neigh",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Choice Scarf",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
       "Shadow Ball",
-      "Sludge Wave",
-      "Dazzling Gleam",
-      "Will O Wisp"
+      "Dark Pulse",
+      "Hex",
+      "Snarl"
      ],
      "nature": "Timid",
-     "species": "Gengar"
+     "species": "Spectrier"
     },
     {
-     "ability": "Guts",
-     "evs": "252 HP / 252 Atk / 4 SpD",
-     "item": "Flame Orb",
+     "ability": "Sword Of Ruin",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Focus Sash",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Facade",
-      "Headlong Rush",
-      "Ice Punch",
-      "Fire Punch"
+      "Swords Dance",
+      "Icicle Crash",
+      "Sucker Punch",
+      "Ice Shard"
+     ],
+     "nature": "Jolly",
+     "species": "Chien Pao"
+    },
+    {
+     "ability": "Magician",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Life Orb",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Hyperspace Fury",
+      "Gunk Shot",
+      "Drain Punch",
+      "Zen Headbutt"
      ],
      "nature": "Adamant",
-     "species": "Ursaluna"
+     "species": "Hoopa Unbound"
     },
     {
      "ability": "Sand Stream",
@@ -7334,57 +7370,27 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_CHIKORITA_7_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_CHIKORITA_7_HNS",
-   "items": "Full Restore / Full Restore",
+   "items": "Full Restore / Full Restore / Full Restore",
    "mons": [
     {
-     "ability": "Infiltrator",
-     "evs": "252 Atk / 4 SpD / 252 Spe",
-     "item": "Focus Sash",
+     "ability": "Sand Stream",
+     "evs": "252 HP / 252 Atk / 4 SpD",
+     "item": "Tyranitarite",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Tailwind",
-      "Taunt",
-      "Brave Bird",
-      "U Turn"
+      "Stealth Rock",
+      "Stone Edge",
+      "Crunch",
+      "Earthquake"
      ],
-     "nature": "Jolly",
-     "species": "Crobat"
-    },
-    {
-     "ability": "Infiltrator",
-     "evs": "252 Atk / 4 SpD / 252 Spe",
-     "item": "Life Orb",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Fake Out",
-      "Knock Off",
-      "Triple Axel",
-      "Ice Shard"
-     ],
-     "nature": "Jolly",
-     "species": "Weavile"
-    },
-    {
-     "ability": "Levitate",
-     "evs": "252 SpA / 4 SpD / 252 Spe",
-     "item": "Choice Specs",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Shadow Ball",
-      "Sludge Wave",
-      "Focus Blast",
-      "Thunderbolt"
-     ],
-     "nature": "Timid",
-     "species": "Gengar"
+     "nature": "Adamant",
+     "species": "Tyranitar"
     },
     {
      "ability": "Protosynthesis",
@@ -7402,19 +7408,49 @@
      "species": "Roaring Moon"
     },
     {
-     "ability": "Sand Stream",
-     "evs": "252 HP / 252 Atk / 4 SpD",
-     "item": "Tyranitarite",
+     "ability": "Dark Aura",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Life Orb",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Dark Pulse",
+      "Hurricane",
+      "Focus Blast",
+      "Roost"
+     ],
+     "nature": "Timid",
+     "species": "Yveltal"
+    },
+    {
+     "ability": "Grim Neigh",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Leftovers",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Nasty Plot",
+      "Shadow Ball",
+      "Dark Pulse",
+      "Substitute"
+     ],
+     "nature": "Timid",
+     "species": "Spectrier"
+    },
+    {
+     "ability": "Sword Of Ruin",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Focus Sash",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Stealth Rock",
-      "Stone Edge",
-      "Crunch",
-      "Earthquake"
+      "Swords Dance",
+      "Icicle Crash",
+      "Throat Chop",
+      "Ice Shard"
      ],
-     "nature": "Adamant",
-     "species": "Tyranitar"
+     "nature": "Jolly",
+     "species": "Chien Pao"
     },
     {
      "ability": "Triage",
@@ -7438,16 +7474,52 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_CYNDAQUIL_1_HNS": {
-   "ai": "Basic Trainer",
+   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_CYNDAQUIL_1_HNS",
    "mons": [
     {
-     "ivs": "0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe",
+     "ability": "Levitate",
+     "item": "Eviolite",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 15,
-     "moves": [],
+     "moves": [
+      "Hypnosis",
+      "Hex",
+      "Night Shade",
+      "Curse"
+     ],
+     "nature": "Timid",
+     "species": "Gastly"
+    },
+    {
+     "ability": "Inner Focus",
+     "item": "Eviolite",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 15,
+     "moves": [
+      "Ice Shard",
+      "Quick Attack",
+      "Knock Off",
+      "Icy Wind"
+     ],
+     "nature": "Jolly",
+     "species": "Sneasel"
+    },
+    {
+     "ability": "Blaze",
+     "item": "Oran Berry",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 15,
+     "moves": [
+      "Ember",
+      "Swift",
+      "Quick Attack",
+      "Flame Charge"
+     ],
+     "nature": "Timid",
      "species": "Cyndaquil"
     }
    ],
@@ -7457,12 +7529,12 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_CYNDAQUIL_2_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_CYNDAQUIL_2_HNS",
-   "items": "Super Potion",
+   "items": "Super Potion / Super Potion",
    "mons": [
     {
      "ability": "Shed Skin",
@@ -7556,12 +7628,12 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_CYNDAQUIL_3_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_CYNDAQUIL_3_HNS",
-   "items": "Super Potion / Super Potion",
+   "items": "Hyper Potion / Hyper Potion",
    "mons": [
     {
      "ability": "Shed Skin",
@@ -7660,12 +7732,12 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_CYNDAQUIL_4_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_CYNDAQUIL_4_HNS",
-   "items": "Full Restore / Full Restore",
+   "items": "Full Restore / Full Restore / Full Restore",
    "mons": [
     {
      "ability": "Infiltrator",
@@ -7698,34 +7770,34 @@
      "species": "Weavile"
     },
     {
-     "ability": "Magic Guard",
+     "ability": "Bad Dreams",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Choice Specs",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 75,
+     "moves": [
+      "Dark Pulse",
+      "Sludge Bomb",
+      "Focus Blast",
+      "Ice Beam"
+     ],
+     "nature": "Timid",
+     "species": "Darkrai"
+    },
+    {
+     "ability": "Grim Neigh",
      "evs": "4 HP / 252 SpA / 252 Spe",
      "item": "Life Orb",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 75,
      "moves": [
       "Nasty Plot",
-      "Psychic",
       "Shadow Ball",
-      "Dazzling Gleam"
+      "Dark Pulse",
+      "Will-O-Wisp"
      ],
      "nature": "Timid",
-     "species": "Alakazam"
-    },
-    {
-     "ability": "Levitate",
-     "evs": "4 HP / 252 SpA / 252 Spe",
-     "item": "Choice Specs",
-     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 75,
-     "moves": [
-      "Shadow Ball",
-      "Sludge Wave",
-      "Energy Ball",
-      "Thunderbolt"
-     ],
-     "nature": "Timid",
-     "species": "Gengar"
+     "species": "Spectrier"
     },
     {
      "ability": "Sand Stream",
@@ -7764,12 +7836,12 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_CYNDAQUIL_5_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_CYNDAQUIL_5_HNS",
-   "items": "Full Restore / Full Restore",
+   "items": "Full Restore / Full Restore / Full Restore",
    "mons": [
     {
      "ability": "Sand Stream",
@@ -7802,49 +7874,49 @@
      "species": "Crobat"
     },
     {
-     "ability": "Infiltrator",
+     "ability": "Sword Of Ruin",
      "evs": "4 HP / 252 Atk / 252 Spe",
-     "item": "Life Orb",
+     "item": "Choice Scarf",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
-      "Swords Dance",
+      "Icicle Crash",
       "Throat Chop",
-      "Triple Axel",
+      "Sacred Sword",
       "Ice Shard"
      ],
      "nature": "Jolly",
-     "species": "Weavile"
+     "species": "Chien Pao"
     },
     {
-     "ability": "Levitate",
+     "ability": "Grim Neigh",
      "evs": "4 HP / 252 SpA / 252 Spe",
-     "item": "Black Sludge",
+     "item": "Choice Specs",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
       "Shadow Ball",
-      "Sludge Wave",
-      "Energy Ball",
-      "Destiny Bond"
+      "Dark Pulse",
+      "Hex",
+      "Snarl"
      ],
      "nature": "Timid",
-     "species": "Gengar"
+     "species": "Spectrier"
     },
     {
-     "ability": "Guts",
-     "evs": "252 HP / 252 Atk / 4 SpD",
-     "item": "Flame Orb",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "ability": "Bad Dreams",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Focus Sash",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
-      "Bulk Up",
-      "Facade",
-      "Headlong Rush",
-      "Crunch"
+      "Nasty Plot",
+      "Dark Pulse",
+      "Sludge Bomb",
+      "Hypnosis"
      ],
-     "nature": "Adamant",
-     "species": "Ursaluna"
+     "nature": "Timid",
+     "species": "Darkrai"
     },
     {
      "ability": "Flash Fire",
@@ -7868,72 +7940,72 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_CYNDAQUIL_6_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_CYNDAQUIL_6_HNS",
-   "items": "Full Restore / Full Restore",
+   "items": "Full Restore / Full Restore / Full Restore",
    "mons": [
     {
-     "ability": "Infiltrator",
-     "evs": "252 Atk / 4 SpD / 252 Spe",
-     "item": "Heavy Duty Boots",
+     "ability": "Dark Aura",
+     "evs": "4 Atk / 252 SpA / 252 Spe",
+     "item": "Heavy-Duty Boots",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Brave Bird",
-      "Cross Poison",
-      "U Turn",
-      "Taunt"
+      "Oblivion Wing",
+      "Dark Pulse",
+      "Roost",
+      "U-turn"
      ],
-     "nature": "Jolly",
-     "species": "Crobat"
+     "nature": "Timid",
+     "species": "Yveltal"
     },
     {
-     "ability": "Infiltrator",
-     "evs": "252 Atk / 4 SpD / 252 Spe",
-     "item": "Life Orb",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Knock Off",
-      "Triple Axel",
-      "Ice Shard",
-      "Low Kick"
-     ],
-     "nature": "Jolly",
-     "species": "Weavile"
-    },
-    {
-     "ability": "Levitate",
-     "evs": "252 SpA / 4 SpD / 252 Spe",
-     "item": "Life Orb",
+     "ability": "Grim Neigh",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Choice Scarf",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
       "Shadow Ball",
-      "Sludge Wave",
-      "Dazzling Gleam",
-      "Will O Wisp"
+      "Dark Pulse",
+      "Hex",
+      "Snarl"
      ],
      "nature": "Timid",
-     "species": "Gengar"
+     "species": "Spectrier"
     },
     {
-     "ability": "Guts",
-     "evs": "252 HP / 252 Atk / 4 SpD",
-     "item": "Flame Orb",
+     "ability": "Sword Of Ruin",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Focus Sash",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Facade",
-      "Headlong Rush",
-      "Ice Punch",
-      "Fire Punch"
+      "Swords Dance",
+      "Icicle Crash",
+      "Sucker Punch",
+      "Ice Shard"
+     ],
+     "nature": "Jolly",
+     "species": "Chien Pao"
+    },
+    {
+     "ability": "Magician",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Life Orb",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Hyperspace Fury",
+      "Gunk Shot",
+      "Drain Punch",
+      "Zen Headbutt"
      ],
      "nature": "Adamant",
-     "species": "Ursaluna"
+     "species": "Hoopa Unbound"
     },
     {
      "ability": "Sand Stream",
@@ -7972,57 +8044,27 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_CYNDAQUIL_7_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_CYNDAQUIL_7_HNS",
-   "items": "Full Restore / Full Restore",
+   "items": "Full Restore / Full Restore / Full Restore",
    "mons": [
     {
-     "ability": "Infiltrator",
-     "evs": "252 Atk / 4 SpD / 252 Spe",
-     "item": "Focus Sash",
+     "ability": "Sand Stream",
+     "evs": "252 HP / 252 Atk / 4 SpD",
+     "item": "Tyranitarite",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Tailwind",
-      "Taunt",
-      "Brave Bird",
-      "U Turn"
+      "Stealth Rock",
+      "Stone Edge",
+      "Crunch",
+      "Earthquake"
      ],
-     "nature": "Jolly",
-     "species": "Crobat"
-    },
-    {
-     "ability": "Infiltrator",
-     "evs": "252 Atk / 4 SpD / 252 Spe",
-     "item": "Life Orb",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Fake Out",
-      "Knock Off",
-      "Triple Axel",
-      "Ice Shard"
-     ],
-     "nature": "Jolly",
-     "species": "Weavile"
-    },
-    {
-     "ability": "Levitate",
-     "evs": "252 SpA / 4 SpD / 252 Spe",
-     "item": "Choice Specs",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Shadow Ball",
-      "Sludge Wave",
-      "Focus Blast",
-      "Thunderbolt"
-     ],
-     "nature": "Timid",
-     "species": "Gengar"
+     "nature": "Adamant",
+     "species": "Tyranitar"
     },
     {
      "ability": "Protosynthesis",
@@ -8040,19 +8082,49 @@
      "species": "Roaring Moon"
     },
     {
-     "ability": "Sand Stream",
-     "evs": "252 HP / 252 Atk / 4 SpD",
-     "item": "Tyranitarite",
+     "ability": "Dark Aura",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Life Orb",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Dark Pulse",
+      "Hurricane",
+      "Focus Blast",
+      "Roost"
+     ],
+     "nature": "Timid",
+     "species": "Yveltal"
+    },
+    {
+     "ability": "Grim Neigh",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Leftovers",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Nasty Plot",
+      "Shadow Ball",
+      "Dark Pulse",
+      "Substitute"
+     ],
+     "nature": "Timid",
+     "species": "Spectrier"
+    },
+    {
+     "ability": "Sword Of Ruin",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Focus Sash",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Stealth Rock",
-      "Stone Edge",
-      "Crunch",
-      "Earthquake"
+      "Swords Dance",
+      "Icicle Crash",
+      "Throat Chop",
+      "Ice Shard"
      ],
-     "nature": "Adamant",
-     "species": "Tyranitar"
+     "nature": "Jolly",
+     "species": "Chien Pao"
     },
     {
      "ability": "Flash Fire",
@@ -8076,16 +8148,52 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_TOTODILE_1_HNS": {
-   "ai": "Basic Trainer",
+   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_TOTODILE_1_HNS",
    "mons": [
     {
-     "ivs": "0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe",
+     "ability": "Levitate",
+     "item": "Eviolite",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 15,
-     "moves": [],
+     "moves": [
+      "Hypnosis",
+      "Hex",
+      "Night Shade",
+      "Curse"
+     ],
+     "nature": "Timid",
+     "species": "Gastly"
+    },
+    {
+     "ability": "Inner Focus",
+     "item": "Eviolite",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 15,
+     "moves": [
+      "Ice Shard",
+      "Quick Attack",
+      "Knock Off",
+      "Icy Wind"
+     ],
+     "nature": "Jolly",
+     "species": "Sneasel"
+    },
+    {
+     "ability": "Sheer Force",
+     "item": "Oran Berry",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 15,
+     "moves": [
+      "Aqua Jet",
+      "Bite",
+      "Ice Fang",
+      "Water Gun"
+     ],
+     "nature": "Adamant",
      "species": "Totodile"
     }
    ],
@@ -8095,12 +8203,12 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_TOTODILE_2_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_TOTODILE_2_HNS",
-   "items": "Super Potion",
+   "items": "Super Potion / Super Potion",
    "mons": [
     {
      "ability": "Shed Skin",
@@ -8194,12 +8302,12 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_TOTODILE_3_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_TOTODILE_3_HNS",
-   "items": "Super Potion / Super Potion",
+   "items": "Hyper Potion / Hyper Potion",
    "mons": [
     {
      "ability": "Shed Skin",
@@ -8298,12 +8406,12 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_TOTODILE_4_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_TOTODILE_4_HNS",
-   "items": "Full Restore / Full Restore",
+   "items": "Full Restore / Full Restore / Full Restore",
    "mons": [
     {
      "ability": "Infiltrator",
@@ -8336,34 +8444,34 @@
      "species": "Weavile"
     },
     {
-     "ability": "Magic Guard",
+     "ability": "Bad Dreams",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Choice Specs",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 75,
+     "moves": [
+      "Dark Pulse",
+      "Sludge Bomb",
+      "Focus Blast",
+      "Ice Beam"
+     ],
+     "nature": "Timid",
+     "species": "Darkrai"
+    },
+    {
+     "ability": "Grim Neigh",
      "evs": "4 HP / 252 SpA / 252 Spe",
      "item": "Life Orb",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 75,
      "moves": [
       "Nasty Plot",
-      "Psychic",
       "Shadow Ball",
-      "Dazzling Gleam"
+      "Dark Pulse",
+      "Will-O-Wisp"
      ],
      "nature": "Timid",
-     "species": "Alakazam"
-    },
-    {
-     "ability": "Levitate",
-     "evs": "4 HP / 252 SpA / 252 Spe",
-     "item": "Choice Specs",
-     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 75,
-     "moves": [
-      "Shadow Ball",
-      "Sludge Wave",
-      "Energy Ball",
-      "Thunderbolt"
-     ],
-     "nature": "Timid",
-     "species": "Gengar"
+     "species": "Spectrier"
     },
     {
      "ability": "Sand Stream",
@@ -8402,12 +8510,12 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_TOTODILE_5_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_TOTODILE_5_HNS",
-   "items": "Full Restore / Full Restore",
+   "items": "Full Restore / Full Restore / Full Restore",
    "mons": [
     {
      "ability": "Sand Stream",
@@ -8440,49 +8548,49 @@
      "species": "Crobat"
     },
     {
-     "ability": "Infiltrator",
+     "ability": "Sword Of Ruin",
      "evs": "4 HP / 252 Atk / 252 Spe",
-     "item": "Life Orb",
+     "item": "Choice Scarf",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
-      "Swords Dance",
+      "Icicle Crash",
       "Throat Chop",
-      "Triple Axel",
+      "Sacred Sword",
       "Ice Shard"
      ],
      "nature": "Jolly",
-     "species": "Weavile"
+     "species": "Chien Pao"
     },
     {
-     "ability": "Levitate",
+     "ability": "Grim Neigh",
      "evs": "4 HP / 252 SpA / 252 Spe",
-     "item": "Black Sludge",
+     "item": "Choice Specs",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
       "Shadow Ball",
-      "Sludge Wave",
-      "Energy Ball",
-      "Destiny Bond"
+      "Dark Pulse",
+      "Hex",
+      "Snarl"
      ],
      "nature": "Timid",
-     "species": "Gengar"
+     "species": "Spectrier"
     },
     {
-     "ability": "Guts",
-     "evs": "252 HP / 252 Atk / 4 SpD",
-     "item": "Flame Orb",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "ability": "Bad Dreams",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Focus Sash",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 85,
      "moves": [
-      "Bulk Up",
-      "Facade",
-      "Headlong Rush",
-      "Crunch"
+      "Nasty Plot",
+      "Dark Pulse",
+      "Sludge Bomb",
+      "Hypnosis"
      ],
-     "nature": "Adamant",
-     "species": "Ursaluna"
+     "nature": "Timid",
+     "species": "Darkrai"
     },
     {
      "ability": "Sheer Force",
@@ -8506,72 +8614,72 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_TOTODILE_6_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_TOTODILE_6_HNS",
-   "items": "Full Restore / Full Restore",
+   "items": "Full Restore / Full Restore / Full Restore",
    "mons": [
     {
-     "ability": "Infiltrator",
-     "evs": "252 Atk / 4 SpD / 252 Spe",
-     "item": "Heavy Duty Boots",
+     "ability": "Dark Aura",
+     "evs": "4 Atk / 252 SpA / 252 Spe",
+     "item": "Heavy-Duty Boots",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Brave Bird",
-      "Cross Poison",
-      "U Turn",
-      "Taunt"
+      "Oblivion Wing",
+      "Dark Pulse",
+      "Roost",
+      "U-turn"
      ],
-     "nature": "Jolly",
-     "species": "Crobat"
+     "nature": "Timid",
+     "species": "Yveltal"
     },
     {
-     "ability": "Infiltrator",
-     "evs": "252 Atk / 4 SpD / 252 Spe",
-     "item": "Life Orb",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Knock Off",
-      "Triple Axel",
-      "Ice Shard",
-      "Low Kick"
-     ],
-     "nature": "Jolly",
-     "species": "Weavile"
-    },
-    {
-     "ability": "Levitate",
-     "evs": "252 SpA / 4 SpD / 252 Spe",
-     "item": "Life Orb",
+     "ability": "Grim Neigh",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Choice Scarf",
      "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
       "Shadow Ball",
-      "Sludge Wave",
-      "Dazzling Gleam",
-      "Will O Wisp"
+      "Dark Pulse",
+      "Hex",
+      "Snarl"
      ],
      "nature": "Timid",
-     "species": "Gengar"
+     "species": "Spectrier"
     },
     {
-     "ability": "Guts",
-     "evs": "252 HP / 252 Atk / 4 SpD",
-     "item": "Flame Orb",
+     "ability": "Sword Of Ruin",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Focus Sash",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Facade",
-      "Headlong Rush",
-      "Ice Punch",
-      "Fire Punch"
+      "Swords Dance",
+      "Icicle Crash",
+      "Sucker Punch",
+      "Ice Shard"
+     ],
+     "nature": "Jolly",
+     "species": "Chien Pao"
+    },
+    {
+     "ability": "Magician",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Life Orb",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Hyperspace Fury",
+      "Gunk Shot",
+      "Drain Punch",
+      "Zen Headbutt"
      ],
      "nature": "Adamant",
-     "species": "Ursaluna"
+     "species": "Hoopa Unbound"
     },
     {
      "ability": "Sand Stream",
@@ -8610,57 +8718,27 @@
    "pic": "Silver Hns"
   },
   "TRAINER_RIVAL_TOTODILE_7_HNS": {
-   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "ai": "Smart Trainer / Prediction / Ace Pokemon / HP Aware",
    "class": "Rival Hns",
    "double_battle": "No",
    "gender": "Male",
    "id": "TRAINER_RIVAL_TOTODILE_7_HNS",
-   "items": "Full Restore / Full Restore",
+   "items": "Full Restore / Full Restore / Full Restore",
    "mons": [
     {
-     "ability": "Infiltrator",
-     "evs": "252 Atk / 4 SpD / 252 Spe",
-     "item": "Focus Sash",
+     "ability": "Sand Stream",
+     "evs": "252 HP / 252 Atk / 4 SpD",
+     "item": "Tyranitarite",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Tailwind",
-      "Taunt",
-      "Brave Bird",
-      "U Turn"
+      "Stealth Rock",
+      "Stone Edge",
+      "Crunch",
+      "Earthquake"
      ],
-     "nature": "Jolly",
-     "species": "Crobat"
-    },
-    {
-     "ability": "Infiltrator",
-     "evs": "252 Atk / 4 SpD / 252 Spe",
-     "item": "Life Orb",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Fake Out",
-      "Knock Off",
-      "Triple Axel",
-      "Ice Shard"
-     ],
-     "nature": "Jolly",
-     "species": "Weavile"
-    },
-    {
-     "ability": "Levitate",
-     "evs": "252 SpA / 4 SpD / 252 Spe",
-     "item": "Choice Specs",
-     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
-     "level": 90,
-     "moves": [
-      "Shadow Ball",
-      "Sludge Wave",
-      "Focus Blast",
-      "Thunderbolt"
-     ],
-     "nature": "Timid",
-     "species": "Gengar"
+     "nature": "Adamant",
+     "species": "Tyranitar"
     },
     {
      "ability": "Protosynthesis",
@@ -8678,19 +8756,49 @@
      "species": "Roaring Moon"
     },
     {
-     "ability": "Sand Stream",
-     "evs": "252 HP / 252 Atk / 4 SpD",
-     "item": "Tyranitarite",
+     "ability": "Dark Aura",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Life Orb",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Dark Pulse",
+      "Hurricane",
+      "Focus Blast",
+      "Roost"
+     ],
+     "nature": "Timid",
+     "species": "Yveltal"
+    },
+    {
+     "ability": "Grim Neigh",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Leftovers",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Nasty Plot",
+      "Shadow Ball",
+      "Dark Pulse",
+      "Substitute"
+     ],
+     "nature": "Timid",
+     "species": "Spectrier"
+    },
+    {
+     "ability": "Sword Of Ruin",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Focus Sash",
      "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
      "level": 90,
      "moves": [
-      "Stealth Rock",
-      "Stone Edge",
-      "Crunch",
-      "Earthquake"
+      "Swords Dance",
+      "Icicle Crash",
+      "Throat Chop",
+      "Ice Shard"
      ],
-     "nature": "Adamant",
-     "species": "Tyranitar"
+     "nature": "Jolly",
+     "species": "Chien Pao"
     },
     {
      "ability": "Sheer Force",
@@ -9514,6 +9622,104 @@
    "name": "CYRUS",
    "pic": "Cyrus Hns"
   },
+  "TRAINER_SIDE_DRAKE_HNS": {
+   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "class": "Elite Four",
+   "double_battle": "No",
+   "gender": "Male",
+   "id": "TRAINER_SIDE_DRAKE_HNS",
+   "items": "Full Restore / Full Restore / Full Restore",
+   "mons": [
+    {
+     "ability": "Intimidate",
+     "item": "Salamencite",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Dragon Dance",
+      "Double Edge",
+      "Earthquake",
+      "Fire Fang"
+     ],
+     "nature": "Adamant",
+     "species": "Salamence"
+    },
+    {
+     "ability": "Multitype",
+     "item": "Draco Plate",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Swords Dance",
+      "Extreme Speed",
+      "Outrage",
+      "Earthquake"
+     ],
+     "nature": "Jolly",
+     "species": "Arceus Dragon"
+    },
+    {
+     "ability": "Pressure",
+     "item": "Leftovers",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Draco Meteor",
+      "Flash Cannon",
+      "Fire Blast",
+      "Stealth Rock"
+     ],
+     "nature": "Modest",
+     "species": "Dialga"
+    },
+    {
+     "ability": "Pressure",
+     "item": "Life Orb",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Spacial Rend",
+      "Hydro Pump",
+      "Thunderbolt",
+      "Fire Blast"
+     ],
+     "nature": "Timid",
+     "species": "Palkia"
+    },
+    {
+     "ability": "Beast Boost",
+     "item": "Focus Sash",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Nasty Plot",
+      "Sludge Wave",
+      "Draco Meteor",
+      "U Turn"
+     ],
+     "nature": "Timid",
+     "species": "Naganadel"
+    },
+    {
+     "ability": "Levitate",
+     "item": "Choice Specs",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Draco Meteor",
+      "Luster Purge",
+      "Aura Sphere",
+      "Trick"
+     ],
+     "nature": "Timid",
+     "species": "Latios"
+    }
+   ],
+   "mugshot": "Dark Red",
+   "music": "Hg Elite Four",
+   "name": "DRAKE",
+   "pic": "Elite Four Drake"
+  },
   "TRAINER_SIDE_FANTINA_HNS": {
    "ai": "Smart Trainer / Ace Pokemon / HP Aware",
    "class": "Leader Hns",
@@ -9617,6 +9823,110 @@
    "music": "Hg Girl 1",
    "name": "FANTINA",
    "pic": "Fantina Hns"
+  },
+  "TRAINER_SIDE_FLANNERY_HNS": {
+   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "class": "Leader",
+   "double_battle": "No",
+   "gender": "Female",
+   "id": "TRAINER_SIDE_FLANNERY_HNS",
+   "items": "Hyper Potion / Hyper Potion",
+   "mons": [
+    {
+     "ability": "Drought",
+     "evs": "252 HP / 252 SpA / 4 SpD",
+     "item": "Heat Rock",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 42,
+     "moves": [
+      "Eruption",
+      "Solar Beam",
+      "Earth Power",
+      "Rapid Spin"
+     ],
+     "nature": "Quiet",
+     "species": "Torkoal"
+    },
+    {
+     "ability": "Solid Rock",
+     "evs": "252 HP / 252 SpA / 4 SpD",
+     "item": "Cameruptite",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 42,
+     "moves": [
+      "Fire Blast",
+      "Earth Power",
+      "Stealth Rock",
+      "Yawn"
+     ],
+     "nature": "Modest",
+     "species": "Camerupt"
+    },
+    {
+     "ability": "Flash Fire",
+     "evs": "252 HP / 252 SpA / 4 SpD",
+     "item": "Leftovers",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 42,
+     "moves": [
+      "Magma Storm",
+      "Earth Power",
+      "Flash Cannon",
+      "Will O Wisp"
+     ],
+     "nature": "Modest",
+     "species": "Heatran"
+    },
+    {
+     "ability": "Beads Of Ruin",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Life Orb",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 42,
+     "moves": [
+      "Nasty Plot",
+      "Dark Pulse",
+      "Flamethrower",
+      "Psychic"
+     ],
+     "nature": "Timid",
+     "species": "Chi Yu"
+    },
+    {
+     "ability": "Rock Head",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Choice Band",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 42,
+     "moves": [
+      "Flare Blitz",
+      "Head Smash",
+      "Extreme Speed",
+      "Wild Charge"
+     ],
+     "nature": "Adamant",
+     "species": "Arcanine Hisui"
+    },
+    {
+     "ability": "Gale Wings",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Focus Sash",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 42,
+     "moves": [
+      "Brave Bird",
+      "Flare Blitz",
+      "U Turn",
+      "Tailwind"
+     ],
+     "nature": "Jolly",
+     "species": "Talonflame"
+    }
+   ],
+   "mugshot": "Orange",
+   "music": "Hg Girl 1",
+   "name": "FLANNERY",
+   "pic": "Leader Flannery"
   },
   "TRAINER_SIDE_GARDENIA_2_HNS": {
    "ai": "Smart Trainer / Ace Pokemon / HP Aware",
@@ -9918,6 +10228,202 @@
    "music": "Hg Girl 1",
    "name": "GEETA",
    "pic": "Geeta Hns"
+  },
+  "TRAINER_SIDE_GIOVANNI_HNS": {
+   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "class": "Boss Frlg",
+   "double_battle": "No",
+   "gender": "Male",
+   "id": "TRAINER_SIDE_GIOVANNI_HNS",
+   "items": "Full Restore / Full Restore / Full Restore",
+   "mons": [
+    {
+     "ability": "Rough Skin",
+     "item": "Garchompite",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Swords Dance",
+      "Earthquake",
+      "Dragon Claw",
+      "Stone Edge"
+     ],
+     "nature": "Jolly",
+     "species": "Garchomp"
+    },
+    {
+     "ability": "Drought",
+     "item": "Life Orb",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Swords Dance",
+      "Precipice Blades",
+      "Stone Edge",
+      "Heat Crash"
+     ],
+     "nature": "Adamant",
+     "species": "Groudon"
+    },
+    {
+     "ability": "Intimidate",
+     "item": "Choice Scarf",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Earthquake",
+      "Stone Edge",
+      "U Turn",
+      "Knock Off"
+     ],
+     "nature": "Jolly",
+     "species": "Landorus Therian"
+    },
+    {
+     "ability": "Protosynthesis",
+     "item": "Booster Energy",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Bulk Up",
+      "Headlong Rush",
+      "Ice Spinner",
+      "Rapid Spin"
+     ],
+     "nature": "Jolly",
+     "species": "Great Tusk"
+    },
+    {
+     "ability": "Vessel Of Ruin",
+     "item": "Leftovers",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Stealth Rock",
+      "Ruination",
+      "Earthquake",
+      "Body Press"
+     ],
+     "nature": "Impish",
+     "species": "Ting Lu"
+    },
+    {
+     "ability": "Aura Break",
+     "item": "Choice Band",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Thousand Arrows",
+      "Outrage",
+      "Extreme Speed",
+      "Stone Edge"
+     ],
+     "nature": "Adamant",
+     "species": "Zygarde 50"
+    }
+   ],
+   "mugshot": "Dark Red",
+   "music": "Rocket",
+   "name": "GIOVANNI",
+   "pic": "Giovanni Hns"
+  },
+  "TRAINER_SIDE_GLACIA_HNS": {
+   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "class": "Elite Four",
+   "double_battle": "No",
+   "gender": "Female",
+   "id": "TRAINER_SIDE_GLACIA_HNS",
+   "items": "Full Restore / Full Restore / Full Restore",
+   "mons": [
+    {
+     "ability": "Inner Focus",
+     "item": "Glalitite",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Double Edge",
+      "Earthquake",
+      "Ice Shard",
+      "Spikes"
+     ],
+     "nature": "Jolly",
+     "species": "Glalie"
+    },
+    {
+     "ability": "Pressure",
+     "item": "Heavy Duty Boots",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Freeze Dry",
+      "Hurricane",
+      "U Turn",
+      "Roost"
+     ],
+     "nature": "Timid",
+     "species": "Articuno"
+    },
+    {
+     "ability": "Clear Body",
+     "item": "Leftovers",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Blizzard",
+      "Thunderbolt",
+      "Focus Blast",
+      "Rock Polish"
+     ],
+     "nature": "Modest",
+     "species": "Regice"
+    },
+    {
+     "ability": "Multitype",
+     "item": "Icicle Plate",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Calm Mind",
+      "Ice Beam",
+      "Earth Power",
+      "Recover"
+     ],
+     "nature": "Timid",
+     "species": "Arceus Ice"
+    },
+    {
+     "ability": "Chilling Neigh",
+     "item": "Life Orb",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Swords Dance",
+      "Icicle Crash",
+      "High Horsepower",
+      "Close Combat"
+     ],
+     "nature": "Adamant",
+     "species": "Glastrier"
+    },
+    {
+     "ability": "Sword Of Ruin",
+     "item": "Choice Band",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Icicle Crash",
+      "Sucker Punch",
+      "Sacred Sword",
+      "Ice Shard"
+     ],
+     "nature": "Jolly",
+     "species": "Chien Pao"
+    }
+   ],
+   "mugshot": "Light Blue",
+   "music": "Hg Elite Four",
+   "name": "GLACIA",
+   "pic": "Elite Four Glacia"
   },
   "TRAINER_SIDE_GRUSHA_HNS": {
    "ai": "Smart Trainer / Ace Pokemon / HP Aware",
@@ -10224,6 +10730,110 @@
    "music": "Hg Girl 1",
    "name": "IRIS",
    "pic": "Iris Hns"
+  },
+  "TRAINER_SIDE_JUAN_HNS": {
+   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "class": "Leader",
+   "double_battle": "No",
+   "gender": "Male",
+   "id": "TRAINER_SIDE_JUAN_HNS",
+   "items": "Hyper Potion / Hyper Potion",
+   "mons": [
+    {
+     "ability": "Drizzle",
+     "evs": "252 HP / 252 Def / 4 SpD",
+     "item": "Damp Rock",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 50,
+     "moves": [
+      "Scald",
+      "Hurricane",
+      "U Turn",
+      "Roost"
+     ],
+     "nature": "Bold",
+     "species": "Pelipper"
+    },
+    {
+     "ability": "Torrent",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Swampertite",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 50,
+     "moves": [
+      "Waterfall",
+      "Earthquake",
+      "Ice Punch",
+      "Stealth Rock"
+     ],
+     "nature": "Adamant",
+     "species": "Swampert"
+    },
+    {
+     "ability": "Protosynthesis",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Wise Glasses",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 50,
+     "moves": [
+      "Hydro Steam",
+      "Dragon Pulse",
+      "Flamethrower",
+      "Agility"
+     ],
+     "nature": "Modest",
+     "species": "Walking Wake"
+    },
+    {
+     "ability": "Justified",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Mystic Water",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 50,
+     "moves": [
+      "Calm Mind",
+      "Secret Sword",
+      "Hydro Pump",
+      "Vacuum Wave"
+     ],
+     "nature": "Timid",
+     "species": "Keldeo Ordinary"
+    },
+    {
+     "ability": "Swift Swim",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Life Orb",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 50,
+     "moves": [
+      "Dragon Dance",
+      "Waterfall",
+      "Outrage",
+      "Iron Head"
+     ],
+     "nature": "Adamant",
+     "species": "Kingdra"
+    },
+    {
+     "ability": "Swift Swim",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Expert Belt",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 50,
+     "moves": [
+      "Hydro Pump",
+      "Leaf Storm",
+      "Ice Beam",
+      "Fake Out"
+     ],
+     "nature": "Modest",
+     "species": "Ludicolo"
+    }
+   ],
+   "mugshot": "Light Blue",
+   "music": "Hg Boy 1",
+   "name": "JUAN",
+   "pic": "Leader Juan"
   },
   "TRAINER_SIDE_KATY_HNS": {
    "ai": "Smart Trainer / Ace Pokemon / HP Aware",
@@ -10537,6 +11147,110 @@
    "name": "LARRY",
    "pic": "Larry Hns"
   },
+  "TRAINER_SIDE_LORELEI_HNS": {
+   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "class": "Elite Four Hns",
+   "double_battle": "No",
+   "gender": "Female",
+   "id": "TRAINER_SIDE_LORELEI_HNS",
+   "items": "Full Restore / Full Restore",
+   "mons": [
+    {
+     "ability": "Water Absorb",
+     "evs": "252 HP / 252 SpA / 4 SpD",
+     "item": "Laprasite",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Hyper Voice",
+      "Freeze Dry",
+      "Sparkling Aria",
+      "Ice Shard"
+     ],
+     "nature": "Modest",
+     "species": "Lapras"
+    },
+    {
+     "ability": "Pressure",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Loaded Dice",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Dragon Dance",
+      "Icicle Spear",
+      "Scale Shot",
+      "Iron Head"
+     ],
+     "nature": "Jolly",
+     "species": "Kyurem"
+    },
+    {
+     "ability": "Quark Drive",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Choice Specs",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Freeze Dry",
+      "Hydro Pump",
+      "Ice Beam",
+      "Flip Turn"
+     ],
+     "nature": "Timid",
+     "species": "Iron Bundle"
+    },
+    {
+     "ability": "Pressure",
+     "evs": "252 HP / 252 Def / 4 SpD",
+     "item": "Chesto Berry",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Calm Mind",
+      "Scald",
+      "Ice Beam",
+      "Rest"
+     ],
+     "nature": "Bold",
+     "species": "Suicune"
+    },
+    {
+     "ability": "Misty Surge",
+     "evs": "252 HP / 252 Def / 4 SpD",
+     "item": "Rocky Helmet",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Moonblast",
+      "Scald",
+      "Taunt",
+      "Haze"
+     ],
+     "nature": "Bold",
+     "species": "Tapu Fini"
+    },
+    {
+     "ability": "Clear Body",
+     "evs": "252 HP / 4 Def / 252 SpD",
+     "item": "Leftovers",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Ice Beam",
+      "Thunderbolt",
+      "Thunder Wave",
+      "Focus Blast"
+     ],
+     "nature": "Calm",
+     "species": "Regice"
+    }
+   ],
+   "mugshot": "Light Blue",
+   "music": "Hg Girl 1",
+   "name": "LORELEI",
+   "pic": "Elite Four Lorelei Frlg"
+  },
   "TRAINER_SIDE_MAXIE_HNS": {
    "ai": "Smart Trainer / Ace Pokemon / HP Aware",
    "class": "Magma Leader",
@@ -10837,6 +11551,104 @@
    "name": "N",
    "pic": "N Hns"
   },
+  "TRAINER_SIDE_PHOEBE_HNS": {
+   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "class": "Elite Four",
+   "double_battle": "No",
+   "gender": "Female",
+   "id": "TRAINER_SIDE_PHOEBE_HNS",
+   "items": "Full Restore / Full Restore / Full Restore",
+   "mons": [
+    {
+     "ability": "Insomnia",
+     "item": "Banettite",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Swords Dance",
+      "Poltergeist",
+      "Gunk Shot",
+      "Sucker Punch"
+     ],
+     "nature": "Adamant",
+     "species": "Banette"
+    },
+    {
+     "ability": "Pressure",
+     "item": "Leftovers",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Will O Wisp",
+      "Hex",
+      "Dragon Tail",
+      "Defog"
+     ],
+     "nature": "Calm",
+     "species": "Giratina Altered"
+    },
+    {
+     "ability": "Technician",
+     "item": "Life Orb",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Bulk Up",
+      "Spectral Thief",
+      "Close Combat",
+      "Shadow Sneak"
+     ],
+     "nature": "Jolly",
+     "species": "Marshadow"
+    },
+    {
+     "ability": "Protosynthesis",
+     "item": "Booster Energy",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Calm Mind",
+      "Moonblast",
+      "Shadow Ball",
+      "Thunderbolt"
+     ],
+     "nature": "Timid",
+     "species": "Flutter Mane"
+    },
+    {
+     "ability": "Beast Boost",
+     "item": "Choice Scarf",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Shadow Ball",
+      "Fire Blast",
+      "Psyshock",
+      "Trick"
+     ],
+     "nature": "Timid",
+     "species": "Blacephalon"
+    },
+    {
+     "ability": "Shadow Shield",
+     "item": "Leftovers",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Moongeist Beam",
+      "Psyshock",
+      "Moonlight",
+      "Teleport"
+     ],
+     "nature": "Timid",
+     "species": "Lunala"
+    }
+   ],
+   "mugshot": "Purple",
+   "music": "Hg Elite Four",
+   "name": "PHOEBE",
+   "pic": "Elite Four Phoebe"
+  },
   "TRAINER_SIDE_ROARK_HNS": {
    "ai": "Smart Trainer / Ace Pokemon / HP Aware",
    "class": "Leader Hns",
@@ -10941,6 +11753,110 @@
    "name": "ROARK",
    "pic": "Roark Hns"
   },
+  "TRAINER_SIDE_ROXANNE_HNS": {
+   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "class": "Leader",
+   "double_battle": "No",
+   "gender": "Female",
+   "id": "TRAINER_SIDE_ROXANNE_HNS",
+   "items": "Full Restore / Full Restore",
+   "mons": [
+    {
+     "ability": "Clear Body",
+     "evs": "4 Atk / 252 SpA / 252 Spe",
+     "item": "Diancite",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Diamond Storm",
+      "Moonblast",
+      "Earth Power",
+      "Stealth Rock"
+     ],
+     "nature": "Hasty",
+     "species": "Diancie"
+    },
+    {
+     "ability": "Justified",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Life Orb",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Swords Dance",
+      "Stone Edge",
+      "Close Combat",
+      "Quick Attack"
+     ],
+     "nature": "Jolly",
+     "species": "Terrakion"
+    },
+    {
+     "ability": "Beast Boost",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Focus Sash",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Power Gem",
+      "Sludge Wave",
+      "Grass Knot",
+      "Toxic Spikes"
+     ],
+     "nature": "Timid",
+     "species": "Nihilego"
+    },
+    {
+     "ability": "Quark Drive",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Booster Energy",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Dragon Dance",
+      "Stone Edge",
+      "Thunder Punch",
+      "Earthquake"
+     ],
+     "nature": "Jolly",
+     "species": "Iron Thorns"
+    },
+    {
+     "ability": "Clear Body",
+     "evs": "252 HP / 4 Atk / 252 SpD",
+     "item": "Leftovers",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Curse",
+      "Stone Edge",
+      "Body Press",
+      "Drain Punch"
+     ],
+     "nature": "Careful",
+     "species": "Regirock"
+    },
+    {
+     "ability": "Magnet Pull",
+     "evs": "252 HP / 252 SpA / 4 SpD",
+     "item": "Air Balloon",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Volt Switch",
+      "Power Gem",
+      "Earth Power",
+      "Flash Cannon"
+     ],
+     "nature": "Modest",
+     "species": "Probopass"
+    }
+   ],
+   "mugshot": "Yellow",
+   "music": "Hg Girl 1",
+   "name": "ROXANNE",
+   "pic": "Leader Roxanne"
+  },
   "TRAINER_SIDE_RYME_HNS": {
    "ai": "Smart Trainer / Ace Pokemon / HP Aware",
    "class": "Leader Kanto Hns",
@@ -11044,6 +11960,202 @@
    "music": "Hg Girl 1",
    "name": "RYME",
    "pic": "Ryme Hns"
+  },
+  "TRAINER_SIDE_SIDNEY_HNS": {
+   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "class": "Elite Four",
+   "double_battle": "No",
+   "gender": "Male",
+   "id": "TRAINER_SIDE_SIDNEY_HNS",
+   "items": "Full Restore / Full Restore / Full Restore",
+   "mons": [
+    {
+     "ability": "Justified",
+     "item": "Absolite",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Swords Dance",
+      "Knock Off",
+      "Sucker Punch",
+      "Superpower"
+     ],
+     "nature": "Adamant",
+     "species": "Absol"
+    },
+    {
+     "ability": "Bad Dreams",
+     "item": "Life Orb",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Nasty Plot",
+      "Dark Pulse",
+      "Ice Beam",
+      "Focus Blast"
+     ],
+     "nature": "Timid",
+     "species": "Darkrai"
+    },
+    {
+     "ability": "Magician",
+     "item": "Expert Belt",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Hyperspace Fury",
+      "Zen Headbutt",
+      "Drain Punch",
+      "Ice Punch"
+     ],
+     "nature": "Adamant",
+     "species": "Hoopa Unbound"
+    },
+    {
+     "ability": "Quark Drive",
+     "item": "Choice Specs",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Dark Pulse",
+      "Hurricane",
+      "Earth Power",
+      "U Turn"
+     ],
+     "nature": "Timid",
+     "species": "Iron Jugulis"
+    },
+    {
+     "ability": "Unseen Fist",
+     "item": "Choice Band",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Wicked Blow",
+      "Close Combat",
+      "Sucker Punch",
+      "Iron Head"
+     ],
+     "nature": "Jolly",
+     "species": "Urshifu Single Strike"
+    },
+    {
+     "ability": "Dark Aura",
+     "item": "Heavy Duty Boots",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Oblivion Wing",
+      "Dark Pulse",
+      "Heat Wave",
+      "Roost"
+     ],
+     "nature": "Modest",
+     "species": "Yveltal"
+    }
+   ],
+   "mugshot": "Purple",
+   "music": "Hg Elite Four",
+   "name": "SIDNEY",
+   "pic": "Elite Four Sidney"
+  },
+  "TRAINER_SIDE_STEVEN_HNS": {
+   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "class": "Champion",
+   "double_battle": "No",
+   "gender": "Male",
+   "id": "TRAINER_SIDE_STEVEN_HNS",
+   "items": "Full Restore / Full Restore / Full Restore",
+   "mons": [
+    {
+     "ability": "Clear Body",
+     "item": "Metagrossite",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Meteor Mash",
+      "Psychic Fangs",
+      "Bullet Punch",
+      "Ice Punch"
+     ],
+     "nature": "Jolly",
+     "species": "Metagross"
+    },
+    {
+     "ability": "Serene Grace",
+     "item": "Leftovers",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Iron Head",
+      "Zen Headbutt",
+      "U Turn",
+      "Stealth Rock"
+     ],
+     "nature": "Jolly",
+     "species": "Jirachi"
+    },
+    {
+     "ability": "Full Metal Body",
+     "item": "Weakness Policy",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Sunsteel Strike",
+      "Flare Blitz",
+      "Close Combat",
+      "Morning Sun"
+     ],
+     "nature": "Adamant",
+     "species": "Solgaleo"
+    },
+    {
+     "ability": "Beast Boost",
+     "item": "Choice Band",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Leaf Blade",
+      "Sacred Sword",
+      "Smart Strike",
+      "Knock Off"
+     ],
+     "nature": "Jolly",
+     "species": "Kartana"
+    },
+    {
+     "ability": "Soul Heart",
+     "item": "Sitrus Berry",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Calm Mind",
+      "Flash Cannon",
+      "Dazzling Gleam",
+      "Aura Sphere"
+     ],
+     "nature": "Modest",
+     "species": "Magearna"
+    },
+    {
+     "ability": "Clear Body",
+     "item": "Leftovers",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 100,
+     "moves": [
+      "Iron Defense",
+      "Body Press",
+      "Iron Head",
+      "Thunder Wave"
+     ],
+     "nature": "Careful",
+     "species": "Registeel"
+    }
+   ],
+   "mugshot": "Light Blue",
+   "music": "Hg Champion",
+   "name": "STEVEN",
+   "pic": "Steven"
   },
   "TRAINER_SIDE_TULIP_HNS": {
    "ai": "Smart Trainer / Ace Pokemon / HP Aware",
@@ -11552,6 +12664,214 @@
    "music": "Hg Boy 1",
    "name": "WALLY",
    "pic": "Wally"
+  },
+  "TRAINER_SIDE_WATTSON_HNS": {
+   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "class": "Leader",
+   "double_battle": "No",
+   "gender": "Male",
+   "id": "TRAINER_SIDE_WATTSON_HNS",
+   "items": "Full Restore / Full Restore",
+   "mons": [
+    {
+     "ability": "Static",
+     "evs": "252 HP / 252 SpA / 4 SpD",
+     "item": "Ampharosite",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Volt Switch",
+      "Dragon Pulse",
+      "Focus Blast",
+      "Power Gem"
+     ],
+     "nature": "Modest",
+     "species": "Ampharos"
+    },
+    {
+     "ability": "Electric Surge",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Choice Specs",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Thunderbolt",
+      "Dazzling Gleam",
+      "Volt Switch",
+      "Grass Knot"
+     ],
+     "nature": "Timid",
+     "species": "Tapu Koko"
+    },
+    {
+     "ability": "Protosynthesis",
+     "evs": "252 HP / 252 SpA / 4 SpD",
+     "item": "Booster Energy",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Calm Mind",
+      "Thunderclap",
+      "Dragon Pulse",
+      "Volt Switch"
+     ],
+     "nature": "Modest",
+     "species": "Raging Bolt"
+    },
+    {
+     "ability": "Quark Drive",
+     "evs": "252 HP / 252 Atk / 4 SpD",
+     "item": "Assault Vest",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Drain Punch",
+      "Thunder Punch",
+      "Fake Out",
+      "Ice Punch"
+     ],
+     "nature": "Adamant",
+     "species": "Iron Hands"
+    },
+    {
+     "ability": "Volt Absorb",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Life Orb",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Bulk Up",
+      "Plasma Fists",
+      "Close Combat",
+      "Knock Off"
+     ],
+     "nature": "Jolly",
+     "species": "Zeraora"
+    },
+    {
+     "ability": "Beast Boost",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Leftovers",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 90,
+     "moves": [
+      "Tail Glow",
+      "Thunderbolt",
+      "Energy Ball",
+      "Dazzling Gleam"
+     ],
+     "nature": "Timid",
+     "species": "Xurkitree"
+    }
+   ],
+   "mugshot": "Yellow",
+   "music": "Hg Boy 1",
+   "name": "WATTSON",
+   "pic": "Leader Wattson"
+  },
+  "TRAINER_SIDE_WINONA_HNS": {
+   "ai": "Smart Trainer / Ace Pokemon / HP Aware",
+   "class": "Leader",
+   "double_battle": "No",
+   "gender": "Female",
+   "id": "TRAINER_SIDE_WINONA_HNS",
+   "items": "Full Restore / Full Restore",
+   "mons": [
+    {
+     "ability": "Natural Cure",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Altarianite",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 85,
+     "moves": [
+      "Dragon Dance",
+      "Double Edge",
+      "Dragon Claw",
+      "Roost"
+     ],
+     "nature": "Adamant",
+     "species": "Altaria"
+    },
+    {
+     "ability": "Sturdy",
+     "evs": "252 HP / 252 Def / 4 SpD",
+     "item": "Leftovers",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 85,
+     "moves": [
+      "Spikes",
+      "Body Press",
+      "Iron Defense",
+      "Roost"
+     ],
+     "nature": "Impish",
+     "species": "Skarmory"
+    },
+    {
+     "ability": "Regenerator",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Heavy Duty Boots",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 85,
+     "moves": [
+      "Hurricane",
+      "Heat Wave",
+      "Grass Knot",
+      "U Turn"
+     ],
+     "nature": "Timid",
+     "species": "Tornadus Therian"
+    },
+    {
+     "ability": "Defiant",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Choice Band",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 85,
+     "moves": [
+      "Thunderous Kick",
+      "Brave Bird",
+      "Close Combat",
+      "U Turn"
+     ],
+     "nature": "Jolly",
+     "species": "Zapdos Galar"
+    },
+    {
+     "ability": "Berserk",
+     "evs": "4 HP / 252 SpA / 252 Spe",
+     "item": "Leftovers",
+     "ivs": "31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 85,
+     "moves": [
+      "Nasty Plot",
+      "Fiery Wrath",
+      "Hurricane",
+      "Agility"
+     ],
+     "nature": "Modest",
+     "species": "Moltres Galar"
+    },
+    {
+     "ability": "Air Lock",
+     "evs": "4 HP / 252 Atk / 252 Spe",
+     "item": "Lum Berry",
+     "ivs": "31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe",
+     "level": 85,
+     "moves": [
+      "Dragon Dance",
+      "Dragon Ascent",
+      "Extreme Speed",
+      "Earthquake"
+     ],
+     "nature": "Jolly",
+     "species": "Rayquaza"
+    }
+   ],
+   "mugshot": "Light Blue",
+   "music": "Hg Girl 1",
+   "name": "WINONA",
+   "pic": "Leader Winona"
   },
   "TRAINER_WHITNEY_1_HNS": {
    "ai": "Smart Trainer / Ace Pokemon / HP Aware",
@@ -12388,18 +13708,21 @@
   "TRAINER_REENA_2_HNS",
   "TRAINER_REENA_3_HNS",
   "TRAINER_REENA_HNS",
+  "TRAINER_RIVAL_CHIKORITA_1_HNS",
   "TRAINER_RIVAL_CHIKORITA_2_HNS",
   "TRAINER_RIVAL_CHIKORITA_3_HNS",
   "TRAINER_RIVAL_CHIKORITA_4_HNS",
   "TRAINER_RIVAL_CHIKORITA_5_HNS",
   "TRAINER_RIVAL_CHIKORITA_6_HNS",
   "TRAINER_RIVAL_CHIKORITA_7_HNS",
+  "TRAINER_RIVAL_CYNDAQUIL_1_HNS",
   "TRAINER_RIVAL_CYNDAQUIL_2_HNS",
   "TRAINER_RIVAL_CYNDAQUIL_3_HNS",
   "TRAINER_RIVAL_CYNDAQUIL_4_HNS",
   "TRAINER_RIVAL_CYNDAQUIL_5_HNS",
   "TRAINER_RIVAL_CYNDAQUIL_6_HNS",
   "TRAINER_RIVAL_CYNDAQUIL_7_HNS",
+  "TRAINER_RIVAL_TOTODILE_1_HNS",
   "TRAINER_RIVAL_TOTODILE_2_HNS",
   "TRAINER_RIVAL_TOTODILE_3_HNS",
   "TRAINER_RIVAL_TOTODILE_4_HNS",
@@ -12419,26 +13742,38 @@
   "TRAINER_SIDE_CANDICE_HNS",
   "TRAINER_SIDE_CYNTHIA_HNS",
   "TRAINER_SIDE_CYRUS_HNS",
+  "TRAINER_SIDE_DRAKE_HNS",
   "TRAINER_SIDE_FANTINA_HNS",
+  "TRAINER_SIDE_FLANNERY_HNS",
   "TRAINER_SIDE_GARDENIA_2_HNS",
   "TRAINER_SIDE_GARDENIA_HNS",
   "TRAINER_SIDE_GEETA_HNS",
+  "TRAINER_SIDE_GIOVANNI_HNS",
+  "TRAINER_SIDE_GLACIA_HNS",
   "TRAINER_SIDE_GRUSHA_HNS",
   "TRAINER_SIDE_IONO_HNS",
   "TRAINER_SIDE_IRIS_HNS",
+  "TRAINER_SIDE_JUAN_HNS",
   "TRAINER_SIDE_KATY_HNS",
   "TRAINER_SIDE_KOFU_HNS",
   "TRAINER_SIDE_LARRY_HNS",
+  "TRAINER_SIDE_LORELEI_HNS",
   "TRAINER_SIDE_MAXIE_HNS",
   "TRAINER_SIDE_MAYLENE_HNS",
   "TRAINER_SIDE_N_HNS",
+  "TRAINER_SIDE_PHOEBE_HNS",
   "TRAINER_SIDE_ROARK_HNS",
+  "TRAINER_SIDE_ROXANNE_HNS",
   "TRAINER_SIDE_RYME_HNS",
+  "TRAINER_SIDE_SIDNEY_HNS",
+  "TRAINER_SIDE_STEVEN_HNS",
   "TRAINER_SIDE_TULIP_HNS",
   "TRAINER_SIDE_VOLKNER_HNS",
   "TRAINER_SIDE_WAKE_HNS",
   "TRAINER_SIDE_WALLACE_HNS",
   "TRAINER_SIDE_WALLY_HNS",
+  "TRAINER_SIDE_WATTSON_HNS",
+  "TRAINER_SIDE_WINONA_HNS",
   "TRAINER_SIMON_HNS",
   "TRAINER_STEPHEN_HNS",
   "TRAINER_TIM_HNS",

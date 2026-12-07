@@ -92,11 +92,13 @@ MAIN += [
 
 # The pages in play order, by key: a Gym's leader, a League, RED, or a side battle (side_battles.py)
 PAGES = [
-    ("JOHTO", ["CANDICE", "FALKNER", "BUGSY", "GARDENIA", "WHITNEY", "FANTINA", "MORTY", "MAYLENE", "CHUCK",
-               "WAKE", "JASMINE", "BYRON", "PRYCE", "ROARK", "CLAIR", "VOLKNER", "JOHTO_LEAGUE"]),
-    ("KANTO", ["BROCK", "KATY", "MISTY", "KOFU", "LT_SURGE", "IONO", "ERIKA", "BRASSIUS", "SABRINA", "TULIP",
-               "JANINE", "RYME", "BLAINE", "GRUSHA", "BLUE", "LARRY", "KANTO_LEAGUE"]),
-    ("TO RED", ["WALLACE", "CYNTHIA", "N", "CYRUS", "IRIS", "WALLY", "ARCHIE", "MAXIE", "GEETA", "RED"]),
+    ("JOHTO", ["CANDICE", "FALKNER", "BUGSY", "GARDENIA", "WHITNEY", "FANTINA", "FLANNERY", "MORTY", "MAYLENE",
+               "JUAN", "CHUCK", "WAKE", "JASMINE", "BYRON", "PRYCE", "ROARK", "CLAIR", "VOLKNER", "WINONA",
+               "JOHTO_LEAGUE"]),
+    ("KANTO", ["BROCK", "KATY", "ROXANNE", "MISTY", "KOFU", "LT_SURGE", "IONO", "WATTSON", "ERIKA", "BRASSIUS",
+               "SABRINA", "TULIP", "JANINE", "RYME", "BLAINE", "GRUSHA", "LORELEI", "BLUE", "LARRY", "KANTO_LEAGUE"]),
+    ("TO RED", ["WALLACE", "CYNTHIA", "N", "CYRUS", "IRIS", "WALLY", "ARCHIE", "GIOVANNI", "MAXIE", "GEETA",
+                "SIDNEY", "PHOEBE", "DRAKE", "GLACIA", "STEVEN", "RED"]),
 ]
 PAGE_ENUM = {"JOHTO": "BOSS_TRACKER_JOHTO", "KANTO": "BOSS_TRACKER_KANTO", "TO RED": "BOSS_TRACKER_TO_RED"}
 

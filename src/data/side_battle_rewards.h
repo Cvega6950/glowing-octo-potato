@@ -284,6 +284,131 @@ static const u8 sSideBattleRewardText24[] = _(
     "{PLAYER} received PSYCHIC GEM\n"
     "×10, DAWN STONE and SHINY STONE!");
 
+static const struct SideBattleRewardItem sSideBattleReward25[] =  // FLANNERY
+{
+    {ITEM_FIRE_GEM, 10},
+    {ITEM_FIRE_STONE, 1},
+    {ITEM_RARE_CANDY, 3},
+};
+
+static const u8 sSideBattleRewardText25[] = _(
+    "{PLAYER} received FIRE GEM ×10,\n"
+    "FIRE STONE and RARE CANDY ×3!");
+
+static const struct SideBattleRewardItem sSideBattleReward26[] =  // JUAN
+{
+    {ITEM_WATER_GEM, 10},
+    {ITEM_WATER_STONE, 1},
+    {ITEM_DAMP_ROCK, 1},
+};
+
+static const u8 sSideBattleRewardText26[] = _(
+    "{PLAYER} received WATER GEM ×10,\n"
+    "WATER STONE and DAMP ROCK!");
+
+static const struct SideBattleRewardItem sSideBattleReward27[] =  // WINONA
+{
+    {ITEM_FLYING_GEM, 10},
+    {ITEM_ABILITY_CAPSULE, 1},
+    {ITEM_PP_MAX, 2},
+};
+
+static const u8 sSideBattleRewardText27[] = _(
+    "{PLAYER} received FLYING GEM\n"
+    "×10, ABILITY CAPSULE and PP MAX ×2!");
+
+static const struct SideBattleRewardItem sSideBattleReward28[] =  // ROXANNE
+{
+    {ITEM_ROCK_GEM, 10},
+    {ITEM_ABILITY_PATCH, 1},
+};
+
+static const u8 sSideBattleRewardText28[] = _(
+    "{PLAYER} received ROCK GEM ×10\n"
+    "and ABILITY PATCH!");
+
+static const struct SideBattleRewardItem sSideBattleReward29[] =  // WATTSON
+{
+    {ITEM_ELECTRIC_GEM, 10},
+    {ITEM_THUNDER_STONE, 1},
+    {ITEM_PP_MAX, 2},
+};
+
+static const u8 sSideBattleRewardText29[] = _(
+    "{PLAYER} received ELECTRIC GEM\n"
+    "×10, THUNDER STONE and PP MAX ×2!");
+
+static const struct SideBattleRewardItem sSideBattleReward30[] =  // LORELEI
+{
+    {ITEM_ICE_GEM, 10},
+    {ITEM_ICE_STONE, 1},
+    {ITEM_PP_MAX, 2},
+};
+
+static const u8 sSideBattleRewardText30[] = _(
+    "{PLAYER} received ICE GEM ×10,\n"
+    "ICE STONE and PP MAX ×2!");
+
+static const struct SideBattleRewardItem sSideBattleReward31[] =  // GIOVANNI
+{
+    {ITEM_GROUND_GEM, 10},
+    {ITEM_GOLD_BOTTLE_CAP, 1},
+};
+
+static const u8 sSideBattleRewardText31[] = _(
+    "{PLAYER} received GROUND GEM ×10\n"
+    "and GOLD BOTTLE CAP!");
+
+static const struct SideBattleRewardItem sSideBattleReward32[] =  // SIDNEY
+{
+    {ITEM_DARK_GEM, 10},
+    {ITEM_GOLD_BOTTLE_CAP, 1},
+};
+
+static const u8 sSideBattleRewardText32[] = _(
+    "{PLAYER} received DARK GEM ×10\n"
+    "and GOLD BOTTLE CAP!");
+
+static const struct SideBattleRewardItem sSideBattleReward33[] =  // PHOEBE
+{
+    {ITEM_GHOST_GEM, 10},
+    {ITEM_ABILITY_PATCH, 1},
+};
+
+static const u8 sSideBattleRewardText33[] = _(
+    "{PLAYER} received GHOST GEM ×10\n"
+    "and ABILITY PATCH!");
+
+static const struct SideBattleRewardItem sSideBattleReward34[] =  // DRAKE
+{
+    {ITEM_DRAGON_GEM, 10},
+    {ITEM_PP_MAX, 3},
+};
+
+static const u8 sSideBattleRewardText34[] = _(
+    "{PLAYER} received DRAGON GEM ×10\n"
+    "and PP MAX ×3!");
+
+static const struct SideBattleRewardItem sSideBattleReward35[] =  // GLACIA
+{
+    {ITEM_ICE_GEM, 10},
+    {ITEM_GOLD_BOTTLE_CAP, 1},
+};
+
+static const u8 sSideBattleRewardText35[] = _(
+    "{PLAYER} received ICE GEM ×10\n"
+    "and GOLD BOTTLE CAP!");
+
+static const struct SideBattleRewardItem sSideBattleReward36[] =  // STEVEN
+{
+    {ITEM_STEEL_GEM, 10},
+    {ITEM_MASTER_BALL, 1},
+};
+
+static const u8 sSideBattleRewardText36[] = _(
+    "{PLAYER} received STEEL GEM ×10\n"
+    "and MASTER BALL!");
+
 static const struct SideBattleReward sSideBattleRewards[] =
 {
     {sSideBattleReward0, ARRAY_COUNT(sSideBattleReward0), sSideBattleRewardText0},
@@ -311,4 +436,16 @@ static const struct SideBattleReward sSideBattleRewards[] =
     {sSideBattleReward22, ARRAY_COUNT(sSideBattleReward22), sSideBattleRewardText22},
     {sSideBattleReward23, ARRAY_COUNT(sSideBattleReward23), sSideBattleRewardText23},
     {sSideBattleReward24, ARRAY_COUNT(sSideBattleReward24), sSideBattleRewardText24},
+    {sSideBattleReward25, ARRAY_COUNT(sSideBattleReward25), sSideBattleRewardText25},
+    {sSideBattleReward26, ARRAY_COUNT(sSideBattleReward26), sSideBattleRewardText26},
+    {sSideBattleReward27, ARRAY_COUNT(sSideBattleReward27), sSideBattleRewardText27},
+    {sSideBattleReward28, ARRAY_COUNT(sSideBattleReward28), sSideBattleRewardText28},
+    {sSideBattleReward29, ARRAY_COUNT(sSideBattleReward29), sSideBattleRewardText29},
+    {sSideBattleReward30, ARRAY_COUNT(sSideBattleReward30), sSideBattleRewardText30},
+    {sSideBattleReward31, ARRAY_COUNT(sSideBattleReward31), sSideBattleRewardText31},
+    {sSideBattleReward32, ARRAY_COUNT(sSideBattleReward32), sSideBattleRewardText32},
+    {sSideBattleReward33, ARRAY_COUNT(sSideBattleReward33), sSideBattleRewardText33},
+    {sSideBattleReward34, ARRAY_COUNT(sSideBattleReward34), sSideBattleRewardText34},
+    {sSideBattleReward35, ARRAY_COUNT(sSideBattleReward35), sSideBattleRewardText35},
+    {sSideBattleReward36, ARRAY_COUNT(sSideBattleReward36), sSideBattleRewardText36},
 };
