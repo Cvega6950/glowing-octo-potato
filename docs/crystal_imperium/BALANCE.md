@@ -18,12 +18,17 @@ explains the *why*.
    below were measured at the NORMAL caps of the version named.
 2. **Bosses have perfect IVs, defined natures, abilities, items and four chosen moves.**
    With Minimal Grinding on (the default), every Pokémon battles at 31 IVs / 0 EVs anyway,
-   except Red's, which keep their EVs (D27). Since 0.17.0 every designed team follows the
+   except a trainer's: since 0.24.0 (D73), on NORMAL and HARD, every trainer's Pokémon keeps its
+   EVs and is trained to a full 510-EV spread (with a nature that raises its attacking stat if its
+   team gives none), and every trainer predicts moves and switches; before, only Red's kept their
+   EVs (D27), as on EASY still. The win rates below were measured before 0.24.0, against
+   untrained teams, so the battles are now harder than they show. Since 0.17.0 every designed team follows the
    trainer standard (`TRAINER_STANDARD.md`, D59): its Pokémon as evolved as their level allows
    wherever the battle can be fought (but a named Eviolite species holding its Eviolite and a
    Light Ball Pikachu), sets that fit a plan and, from the 3rd badge (Morty, the 4th Gym, on), a
    setup move, priority and a pivot or hazards on the boss teams, a Mega on each, and EV spreads
-   through the Johto League (none at 100 but Red's), which count with Minimal Grinding off.
+   through the Johto League (none at 100 but Red's) in the team data, which the battle fills to
+   full spreads on NORMAL and HARD (D73).
 3. **Each boss has a signature strategy and a fair counter** that the player can catch
    before the fight. The counter should cost planning, not be a free win.
 4. **Verify in the emulator.** Every reworked Gym Leader gets a play test with a realistic
@@ -502,6 +507,10 @@ no items). The regression's counts for both emulators are in TESTING.md.
   Rotom-Wash, which the Gyarados can't sweep, and an Intimidate Staraptor and a Garchomp: with a
   Gardevoir and a Lucario in their place it won 1 and 2 of 24 (Machamp's Knock Off and Stone Edge
   met Blue's switch-ins), with them 7 and 5 of 16. Red was beaten 7 times in 24 on both emulators.
+  **0.24.0 (D73):** with every trainer trained and predicting, the same sixes and plans won far less on
+  mGBA: Koga 1 of 8 (5 before), Will 4 of 8 (6), Bruno 5 of 12 (10), Karen 1 of 18 (15), Lance 5 of 24
+  (22), and Blue 0 of 16 (7): his six now has legendaries, as the Elite Four's have (Kyogre, Mega
+  Mewtwo Y, Zapdos, Landorus, Latios, Tapu Koko), and won 8 of 16.
 
 - **Johto Gyms at the cap** (0.7.0): the naive lines lost more. Bugsy's naive four won 5 of 20
   without items, 9 and 11 of 20 with the first package's Charcoal on Quilava, and every try with

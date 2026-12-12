@@ -254,12 +254,19 @@ def give_item(item_id, quantity=1):
     return out
 
 
-def hold_item(item, party_slot=0, pocket="POCKET_ITEMS"):
+def hold_item(item, party_slot=0, pocket=None):
     """Give the party Pokemon in party_slot an item to hold: the debug menu puts it in the bag,
-    then Bag > pocket > its first item > GIVE (right of USE in the 2x2 menu) > the Pokemon. The
-    pocket must hold no other item (give and hold one item at a time)."""
+    then Bag > pocket > its first item > GIVE > the Pokemon. The pocket must hold no other item
+    (give and hold one item at a time). It is POCKET_BERRIES for a Berry (an ITEM_..._BERRY), else
+    POCKET_ITEMS unless given. GIVE is right of USE in the 2x2 menus, but below it in the Berries
+    pocket's (item_menu.c's sContextMenuItems_BerriesPocket): before 0.24.0 this pressed RIGHT there
+    too, which left USE selected, so a Berry was used on the Pokemon (to no effect), never held, and
+    a Berry looked for in the Items pocket wasn't found. Check the result with expect_party_item."""
+    if pocket is None:
+        pocket = "POCKET_BERRIES" if item.endswith("_BERRY") else "POCKET_ITEMS"
+    to_give = "press DOWN" if pocket == "POCKET_BERRIES" else "press RIGHT"
     out = give_item(item) + open_bag_at(pocket, 0)
-    out += ["press A", "wait 20", "press RIGHT", "wait 10", "press A", "wait 120"]
+    out += ["press A", "wait 20", to_give, "wait 10", "press A", "wait 120"]
     out += ["press DOWN", "wait 10"] * party_slot
     return out + ["press A", "wait 120", "mash B 200", "wait 60"]
 

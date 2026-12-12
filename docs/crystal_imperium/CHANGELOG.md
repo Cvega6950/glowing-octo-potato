@@ -21,6 +21,17 @@
 - Tests: `trained_trainers` (new play test: Youngster Joey's Rattata is trained and predicts on NORMAL, not on
   EASY), `test/trained_trainers.c` (new unit tests: physical, special, mixed, Trick Room and support spreads and
   natures; party-data EVs and natures kept), `test/battle/badge_boost_imperium.c` (boosts on EASY only).
+- Measured on mGBA with the same sixes and game plans as 0.23.0 (its counts in brackets): the Elite Four's sixes
+  beat Koga 1 time in 8 (5), Will 4 in 8 (6), Bruno 5 in 12 (10), Karen 1 in 18 (15) and Lance 5 in 24 (22); the
+  prepared six beat Morty 2 times in 24 (16), Jasmine 2 in 16 (4) and Clair 1 in 16 (5), and Pryce's six beat
+  him 4 times in 16 (5). Red, whose EVs were already kept, 8 in 24 (7).
+- Three play tests were changed for the harder trainers, as they failed: in `bosses_m5` the six built for Blue has
+  legendaries, as the Elite Four's sixes have (without them it won none of 16; with them 8 of 16 on mGBA);
+  `bosses_m4` gives Archer's Mega Houndoom six battles to come out (the predicting AI switches it in and out);
+  in `bugsy` the six plays a game plan, Flaaffy holding a Lum Berry from the first care package against
+  Butterfree's Sleep Powder (16 of 40 on mGBA; played naively it won none of 40, 11 in 0.23.0).
+- Play-test harness: `hold_item` gives Berries. It never had (the Berries pocket's menu has GIVE below USE, and it
+  chose USE), so Chuck's six in `bosses_m3` didn't hold the Lum Berry its plan counts on; it does now.
 
 ## 0.23.0-experimental (2026-12-07)
 
