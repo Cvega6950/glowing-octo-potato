@@ -521,6 +521,13 @@ no items). The regression's counts for both emulators are in TESTING.md.
   Pryce, like Chuck, is fought by a six built for him with a game plan: Assault Vest Magnezone
   for Cloyster, Tyranitar for Jynx, Focus Sash Lucario for Weavile, Gyarados for Mamoswine and
   Choice Band Arcanine and Metagross for Abomasnow. It won 13 and 16 of 16.
+  **0.24.0 (D73):** against the trained, predicting leaders the same sixes and plans won less on
+  mGBA: Morty 2 of 24 (16 before), Jasmine 2 of 16 (4), Chuck 2 of 8 (6; his six's Lum Berry is
+  held since 0.24.0, when the harness learned to give Berries), Pryce 4 of 16 (5) and Clair 1 of 16
+  (5). Bugsy's naive six won none of 40 (11): his Timid, Compound Eyes Butterfree outspeeds it and
+  puts each Pokémon to sleep in turn. Played with a game plan, Flaaffy holding the first package's
+  Lum Berry and sent in against Butterfree first (Power Gem, Air Slash resisted), it won 16 of 40;
+  with the plan but no Lum Berry, 2 of 24.
 
 - **The Elite Four** (`bosses_e4`, cap 56): with every Pokémon at 56 (0.7.0), the planned six
   without items lost all 8 tries to Will on mGBA; holding items from the first eight packages
