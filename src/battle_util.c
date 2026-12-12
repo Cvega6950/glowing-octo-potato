@@ -9171,9 +9171,10 @@ uq4_12_t GetBadgeBoostModifier(void)
 
 bool32 ShouldGetStatBadgeBoost(u16 badgeFlag, enum BattlerId battler)
 {
-    // Crystal Imperium (DECISIONS.md D25, D60): HARD plays by Emerald Imperium's rules, where Gym Badges
-    // don't boost stats (they stopped in Gen 4); NORMAL and EASY keep Heart & Soul's Gen 3 boosts
-    if (GetCurrentDifficultyLevel() == DIFFICULTY_HARD)
+    // Crystal Imperium (DECISIONS.md D25, D60, D73): Gym Badges don't boost stats, as in Emerald Imperium
+    // (they stopped in Gen 4): on HARD since 0.18.0, on NORMAL too since 0.24.0; EASY keeps Heart & Soul's
+    // Gen 3 boosts
+    if (GetCurrentDifficultyLevel() != DIFFICULTY_EASY)
         return FALSE;
     if (GetConfig(B_BADGE_BOOST) <= GEN_3 && badgeFlag != 0)
     {

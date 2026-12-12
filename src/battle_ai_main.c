@@ -221,10 +221,11 @@ static u64 GetWildAiFlags(void)
 // switch-ins instead of the best one, -2 to set-up and screens at 70% HP or less, a move dropped
 // half the time once the player switched an immune Pokemon into it, the last Pokemon kept out until
 // it is the only one left (EI gives that to 3 bosses; it can't then switch in or revenge-kill), and
-// Tera (no trainer has a Tera Type). Prediction stays on the few battles that name it (D27). EASY
-// keeps each trainer's party-data AI (Heart & Soul's for ordinary trainers).
+// Tera (no trainer has a Tera Type). Since 0.24.0 (D73) every trainer also predicts the player's
+// moves and switches, as only Red and the rival did before (D27). EASY keeps each trainer's
+// party-data AI (Heart & Soul's for ordinary trainers).
 #define IMPERIUM_TRAINER_AI (AI_FLAG_BASIC_TRAINER | AI_FLAG_OMNISCIENT | AI_FLAG_SMART_SWITCHING \
-                           | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_IMPERIUM)
+                           | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_IMPERIUM | AI_FLAG_PREDICTION)
 #define IMPERIUM_TRAINER_AI_OFF (AI_FLAG_RANDOMIZE_SWITCHIN | AI_FLAG_HP_AWARE | AI_FLAG_PP_STALL_PREVENTION \
                                | AI_FLAG_ACE_POKEMON | AI_FLAG_SMART_TERA)
 

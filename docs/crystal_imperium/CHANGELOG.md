@@ -1,5 +1,27 @@
 # Crystal Imperium changelog
 
+## 0.24.0-experimental (2026-12-12)
+
+### Harder: trained trainers, prediction for everyone, no badge boosts on NORMAL (DECISIONS.md D73)
+- "Harder harder harder, the game is too easy". On NORMAL and HARD:
+  - **Every trainer's Pokémon keeps its EVs under Minimal Grinding** (on by default). Before, Minimal Grinding
+    set every Pokémon's EVs to 0 but Red's, so the bosses' competitive spreads did nothing; yours stay at 0.
+  - **Every trainer's Pokémon is trained:** what its team doesn't give of a full 510-EV spread goes to the stat
+    its attacks use and to Speed (to HP on a Trick Room team; HP and Speed for one with no attacks), and one
+    whose team gives it no nature gets one that raises that stat (Adamant or Modest; Lonely or Mild for a mixed
+    set; Brave or Quiet on Trick Room; Bold or Relaxed with no attacks). Route trainers, the early Gym Leaders
+    and rival battles and the postgame visitors, whose teams had no EVs, are now trained too: a route trainer's
+    level-15 Rattata has 40 Speed and 38 Attack instead of 31 and 26.
+  - **Every trainer predicts your moves and switches** (the AI that only Red and the rival had): it reads the
+    move you are likely to pick and the Pokémon you are likely to switch to, and plays against them.
+  - **Gym Badges no longer boost your stats on NORMAL**, as on HARD since 0.18.0 (Emerald Imperium has no badge
+    boosts).
+- EASY keeps the old rules: untrained trainers (only Red keeps his EVs), the party-data AI and the badge boosts.
+- Red keeps his own designed EVs, four Full Restores, the Psychic Terrain and Tailwind.
+- Tests: `trained_trainers` (new play test: Youngster Joey's Rattata is trained and predicts on NORMAL, not on
+  EASY), `test/trained_trainers.c` (new unit tests: physical, special, mixed, Trick Room and support spreads and
+  natures; party-data EVs and natures kept), `test/battle/badge_boost_imperium.c` (boosts on EASY only).
+
 ## 0.23.0-experimental (2026-12-07)
 
 ### Legendary guardians (DECISIONS.md D72)

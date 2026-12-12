@@ -1,4 +1,5 @@
 #include "global.h"
+#include "difficulty.h"
 #include "event_data.h"
 #include "test/battle.h"
 
@@ -12,6 +13,8 @@ WILD_BATTLE_TEST("Badge boost: B_FLAG_BADGE_BOOST_ATTACK boost Attack", s16 dmg)
         PARAMETRIZE { badge = TRUE; genConfig = gen; }
     }
     GIVEN {
+        // Crystal Imperium (D73): only EASY keeps the badge boosts (the runner resets NORMAL after a test)
+        SetCurrentDifficultyLevel(DIFFICULTY_EASY);
         if (badge)
             FlagSet(B_FLAG_BADGE_BOOST_ATTACK);
         else
@@ -44,6 +47,8 @@ WILD_BATTLE_TEST("Badge boost: B_FLAG_BADGE_BOOST_SPATK boost Special Attack", s
         PARAMETRIZE { badge = TRUE; genConfig = gen; }
     }
     GIVEN {
+        // Crystal Imperium (D73): only EASY keeps the badge boosts (the runner resets NORMAL after a test)
+        SetCurrentDifficultyLevel(DIFFICULTY_EASY);
         if (badge)
             FlagSet(B_FLAG_BADGE_BOOST_SPATK);
         else
@@ -77,6 +82,8 @@ WILD_BATTLE_TEST("Badge boost: B_FLAG_BADGE_BOOST_DEFENSE boost Defense", s16 dm
     }
 
     GIVEN {
+        // Crystal Imperium (D73): only EASY keeps the badge boosts (the runner resets NORMAL after a test)
+        SetCurrentDifficultyLevel(DIFFICULTY_EASY);
         if (badge)
             FlagSet(B_FLAG_BADGE_BOOST_DEFENSE);
         else
@@ -110,6 +117,8 @@ WILD_BATTLE_TEST("Badge boost: B_FLAG_BADGE_BOOST_SPDEF boost Special Defense", 
     }
 
     GIVEN {
+        // Crystal Imperium (D73): only EASY keeps the badge boosts (the runner resets NORMAL after a test)
+        SetCurrentDifficultyLevel(DIFFICULTY_EASY);
         if (badge)
             FlagSet(B_FLAG_BADGE_BOOST_SPDEF);
         else
@@ -142,6 +151,8 @@ WILD_BATTLE_TEST("Badge boost: B_FLAG_BADGE_BOOST_SPEED boost Speed", s16 dmg)
         PARAMETRIZE { badge = TRUE; genConfig = gen; }
     }
     GIVEN {
+        // Crystal Imperium (D73): only EASY keeps the badge boosts (the runner resets NORMAL after a test)
+        SetCurrentDifficultyLevel(DIFFICULTY_EASY);
         if (badge)
             FlagSet(B_FLAG_BADGE_BOOST_SPEED);
         else

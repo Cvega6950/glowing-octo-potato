@@ -1,0 +1,34 @@
+# Crystal Imperium play test: trained trainers (DECISIONS.md D73, 0.24.0).
+# On NORMAL and HARD every trainer's Pokemon keeps its EVs under Minimal Grinding (on by default;
+# only Red's did before, D27); one whose party data has no full spread is trained (what is left of
+# 510 EVs goes to the stat its attacks use and to Speed), one with no nature in its party data gets
+# one that raises that stat, and every trainer predicts the player's moves and switches
+# (AI_FLAG_PREDICTION in its AI flags). On EASY none of it.
+# Youngster Joey's Rattata has no EVs, no nature and 0 IVs in his party data; it battles at the
+# level-15 cap with 31 IVs (D46) and physical moves. Base Speed 72 and Attack 56: trained (252
+# Attack and Speed EVs, Adamant), 40 Speed and 38 Attack; untrained on EASY, 31 and 26.
+!new_game()
+!give_mon(157, 15)
+!no_care_packages()
+!expect_base_stat("SPECIES_RATTATA", "baseSpeed", 72, "rattata_base_speed_72")
+!expect_base_stat("SPECIES_RATTATA", "baseAttack", 56, "rattata_base_attack_56")
+!battle("TRAINER_JOEY_HNS")
+waituntil32 {gBattlerControllerFuncs} {HandleInputChooseAction@battle_controller_player} 4000 B normal_action_menu
+shot 01_normal_joey.png
+!expect_battler(1, "species", "SPECIES_RATTATA", "normal_joey_leads_rattata")
+!expect_battler(1, "level", "15", "normal_rattata_at_15", bits=8)
+!expect_battler(1, "speed", "40", "normal_rattata_trained_speed_40")
+!expect_battler(1, "attack", "38", "normal_rattata_trained_adamant_attack_38")
+![f"expectbits32 *{{gAiThinkingStruct}}+{probe.resolve({'o': 'offsetof(struct AiThinkingStruct, aiFlags) + sizeof(u64)'})['o']} 0x5800000 0x5800000 normal_joey_predicts"]
+
+reset
+!new_game(difficulty="EASY")
+!give_mon(157, 15)
+!no_care_packages()
+!battle("TRAINER_JOEY_HNS")
+waituntil32 {gBattlerControllerFuncs} {HandleInputChooseAction@battle_controller_player} 4000 B easy_action_menu
+shot 02_easy_joey.png
+!expect_battler(1, "species", "SPECIES_RATTATA", "easy_joey_leads_rattata")
+!expect_battler(1, "speed", "31", "easy_rattata_untrained_speed_31")
+!expect_battler(1, "attack", "26", "easy_rattata_untrained_attack_26")
+![f"expectbits32 *{{gAiThinkingStruct}}+{probe.resolve({'o': 'offsetof(struct AiThinkingStruct, aiFlags) + sizeof(u64)'})['o']} 0x5800000 0 easy_joey_does_not_predict"]

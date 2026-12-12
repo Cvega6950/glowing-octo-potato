@@ -25,8 +25,9 @@ Design rules (DECISIONS.md D21):
     evolved Pokemon holds its raised_item instead (team_kit.py; src/data/level_cap_bosses.h lists
     both for the battle code)
   * from the 5th Gym on, each boss has one Mega Evolution, normally the ace
-  * Red is the hardest battle in the game (D27): level 100, competitive EVs (which he keeps under
-    Minimal Grinding), the prediction AI and the most Full Restores; validate.py checks it
+  * Red is the hardest battle in the game (D27): level 100, competitive EVs (kept under Minimal
+    Grinding; on NORMAL and HARD every trainer's are, and the battle fills every spread, D73), the
+    prediction AI and the most Full Restores; validate.py checks it
 """
 import argparse
 import os
@@ -574,8 +575,9 @@ SIDE_GRUSHA = [
         "4 HP / 252 Atk / 252 Spe"),
 ]
 # --- Side battles: the postgame's visitors (D41), once the player has won the Kanto League ---------
-# Level 100, when Red battles too. Red stays the hardest battle (D27): these have no EVs, the Ace AI
-# without prediction and three Full Restores to his four.
+# Level 100, when Red battles too. No EVs in their data, the Ace AI without prediction and three Full
+# Restores to Red's four (D27); on NORMAL and HARD the battle trains them and they predict, as every
+# trainer does (D73).
 POST_ITEMS = "Full Restore / Full Restore / Full Restore"
 #   Cynthia (Ruins of Alph): Her Platinum six, a balanced champion team. Intimidate Spiritomb leads with
 #   Will-O-Wisp, Foul Play and Sucker Punch; Focus Sash Roserade lays Spikes.
@@ -789,8 +791,8 @@ POST_GIOVANNI = [
     mon("Zygarde 50", "Choice Band", "Aura Break", "Adamant", ["Thousand Arrows", "Outrage", "Extreme Speed", "Stone Edge"]),
 ]
 # --- Side battles: the Mt. Silver gauntlet (D72), Hoenn's Elite Four and Steven on the way to Red, once
-# the Kanto League is won. Level 100, no EVs and three Full Restores like the other visitors: Red stays
-# the hardest battle (D27). Five legendaries each.
+# the Kanto League is won. Level 100, no EVs in their data and three Full Restores like the other
+# visitors (D27; trained in battle on NORMAL and HARD, D73). Five legendaries each.
 #   Sidney (Mt. Silver, the gauntlet's first): Dark. Mega Absol Swords Dances behind Sucker Punch;
 #   Darkrai Nasty Plots; Hoopa Unbound and Urshifu break through; Iron Jugulis U-turns; Yveltal Roosts.
 POST_SIDNEY = [

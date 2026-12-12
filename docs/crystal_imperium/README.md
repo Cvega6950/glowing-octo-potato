@@ -4,9 +4,10 @@ The Johto and Kanto adventure of **Pokémon Heart & Soul** (a Gen 2 remake on th
 pokeemerald-expansion GBA engine), rebuilt around the team building, quality of life and
 competitive difficulty of **Pokémon Emerald Imperium**, with every Gen 1–9 Pokémon catchable.
 
-> **Status: in development (0.23.0-experimental).** The full Heart & Soul story is in and playable.
+> **Status: in development (0.24.0-experimental).** The full Heart & Soul story is in and playable.
 > All the systems listed below work and are tested in an emulator. Every trainer fights at your
-> level cap (on NORMAL and HARD with Emerald Imperium's boss AI), every boss from the rival to Red, rematches and postgame included,
+> level cap (on NORMAL and HARD with Emerald Imperium's boss AI, move and switch prediction, and
+> trained Pokémon: full EVs and a nature), every boss from the rival to Red, rematches and postgame included,
 > has a team built to a trainer standard on Radical Red's and Emerald Imperium's level (as are the
 > side battles, route mini-bosses and Ace Trainers), with all of its Pokémon at the level cap, Ace
 > Trainers wait along the way, the Pokémon have Emerald Imperium's abilities, move pools and
@@ -76,7 +77,8 @@ From the first step of a new game:
   follows a quarter of a second after you pick the move (about three times sooner). The battle no
   longer pauses on its own bookkeeping or waits for a cry to end. A trainer battle against one
   Pokémon takes about a third less time.
-- **Minimal Grinding Mode** (every Pokémon battles as if it had 31 IVs and 0 EVs), **level caps**,
+- **Minimal Grinding Mode** (your Pokémon and wild ones battle as if they had 31 IVs and 0 EVs; a
+  trainer's keep their EVs on NORMAL and HARD since 0.24.0), **level caps**,
   ×1.5 EXP, an **EASY / NORMAL / HARD** difficulty selection, **Auto Run**
   (START > OPTION > AUTORUN, or the L menu), and a **move relearner** in the party menu.
 - **Emerald Imperium-style level caps:** 15 before the first Gym, then 24, 33, 42, 50, 58, 66,
@@ -86,6 +88,11 @@ From the first step of a new game:
   your current cap, whatever your own level, on every difficulty, evolved as far as that level
   allows (no level-72 Dragonair), with 31 IVs. Teams made for a part of the game (the bosses',
   the Ace Trainers') keep their Pokémon as designed there.
+- **Every trainer's Pokémon is trained** (since 0.24.0, NORMAL and HARD): it keeps its EVs under
+  Minimal Grinding, which leaves yours at 0, and has a full spread of 510: what its team doesn't
+  give goes to the stat its attacks use and to Speed (to HP on a Trick Room team), and one whose
+  team gives it no nature gets one that raises that stat (Adamant, Modest...). A route trainer's
+  level-15 Rattata has 40 Speed and 38 Attack, not 31 and 26. EASY leaves them untrained.
 - **Six Pokémon for every Gym Leader** and the big story bosses, and **28 route mini-bosses**:
   strong trainers on the routes with competitive teams at your level cap, as in Emerald
   Imperium.
@@ -99,8 +106,8 @@ From the first step of a new game:
   your cap (NORMAL or HARD caps, on every difficulty), and no wild, DexNav, legendary or gift
   Pokémon is above it.
 - **HARD plays by Emerald Imperium's and Radical Red's rules:** the SET battle style (no "Will
-  you switch Pokémon?" after a knockout), no Bag in trainer battles and, since 0.18.0, no Gym
-  Badge stat boosts, with the HARD level caps (trainers are at your cap on every difficulty, so
+  you switch Pokémon?" after a knockout), no Bag in trainer battles and no Gym Badge stat
+  boosts (since 0.18.0; on NORMAL too since 0.24.0), with the HARD level caps (trainers are at your cap on every difficulty, so
   HARD doesn't raise their levels).
 - **Emerald Imperium's abilities and move pools:** every Pokémon has Imperium's abilities,
   level-up moves, Egg Moves, and TM and tutor moves, from its official dex, so Pidgey has No
@@ -186,8 +193,9 @@ From the first step of a new game:
   team, picks its moves for KOs and effects, switches and brings in its next Pokémon (its ace
   included) for the match-up, and plays with Emerald Imperium's own behaviours: Shell Smash and
   other boosts only when it survives your best roll, pivots out of lost trades, phazing into your
-  hazards, the stronger of two attacks, no free charge turns. HARD also drops Heart & Soul's badge
-  stat boosts, as Emerald Imperium has none. (EASY keeps Heart & Soul's AI for ordinary trainers.)
+  hazards, the stronger of two attacks, no free charge turns. Since 0.24.0 every trainer also
+  predicts your moves and switches (only Red and the rival did before), and NORMAL, like HARD,
+  drops Heart & Soul's badge stat boosts, as Emerald Imperium has none. (EASY keeps Heart & Soul's AI for ordinary trainers.)
   Sleep Clause.
 - **Imperium-style bosses for the whole story and the postgame:** every Johto Gym Leader (Chuck,
   Jasmine and Pryce in three versions, for whichever order you take them), the rival from Azalea to
@@ -207,7 +215,8 @@ From the first step of a new game:
   Eviolite, such as Golbat, Aipom or Rhydon, and Red's Light Ball Pikachu), a set for each (item,
   nature, ability and four moves that fit a plan), a setup move, priority and a pivot or hazards on
   the boss and side-battle teams from the 3rd badge, EV spreads from the 3rd badge through the Johto
-  League (none after the Kanto League but Red's; they count with Minimal Grinding off, as yours do),
+  League in the team data (none after the Kanto League but Red's; since 0.24.0, on NORMAL and
+  HARD, every trainer keeps its EVs under Minimal Grinding and the battle fills each spread to 510),
   and legendaries: three for each of the Elite Four and four for Lance in the first battle, box
   legendaries such as Mewtwo, Lunala, Eternatus, Koraidon and Dialga among them, and all six on every
   Elite Four rematch (since 0.22.0). Other bosses may have two from the 7th badge, three from the 8th
@@ -215,11 +224,11 @@ From the first step of a new game:
 - **The rival** (since 0.22.0, much harder): three Pokémon already in Cherrygrove, Red's AI and more
   potions from Azalea on, and legendaries from the Goldenrod Underground (Darkrai, Spectrier,
   Chien-Pao, Yveltal...).
-- **Red is the hardest battle in the game:** his classic six at level 100, competitive EVs that only
-  his Pokémon keep under Minimal Grinding, the boss AI with move and switch prediction, four Full
-  Restores and Mega Charizard Y. Since 0.22.0 every battle with him starts in a permanent Psychic
-  Terrain (no priority move works on his grounded Pokémon, Zippy Zap included) and a permanent
-  Tailwind on his side (his six move at double Speed). He battles only the Kanto Champion, so win
+- **Red is the hardest battle in the game:** his classic six at level 100, competitive EVs (kept
+  under Minimal Grinding even on EASY, where no other trainer's are), the boss AI with move and
+  switch prediction, four Full Restores and Mega Charizard Y. Since 0.22.0 every battle with him
+  starts in a permanent Psychic Terrain (no priority move works on his grounded Pokémon, Zippy Zap
+  included) and a permanent Tailwind on his side (his six move at double Speed). He battles only the Kanto Champion, so win
   the Kanto League first (the level cap is gone by then).
 - **Side battles, Emerald Imperium-style:** Gym Leaders from newer regions wait around the map.
   Talk to one, answer YES, and win for a reward, once: ten Gems of their type and items such as

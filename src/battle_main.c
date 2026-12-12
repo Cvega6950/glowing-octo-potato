@@ -2230,6 +2230,75 @@ static u16 GetTrainerMonEvolvedSpecies(u16 species, u32 level, u32 teamLevel, u1
     return species;
 }
 
+static void AddTrainerMonEvs(u32 evs[NUM_STATS], u32 stat, u32 *left)
+{
+    u32 add = min(MAX_PER_STAT_EVS - evs[stat], *left);
+    evs[stat] += add;
+    *left -= add;
+}
+
+// Crystal Imperium (DECISIONS.md D73): on NORMAL and HARD every opponent's Pokemon is trained. What
+// its party data leaves of a full spread goes to the stat its attacks use (by their count: physical,
+// special, or the higher base stat of the two for an even mix) and Speed; a Pokemon with no attacks
+// gets HP and Speed, and a Trick Room one (0 Speed IVs) gets HP instead of Speed. One with no nature
+// in its party data gets one that raises that stat and lowers one it doesn't need (Adamant or Modest,
+// Lonely or Mild for a mix, Brave or Quiet on Trick Room; Bold, or Relaxed, for a Pokemon with no
+// attacks). Party data with a full spread (508 EVs or more) and a nature is left as it is.
+void TrainTrainerMon(struct Pokemon *mon, bool32 setNature)
+{
+    u32 evs[NUM_STATS];
+    u32 physical = 0, special = 0, total = 0, attackStat, nature, left, j;
+    u16 species = GetMonData(mon, MON_DATA_SPECIES);
+    bool32 trickRoom = (GetMonData(mon, MON_DATA_SPEED_IV) == 0);
+
+    for (j = 0; j < MAX_MON_MOVES; j++)
+    {
+        enum Move move = GetMonData(mon, MON_DATA_MOVE1 + j);
+        if (move == MOVE_NONE || GetMovePower(move) == 0)
+            continue;
+        if (GetMoveCategory(move) == DAMAGE_CATEGORY_PHYSICAL)
+            physical++;
+        else if (GetMoveCategory(move) == DAMAGE_CATEGORY_SPECIAL)
+            special++;
+    }
+    if (physical == 0 && special == 0)
+        attackStat = STAT_HP;
+    else if (physical != special)
+        attackStat = (physical > special) ? STAT_ATK : STAT_SPATK;
+    else
+        attackStat = (GetSpeciesBaseStat(species, STAT_ATK) >= GetSpeciesBaseStat(species, STAT_SPATK)) ? STAT_ATK : STAT_SPATK;
+
+    for (j = 0; j < NUM_STATS; j++)
+    {
+        evs[j] = GetMonData(mon, MON_DATA_HP_EV + j);
+        total += evs[j];
+    }
+    if (total < MAX_TOTAL_EVS - 2)
+    {
+        left = MAX_TOTAL_EVS - total;
+        AddTrainerMonEvs(evs, attackStat, &left);
+        AddTrainerMonEvs(evs, trickRoom ? STAT_HP : STAT_SPEED, &left);
+        AddTrainerMonEvs(evs, STAT_HP, &left);
+        AddTrainerMonEvs(evs, STAT_DEF, &left);
+        AddTrainerMonEvs(evs, STAT_SPDEF, &left);
+        for (j = 0; j < NUM_STATS; j++)
+            SetMonData(mon, MON_DATA_HP_EV + j, &evs[j]);
+    }
+
+    if (setNature)
+    {
+        if (attackStat == STAT_HP)
+            nature = trickRoom ? NATURE_RELAXED : NATURE_BOLD;
+        else if (trickRoom)
+            nature = (attackStat == STAT_ATK) ? NATURE_BRAVE : NATURE_QUIET;
+        else if (physical != 0 && special != 0)
+            nature = (attackStat == STAT_ATK) ? NATURE_LONELY : NATURE_MILD;
+        else
+            nature = (attackStat == STAT_ATK) ? NATURE_ADAMANT : NATURE_MODEST;
+        SetMonData(mon, MON_DATA_HIDDEN_NATURE, &nature);
+    }
+}
+
 u8 CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer *trainer, bool32 firstTrainer, u32 battleTypeFlags)
 {
     u32 personalityValue;
@@ -2334,6 +2403,9 @@ u8 CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer 
                 SetMonData(&party[i], MON_DATA_SPDEF_EV, &(partyData[monIndex].ev[4]));
                 SetMonData(&party[i], MON_DATA_SPEED_EV, &(partyData[monIndex].ev[5]));
             }
+            // Crystal Imperium (D73): every opponent's Pokemon is trained on NORMAL and HARD
+            if (sTrainerLevel && GetCurrentDifficultyLevel() != DIFFICULTY_EASY)
+                TrainTrainerMon(&party[i], partyData[monIndex].nature == NATURE_HARDY);
             if (partyData[monIndex].ability != ABILITY_NONE)
             {
                 // Crystal Imperium (D46): the slot of the ability in the party data's species, for the

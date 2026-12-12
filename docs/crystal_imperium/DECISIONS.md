@@ -722,6 +722,9 @@ DexNav shows and that wild encounters draw from:
 
 ## D27. Red is the hardest battle in the game
 
+- **Since 0.24.0 (D73)**, on NORMAL and HARD every trainer keeps its EVs under Minimal Grinding, is trained to a
+  full spread and has the prediction AI; what follows about Red alone keeping his EVs and predicting holds on
+  EASY. Red keeps his four Full Restores, his sets, the Psychic Terrain and Tailwind (D70).
 - The user asked for the battle with Red to be the hardest in the game. Red's two parties
   (`TRAINER_RED_HNS`, and `TRAINER_RED_POSTOBC_HNS` after the Sinjoh story) are the strongest in
   the game, and `validate.py` keeps them so:
@@ -2998,3 +3001,34 @@ follows is the first build's; D45 lists what changed.)
   badge gate give a not-yet line without it and no battle; with the gate every battle is against
   `TRAINER_SIDE_<NAME>_HNS` with six Pokémon), `boss_tracker.emu` and `test/boss_tracker.c` (56 rows, 37 visitors),
   `validate.py` (0 errors), `side_battles.py --check`, `boss_teams.py --check`, `boss_tracker.py --check`.
+
+## D73. Harder: trained trainers, prediction for everyone, no badge boosts on NORMAL
+
+- The user: "Harder harder harder, the game is too easy" (after "Red was super easy" and "the rival is so damn
+  easy"). The biggest gap found: Minimal Grinding (on by default) set every Pokémon's EVs to 0 but Red's (D27), so
+  every boss's competitive spread did nothing, and the teams with no EVs in their data (route trainers, the
+  first Gyms and rival battles, the postgame visitors) had none anyway.
+- **Now**, on NORMAL and HARD:
+  - Under Minimal Grinding a trainer's Pokémon keeps its EVs (`src/pokemon.c` `KeepsEvsUnderMinimalGrinding`:
+    any Pokémon in `gEnemyParty` in a trainer battle); the player's and wild Pokémon still battle with 0.
+  - Every opponent's Pokémon is trained when its party is made (`src/battle_main.c` `TrainTrainerMon`, after
+    its party data's EVs): what the data leaves of 510 EVs goes, 252 at most a stat, to the stat its damaging
+    moves use (by count; an even mix takes the higher base stat; none: HP), then Speed (HP with 0 Speed IVs, a
+    Trick Room set), then HP, Defense and Sp. Def. A spread of 508 or more is left as it is. A Pokémon with no
+    nature in its data (`NATURE_HARDY`, which trainerproc writes for none; no team names Hardy) gets one that
+    raises that stat and lowers one it doesn't use: Adamant or Modest, Lonely or Mild for a mix, Brave or Quiet
+    on Trick Room, Bold or Relaxed with no attacks (`MON_DATA_HIDDEN_NATURE`, so the personality, gender and
+    ability stay).
+  - Every trainer's AI has `AI_FLAG_PREDICTION` (`IMPERIUM_TRAINER_AI` in `src/battle_ai_main.c`): move and
+    switch prediction, which only Red and the rival had (D27, D69).
+  - No Gym Badge stat boosts on NORMAL either (`ShouldGetStatBadgeBoost`), as on HARD since 0.18.0 (D25, D60).
+- EASY keeps everything as before: only Red's Pokémon keep their EVs, nothing is trained, each trainer's
+  party-data AI, and Heart & Soul's badge boosts.
+- The team data and its rules don't change (`TRAINER_STANDARD.md` V4 still says which teams have EVs in their
+  data); the battle fills the rest. D27's "only Red keeps his EVs" now holds on EASY only; Red still has the
+  most Full Restores, his own spreads, the Psychic Terrain and Tailwind (D70).
+- Evidence: `tools/emurun/tests/trained_trainers.emu` (Youngster Joey's level-15 Rattata on NORMAL: 40 Speed and
+  38 Attack, trained Adamant, and the prediction flags; on EASY 31 and 26, no prediction),
+  `test/trained_trainers.c` (6 tests), `test/battle/badge_boost_imperium.c` (boosts on EASY, none on NORMAL or
+  HARD), `test/battle/badge_boost.c` (the engine's boost tests, on EASY), `red.emu` (Red's Pikachu keeps its 372
+  Speed).

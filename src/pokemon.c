@@ -3750,13 +3750,15 @@ bool32 IsMinimalGrindingMode(void)
     return gSaveBlock3Ptr != NULL && gSaveBlock3Ptr->challengeSettings.tx_Difficulty_MinimalGrinding;
 }
 
-// Crystal Imperium: Red keeps his EVs under Minimal Grinding, which makes his the hardest battle
-// in the game (DECISIONS.md D27). His party is in gEnemyParty during his battle.
-static bool32 IsRedsPokemon(struct Pokemon *mon)
+// Crystal Imperium (DECISIONS.md D73): under Minimal Grinding a trainer's Pokemon keeps its EVs, on
+// NORMAL and HARD every trainer's (only Red's did before, D27), on EASY only Red's. An opponent's
+// party is in gEnemyParty during its battle.
+static bool32 KeepsEvsUnderMinimalGrinding(struct Pokemon *mon)
 {
-    return (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
-        && mon >= &gEnemyParty[0] && mon < &gEnemyParty[PARTY_SIZE]
-        && (TRAINER_BATTLE_PARAM.opponentA == TRAINER_RED_HNS || TRAINER_BATTLE_PARAM.opponentA == TRAINER_RED_POSTOBC_HNS);
+    if (!(gBattleTypeFlags & BATTLE_TYPE_TRAINER) || mon < &gEnemyParty[0] || mon >= &gEnemyParty[PARTY_SIZE])
+        return FALSE;
+    return GetCurrentDifficultyLevel() != DIFFICULTY_EASY
+        || TRAINER_BATTLE_PARAM.opponentA == TRAINER_RED_HNS || TRAINER_BATTLE_PARAM.opponentA == TRAINER_RED_POSTOBC_HNS;
 }
 
 void CalculateMonStats(struct Pokemon *mon)
@@ -3777,7 +3779,7 @@ void CalculateMonStats(struct Pokemon *mon)
 
     u32 equalizedBst = GetBaseStatEqualizerValue();
     bool32 minimalGrinding = IsMinimalGrindingMode();
-    bool32 keepEvs = minimalGrinding && IsRedsPokemon(mon);
+    bool32 keepEvs = minimalGrinding && KeepsEvsUnderMinimalGrinding(mon);
     bool32 hyperTrained[NUM_STATS]; //In a battle test, hyper training flag indicates a fixed stat
     s32 iv[NUM_STATS];
     s32 ev[NUM_STATS];
@@ -3788,7 +3790,7 @@ void CalculateMonStats(struct Pokemon *mon)
         ev[i] = GetMonData(mon, MON_DATA_HP_EV + i);
 
         // Minimal Grinding: every Pokémon (player, trainer and wild) uses perfect IVs and no EVs,
-        // except Red's, which keep their EVs
+        // except a trainer's, which keep their EVs (D73)
         if (minimalGrinding)
         {
             iv[i] = MAX_PER_STAT_IVS;
