@@ -25,6 +25,9 @@
   beat Koga 1 time in 8 (5), Will 4 in 8 (6), Bruno 5 in 12 (10), Karen 1 in 18 (15) and Lance 5 in 24 (22); the
   prepared six beat Morty 2 times in 24 (16), Jasmine 2 in 16 (4) and Clair 1 in 16 (5), and Pryce's six beat
   him 4 times in 16 (5). Red, whose EVs were already kept, 8 in 24 (7).
+- On VBA-M (CI): Koga 3 in 8 (4), Will 8 in 8 (5), Bruno 7 in 12 (8), Karen 4 in 18 (17), Lance 3 in 24 (18);
+  Morty 6 in 24 (13), Jasmine 4 in 16 (7), Clair 1 in 16 (10), Pryce 4 in 16 (8); Red 6 in 24 (3). Blue's new
+  six won 9 of 16 and Bugsy's game plan 16 of 40. All 89 play tests pass on both emulators.
 - Three play tests were changed for the harder trainers, as they failed: in `bosses_m5` the six built for Blue has
   legendaries, as the Elite Four's sixes have (without them it won none of 16; with them 8 of 16 on mGBA);
   `bosses_m4` gives Archer's Mega Houndoom six battles to come out (the predicting AI switches it in and out);

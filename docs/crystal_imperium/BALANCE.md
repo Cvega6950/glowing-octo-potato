@@ -510,7 +510,9 @@ no items). The regression's counts for both emulators are in TESTING.md.
   **0.24.0 (D73):** with every trainer trained and predicting, the same sixes and plans won far less on
   mGBA: Koga 1 of 8 (5 before), Will 4 of 8 (6), Bruno 5 of 12 (10), Karen 1 of 18 (15), Lance 5 of 24
   (22), and Blue 0 of 16 (7): his six now has legendaries, as the Elite Four's have (Kyogre, Mega
-  Mewtwo Y, Zapdos, Landorus, Latios, Tapu Koko), and won 8 of 16.
+  Mewtwo Y, Zapdos, Landorus, Latios, Tapu Koko), and won 8 of 16. On VBA-M, Koga 3 of 8 (4), Will 8
+  of 8 (5), Bruno 7 of 12 (8), Karen 4 of 18 (17), Lance 3 of 24 (18), Blue's old six 4 of 16 (10)
+  and his new six 9 of 16: less often everywhere but against Will.
 
 - **Johto Gyms at the cap** (0.7.0): the naive lines lost more. Bugsy's naive four won 5 of 20
   without items, 9 and 11 of 20 with the first package's Charcoal on Quilava, and every try with
@@ -527,7 +529,9 @@ no items). The regression's counts for both emulators are in TESTING.md.
   (5). Bugsy's naive six won none of 40 (11): his Timid, Compound Eyes Butterfree outspeeds it and
   puts each Pokémon to sleep in turn. Played with a game plan, Flaaffy holding the first package's
   Lum Berry and sent in against Butterfree first (Power Gem, Air Slash resisted), it won 16 of 40;
-  with the plan but no Lum Berry, 2 of 24.
+  with the plan but no Lum Berry, 2 of 24. On VBA-M: Morty 6 of 24 (13), Jasmine 4 of 16 (7), Chuck 2
+  of 8 (8; 5 of 8 on 0.24.0 before its Lum Berry was held), Pryce 4 of 16 (8), Clair 1 of 16 (10); Bugsy's
+  naive six 7 of 40 (9), his game plan 16 of 40.
 
 - **The Elite Four** (`bosses_e4`, cap 56): with every Pokémon at 56 (0.7.0), the planned six
   without items lost all 8 tries to Will on mGBA; holding items from the first eight packages
