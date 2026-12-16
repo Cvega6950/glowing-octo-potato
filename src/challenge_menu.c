@@ -754,7 +754,7 @@ static const u8 *const sDesc_RandomWild[] = {
 };
 static const u8 *const sDesc_RandomMapBased[] = {
     COMPOUND_STRING("Wild encounters are fully random\nevery time."),
-    COMPOUND_STRING("Wild encounters are seeded per map.\nSame area always has the same {PKMN}."),
+    COMPOUND_STRING("Each area has its {PKMN} of the day,\nand now and then a surprise."),
 };
 static const u8 *const sDesc_RandomTrainer[] = {
     COMPOUND_STRING("Trainer will have their expected\nparty."),

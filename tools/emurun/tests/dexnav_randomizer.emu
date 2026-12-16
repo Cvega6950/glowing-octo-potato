@@ -1,7 +1,8 @@
 # Crystal Imperium play test: with Heart & Soul's randomizer on for wild Pokemon (RANDOMIZER and
-# WILD set to RANDOM, MAP SEEDED left ON), DexNav lists Route 29's randomized Pokemon (one per
-# encounter slot, so the land row is full), and every wild battle is one of them. Before 0.5.1,
-# DexNav listed the unrandomized Hoothoot and Rattata.
+# WILD set to RANDOM, MAP SEEDED left ON), DexNav lists Route 29's randomized Pokemon of the day (one
+# per encounter slot, so the land row is full), and the wild battles are those but for surprises:
+# since 0.25.0 (D75) one battle in ten is a Pokemon drawn afresh, which DexNav doesn't list. Before
+# 0.5.1, DexNav listed the unrandomized Hoothoot and Rattata.
 !new_game(random_wild=True)
 !give_mon(155, 5)
 !warp(0, 11, 0)
@@ -18,5 +19,6 @@ wait 200
 press B
 wait 60
 savestate route29.ss
-!wild_variety_sample("random", 12, state="route29.ss", listed="randomized")
-expecttally random_not_listed 0 0
+!wild_variety_sample("random", 30, state="route29.ss", listed="randomized")
+expecttally random_battles 30 30
+expecttally random_not_listed 1 8

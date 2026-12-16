@@ -1061,8 +1061,13 @@ const struct ItemInfo gItemsInfo[] =
         .price = 250,
     #endif
         .description = COMPOUND_STRING(
+        #if B_USE_FROSTBITE == TRUE
+            "Heals a Pokémon\n"
+            "of frostbite."),
+        #else
             "Defrosts a frozen\n"
             "Pokémon."),
+        #endif
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -11466,7 +11471,11 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_CURE_FRZ,
         .description = COMPOUND_STRING(
             "A hold item that\n"
+        #if B_USE_FROSTBITE == TRUE
+            "heals frostbite\n"
+        #else
             "defrosts Pokémon\n"
+        #endif
             "in battle."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,

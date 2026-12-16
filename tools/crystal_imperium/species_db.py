@@ -2,7 +2,8 @@
 """Crystal Imperium's species, move and item data as the build compiles them: the build's own preprocessor
 (the Makefile's CPP and flags for Heart & Soul) on src/pokemon.c, src/move.c and src/item.c, read from
 gSpeciesInfo (with the designated overrides at its end applied: imperium_abilities.h, imperium_stats.h,
-crystal_imperium_stats.h, imperium_evolutions.h), gMovesInfo and gItemsInfo. Every value is the one the game
+crystal_imperium_stats.h, imperium_evolutions.h), gMovesInfo (with moves_info_imperium.h's overrides at its end
+applied, D74) and gItemsInfo. Every value is the one the game
 uses: each evolution's method, parameter, target and conditions, base stats, types, abilities, the legendary
 flags and the Mega Evolutions; moves' power, type, accuracy, category, priority, effect, flags and added
 effects; items' hold effects. tools/crystal_imperium/validate.py checks the designed teams with it.
@@ -33,8 +34,8 @@ LEVEL_METHODS = ("EVO_LEVEL", "EVO_LEVEL_BATTLE_ONLY")
 TRAINER_OTHER_EVOLUTION_LEVEL = 32
 
 
-def preprocess(path):
-    return subprocess.run(CPP + [path], capture_output=True, text=True, cwd=ROOT, check=True).stdout
+def preprocess(path, defines=()):
+    return subprocess.run(CPP + list(defines) + [path], capture_output=True, text=True, cwd=ROOT, check=True).stdout
 
 
 _BRACKETS = re.compile(r'[(){}\[\]"]')
@@ -418,50 +419,9 @@ class DB:
 
     # ---- moves
     def _moves(self, pre):
-        i = re.search(r"(?m)^const struct MoveInfo gMovesInfo\[[^\]]*\]\s*=", pre).end()
-        start = pre.index("{", i)
-        table = pre[start + 1:matching(pre, start) - 1]
-        out, last = {}, 0
-        for m in re.finditer(r"\[(MOVE_\w+)\]\s*=\s*\{", table):
-            if m.start() < last:
-                continue
-            b0 = m.end() - 1
-            b1 = matching(table, b0)
-            f = fields(table[b0 + 1:b1 - 1])
-            last = b1
-            mv = {"name": m.group(1), "flags": set(), "effects": []}
-            mm = re.search(r'_\("([^"]*)"\)', f.get("name", ""))
-            mv["display"] = mm.group(1) if mm else m.group(1)
-            for key in ("effect", "type", "category", "target"):
-                mv[key] = str(c_value(f[key])) if key in f else None
-            for key in ("power", "accuracy", "priority", "strikeCount", "criticalHitStage", "recoil", "pp"):
-                try:
-                    mv[key] = c_value(f[key]) if key in f else 0
-                except ValueError:
-                    mv[key] = 0
-            mv["argument"] = f.get("argument", "")
-            for key in MOVE_FLAGS:
-                if key in f:
-                    try:
-                        if c_value(f[key]):
-                            mv["flags"].add(key)
-                    except ValueError:
-                        pass
-            if "additionalEffects" in f:
-                for eff in re.findall(r"\{([^{}]*)\}", f["additionalEffects"]):
-                    ef = fields(eff)
-                    if "moveEffect" not in ef:
-                        continue
-                    try:
-                        chance = c_value(ef.get("chance", "0"))
-                    except ValueError:
-                        chance = 0
-                    mv["effects"].append({"effect": ef["moveEffect"].strip(), "chance": chance,
-                                          "self": bool(c_value(ef["self"])) if "self" in ef else False})
-            out[m.group(1)] = mv
         with open(os.path.join(ROOT, "include", "constants", "moves.h"), encoding="utf-8") as f:
             self.move_aliases = dict(re.findall(r"(?m)^\s*(MOVE_\w+)\s*=\s*(MOVE_\w+)\s*,", f.read()))
-        return out
+        return moves_table(pre)
 
     def move(self, constant):
         constant = self.move_aliases.get(constant, constant)
@@ -493,6 +453,76 @@ class DB:
 
     def item(self, constant):
         return self.items.get(constant)
+
+
+MOVE_NUMBERS = ("power", "accuracy", "priority", "strikeCount", "criticalHitStage", "recoil", "pp")
+
+
+def _move_field(mv, field, value):
+    """Set one field of a gMovesInfo entry, from its entry or from a designated override after the entries."""
+    if field == "name":
+        mm = re.search(r'_\("([^"]*)"\)', value)
+        mv["display"] = mm.group(1) if mm else mv["name"]
+    elif field in ("effect", "type", "category", "target"):
+        mv[field] = str(c_value(value))
+    elif field in MOVE_NUMBERS:
+        try:
+            mv[field] = c_value(value)
+        except ValueError:
+            mv[field] = 0
+    elif field == "argument":
+        mv["argument"] = value
+    elif field in MOVE_FLAGS:
+        try:
+            on = c_value(value)
+        except ValueError:
+            return
+        (mv["flags"].add if on else mv["flags"].discard)(field)
+    elif field == "additionalEffects":
+        mv["effects"] = []
+        for eff in re.findall(r"\{([^{}]*)\}", value):
+            ef = fields(eff)
+            if "moveEffect" not in ef:
+                continue
+            try:
+                chance = c_value(ef.get("chance", "0"))
+            except ValueError:
+                chance = 0
+            mv["effects"].append({"effect": ef["moveEffect"].strip(), "chance": chance,
+                                  "self": bool(c_value(ef["self"])) if "self" in ef else False})
+    elif field == "numAdditionalEffects" and value.strip() == "0":
+        mv["effects"] = []
+
+
+def moves_table(pre, overrides=True):
+    """gMovesInfo from preprocessed src/move.c: {MOVE_X: its power, type, accuracy, category, priority, effect,
+    flags and added effects}. With overrides, the designated overrides after the entries ([MOVE_X].field = value,
+    src/data/moves_info_imperium.h) apply as the compiler applies them; without, each move is its own entry."""
+    i = re.search(r"(?m)^const struct MoveInfo gMovesInfo\[[^\]]*\]\s*=", pre).end()
+    start = pre.index("{", i)
+    table = pre[start + 1:matching(pre, start) - 1]
+    out, last = {}, 0
+    for m in re.finditer(r"\[(MOVE_\w+)\]\s*=\s*\{", table):
+        if m.start() < last:
+            continue
+        b0 = m.end() - 1
+        b1 = matching(table, b0)
+        f = fields(table[b0 + 1:b1 - 1])
+        last = b1
+        mv = {"name": m.group(1), "display": m.group(1), "flags": set(), "effects": [], "argument": ""}
+        for key in ("effect", "type", "category", "target"):
+            mv[key] = None
+        for key in MOVE_NUMBERS:
+            mv[key] = 0
+        for field, value in f.items():
+            _move_field(mv, field, value)
+        out[m.group(1)] = mv
+    if overrides:
+        tail = table[last:]
+        for m in re.finditer(r"\[(MOVE_\w+)\]\.(\w+)\s*=\s*", tail):
+            if m.group(1) in out:
+                _move_field(out[m.group(1)], m.group(2), tail[m.end():value_end(tail, m.end())].strip())
+    return out
 
 
 _db = None

@@ -4,7 +4,7 @@ The Johto and Kanto adventure of **Pokémon Heart & Soul** (a Gen 2 remake on th
 pokeemerald-expansion GBA engine), rebuilt around the team building, quality of life and
 competitive difficulty of **Pokémon Emerald Imperium**, with every Gen 1–9 Pokémon catchable.
 
-> **Status: in development (0.24.0-experimental).** The full Heart & Soul story is in and playable.
+> **Status: in development (0.25.0-experimental).** The full Heart & Soul story is in and playable.
 > All the systems listed below work and are tested in an emulator. Every trainer fights at your
 > level cap (on NORMAL and HARD with Emerald Imperium's boss AI, move and switch prediction, and
 > trained Pokémon: full EVs and a nature), every boss from the rival to Red, rematches and postgame included,
@@ -53,7 +53,8 @@ From the first step of a new game:
     Variety Pokémon and three hidden ones. The list is the same at every hour and every day:
     an area's morning, day and night Pokémon are all there, and all of them turn up at any
     time. What you run into in the grass or on the water is on the list (with Heart & Soul's
-    randomizer on, the randomized Pokémon are). Pick any of them: A searches, R registers.
+    randomizer on, the day's randomized Pokémon are, but for a surprise one battle in ten). Pick
+    any of them: A searches, R registers.
   - SELECT lists **every** Gen 1–9 Pokémon (all 1,074: every evolution stage, regional
     forms, Legendaries), and you can search for any of them anywhere. LEFT/RIGHT jump 100.
   - Walk or run up to a Pokémon found by searching to battle it: no sneaking needed. It stays
@@ -120,6 +121,12 @@ From the first step of a new game:
   (60/90/60/120/90/70, 490 in all) and shows its newest sprites. With those stats the Light Ball
   raises its Attack and Sp. Atk by half, not double (since 0.20.0), so it one-shots fewer of the
   Elite Four; Zippy Zap keeps its sure critical hit (DECISIONS.md D62).
+- **Emerald Imperium's moves** (since 0.25.0): every move's type, power, accuracy, PP and
+  category are Imperium's, from its dex: Covet is Fairy, Mud-Slap 40, Rock Smash 60, Cut a
+  75-power Steel move, Flash a special Electric attack, 90 moves 100% accurate, and Radical Red's
+  effects that go with them (Roar of Time forces the target out, Jaw Lock traps only the target,
+  Chloroblast's recoil is a third of the damage...). Ice moves frostbite instead of freezing
+  (DECISIONS.md D74).
 - **A Gen 5 look:** Black/White-style battles (healthboxes, text box, FIGHT / BAG / POKÉMON /
   RUN buttons, a move box with types, PP and effectiveness) and a Black/White-style summary
   screen (A on the skills page shows IVs and EVs).
@@ -272,7 +279,8 @@ the screen again), Emerald Imperium's abilities and move pools, a TM clerk in ev
 Emerald Imperium's custom Megas (D58), every designed trainer team brought to the trainer
 standard (D59: 193 of the 234 redesigned, the other 41 already met it), Emerald Imperium's trainer
 AI (D60), any generation's starters (D61), a Pikachu that keeps its stats and Zippy Zap's critical
-hit but one-shots fewer of the Elite Four (D62) and the PC's RAISE TO LV. CAP (D63).
+hit but one-shots fewer of the Elite Four (D62), the PC's RAISE TO LV. CAP (D63), Emerald Imperium's
+moves (D74) and a wild randomizer with the day's Pokémon and surprises (D75).
 
 **Not done yet:** a full story playthrough; a test on a real iPhone; Imperium-style teams for
 Heart & Soul's other ordinary trainers (they keep their own teams, at your level cap, evolved,

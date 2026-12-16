@@ -6779,6 +6779,12 @@ enum Type GetDynamicMoveType(struct Pokemon *mon, enum Move move, enum BattlerId
         case SPECIES_TAUROS_PALDEA_AQUA:
             return GetSpeciesType(species, 1);
         }
+    #if B_IMPERIUM_MOVE_DATA
+        // Crystal Imperium: anyone else's Raging Bull has the user's primary type, as in Radical Red and Emerald
+        // Imperium (Fairy for Granbull; DECISIONS.md D74). A Normal one stays Normal and goes on as before.
+        if (GetSpeciesType(species, 0) != TYPE_NORMAL)
+            return GetSpeciesType(species, 0);
+    #endif
         break;
     case EFFECT_IVY_CUDGEL:
         switch (species)

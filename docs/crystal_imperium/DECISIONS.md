@@ -2666,6 +2666,8 @@ follows is the first build's; D45 lists what changed.)
   evasion), which fail if the sure critical hit is taken away. Play tests: `pikachu`, `red`, and the
   full suite on mGBA and VBA-M. The in-game runs gave Pikachu its nature by pressing UP nature+1
   times, around the play tests' nature bug (KNOWN_ISSUES #96).
+- **Since 0.25.0 (D74)** Zippy Zap is Emerald Imperium's: 50 power, 5 PP, +1 priority and no evasion boost,
+  still a sure critical hit.
 
 ## D63. RAISE TO LV. CAP: the PC brings the boxes to the level cap
 
@@ -3032,3 +3034,92 @@ follows is the first build's; D45 lists what changed.)
   `test/trained_trainers.c` (6 tests), `test/battle/badge_boost_imperium.c` (boosts on EASY, none on NORMAL or
   HARD), `test/battle/badge_boost.c` (the engine's boost tests, on EASY), `red.emu` (Red's Pikachu keeps its 372
   Speed).
+
+## D74. Emerald Imperium's moves
+
+- The user, after 0.24.0: "Update the movesets, some moves are normal type when they need to be fairy for
+  example, and the power is 40 instead emerald imperium buffing the moving, copy everything from emerald
+  imperium".
+- **Source.** Emerald Imperium's official dex (D45), the same saved copy of its page script: its 937 moves with
+  type, power, accuracy, PP, category and flags. Imperium follows Radical Red's move changes and has a few of its
+  own (its changelog, 1.3: Ion Deluge 5 PP, Mighty Cleave 90, Barb Barrage doubles against any status, Raging
+  Bull's type for Granbull and Bouffalant).
+- **The numbers.** `tools/crystal_imperium/imperium_moves.py --ei-dex PATH` compares every move with this game's
+  compiled data (`species_db.py`) and writes the 163 moves that differ, 199 values, as designated overrides at the
+  end of `gMovesInfo` (`src/data/moves_info_imperium.h`, included while `B_IMPERIUM_MOVE_DATA` is on in
+  `include/config/battle.h`):
+  - 5 types: Covet Fairy, Cut and Snap Trap Steel, Flash Electric, Jaw Lock Fighting.
+  - 55 powers, 40 of them up: Mud-Slap 20 → 40, Rock Smash 40 → 60, Mega Drain 40 → 60, Cut 50 → 75, Leech Life
+    60 → 80, Shadow Punch 60 → 80, Poison Fang 50 → 75, Needle Arm 60 → 95, Shadow Claw 70 → 80, Attack Order
+    90 → 120, Inferno and Supercell Slam 100 → 120, Blast Burn, Hydro Cannon and Frenzy Plant 150 → 160... and
+    15 down: Self-Destruct 200 → 100, Explosion 250 → 150, Poison Sting 30 → 15 (Heart & Soul's buffs), Roar of
+    Time 150 → 80, Chloroblast 150 → 120, Zippy Zap 80 → 50, Sparkly Swirl 120 → 95...
+  - 103 accuracies, 90 of them to 100% (Hyper Beam, Rock Slide, Play Rough, Draco Meteor, Leaf Storm, Overheat,
+    Icicle Crash, the starters' 160-power moves...), Stone Edge and Power Whip 90%, Dark Void 80%, the Hisuian
+    storms 90%.
+  - 28 PP, 21 of them down: Substitute, Fake Out, Charm and the Protect family 5, Giga Drain 10...
+  - Flash and Diamond Storm special; Spike Cannon, Flash Cannon and Snipe Shot ballistic, False Swipe and Shadow
+    Claw slicing, Armor Cannon a pulse move.
+  - Left alone as the same value written two ways: a move that can't miss (accuracy 0 here, 999 in the dex), a
+    status move's accuracy, and power worked out in battle (1 here: Return, Beat Up...).
+- **The effects.** The dex holds numbers and descriptions; the effects that go with them are Radical Red's (its
+  changelog, PokéPorto's copies), where the dex's numbers and descriptions agree:
+  - Flash: a 60-power special Electric attack, 50% to lower Attack (it was an accuracy-lowering status move).
+  - Roar of Time: 80 power, 10 PP, −6 priority, forces the target out like Dragon Tail; no recharge.
+  - Jaw Lock traps only the target. Ice Hammer no longer lowers the user's Speed.
+  - Zippy Zap: 50 power, 5 PP, +1 priority and a sure critical hit, no evasion boost.
+  - Chloroblast: 120 power, recoil of ⅓ of the damage instead of half the user's HP.
+  - Bitter Malice: 60 power, double against any status condition, 30% frostbite. Barb Barrage: double against
+    any status condition (Imperium 1.3), not only poison; 30% poison.
+  - Rock Slide flinches 20% of the time (30%). Springtide Storm can't miss in rain.
+  - Raging Bull has its user's primary type: Granbull's is Fairy; a Normal type's stays Normal and Paldean
+    Tauros's are as before (`src/battle_main.c`).
+  - **Frostbite instead of freeze** (`B_USE_FROSTBITE`): the dex says Ice Beam and Blizzard "May cause
+    frostbite". Frostbite does 1/16 of the HP each turn and halves Sp. Atk; the Pokémon still moves.
+- **Left out**, as Imperium's dex doesn't show them: Radical Red's added effects and no recharge after a KO for
+  Blast Burn, Hydro Cannon, Frenzy Plant and Meteor Assault (the dex keeps the recharge and 5 PP), Razor Shell's
+  critical hits (the dex: lowers Defense), Will-O-Wisp and Thunder Wave never missing for a user of their type,
+  Bleakwind Storm's frostbite, Frost Breath's freeze, Misty Explosion's Sp. Def drop, and Radical Red's ability
+  changes (Imperium's abilities are D45's).
+- **Zippy Zap and D62.** The user asked in 0.19.0 that Zippy Zap keep its sure critical hit. Imperium's keeps it;
+  its power, PP, priority and evasion boost are now Imperium's. Koga's first team still has nothing faster than
+  it (#95), but at +1 his Shadow Sneak now ties it and goes by Speed.
+- **Descriptions.** Imperium's text isn't copied (D2): the moves whose effect changed get descriptions written
+  here; Roar of Time uses Circle Throw's.
+- **What follows the numbers.** The TM shops' badge tiers (`tm_list.py` reads the overrides): Leech Life moves
+  from 0 badges to 2, Poison Fang from 0 to 1, Shadow Claw from 1 to 2 and Supercell Slam from 4 to 6; the care
+  packages' TMs with them (`care_packages.py`). The trainer standard (`validate.py`, which reads the compiled
+  moves): 0 errors. Imperium's dex isn't in CI (its script stays out of the repository, as for
+  `imperium_species.py`); the generated file is checked in and `--check` runs where the dex is saved.
+- **Heart & Soul's FAIRY TYPES** (a challenge option, on in a new game): off, every Fairy move becomes Normal or
+  another type and Fairy Pokémon lose the type, Covet included.
+- Evidence: `test/battle/move_imperium.c` (15 tests: the numbers, each changed effect in battle, frostbite from Ice
+  Beam), `test/battle/pikachu_imperium.c` (Zippy Zap), and the engine's tests of these moves compared with
+  0.24.0's (TESTING.md).
+
+## D75. Wild Pokémon: the day's set and surprises
+
+- The user: "also make the randomizer for wild pokemon more robust I want to be a bit more surprised with what I
+  find".
+- **Why it wasn't.** With Heart & Soul's randomizer on for wild Pokémon, MAP SEEDED (on by default) gave each of an
+  area's encounter slots one randomized Pokémon for the whole game: a route's 12 were the same on every visit,
+  and DexNav listed them (D24, D42). BALANCING keeps evolution stages, and GEN SCOPE starts at GEN 1-3 (Heart &
+  Soul's default).
+- **The day's Pokémon.** A slot's Pokémon is now the day's: its seed adds the RTC day counter (the real clock or
+  Heart & Soul's fake one) to the save's seed, the map, the area and the slot (`RandomizeWildEncounter`,
+  `src/randomizer.c`). It stays the same all day, so DexNav's list and the battles still agree (the user's "Same
+  list all day", D42), and changes at midnight. The Wild Variety set stays the area's own (D42).
+- **Surprises.** One wild battle in ten (`WILD_SURPRISE_PERCENT`, `include/config/randomizer.h`) in the grass, on
+  the water or fishing is a Pokémon drawn afresh, as the options allow (BALANCING's evolution stage, LEGENDARIES,
+  GEN SCOPE), not one of the day's that DexNav lists (`RandomizeWildBattleMon`). The roll and the draw use the
+  game's RNG, as the encounter's own rolls do: the second RNG only moves in battle, so a first version that used
+  it gave the same roll at every step until the next battle (`dexnav_randomizer` met the same surprise 12 times
+  in 12). DexNav's detector and its lists use the day's Pokémon.
+- Without MAP SEEDED, or with CHAOS, every battle was already a new random Pokémon, and still is; with the wild
+  randomizer off nothing changes. MAP SEEDED's description says "Each area has its {PKMN} of the day, and now and
+  then a surprise."
+- GEN SCOPE (LOCK_FREE at a PC's challenge viewer) can be set to GEN 1-9 for every generation, and MAP SEEDED
+  turned off for a new Pokémon in every battle; neither default changes.
+- Evidence: `test/randomizer_wild.c` (4 tests: a slot's Pokémon is the same all day; 11 or 12 of a map's 12 slots
+  change the next day; 60 to 140 of 1,000 battles are surprises; with the randomizer off a battle is the table's
+  Pokémon), `dexnav_randomizer` (Route 29's randomized list; battles are listed but for surprises).

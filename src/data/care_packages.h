@@ -140,7 +140,7 @@ static const u8 sCarePackageText0[] = _(
     "BERRY, ORAN, PECHA, ASPEAR, RAWST,\p"
     "PERSIM, SITRUS and LUM BERRIES,\n"
     "NUGGET, BIG and TINY MUSHROOMS, RED,\p"
-    "BLUE and GREEN SHARDS; and 71 TMs.");
+    "BLUE and GREEN SHARDS; and 69 TMs.");
 
 static const struct CarePackageItem sCarePackage1[] =
 {
@@ -213,7 +213,7 @@ static const u8 sCarePackageText2[] = _(
     "×10 each: ULTRA BALL, REVIVE, HP UP,\n"
     "IRON, ZINC, HEALTH FEATHER, LIFE ORB,\p"
     "TERRAIN EXTENDER, LEEK, PEARL,\n"
-    "BIG PEARL, LEAF STONE; and 40 TMs.");
+    "BIG PEARL, LEAF STONE; and 42 TMs.");
 
 static const struct CarePackageItem sCarePackage3[] =
 {
@@ -277,7 +277,7 @@ static const u8 sCarePackageText4[] = _(
     "BABIRI BERRIES, BIG NUGGET, DUSK and\n"
     "SHINY STONES, STRAWBERRY, BERRY,\p"
     "LOVE, STAR, CLOVER, FLOWER and\n"
-    "RIBBON SWEETS; and 5 TMs.");
+    "RIBBON SWEETS; and 4 TMs.");
 
 static const struct CarePackageItem sCarePackage5[] =
 {
@@ -334,7 +334,7 @@ static const u8 sCarePackageText6[] = _(
     "METAL POWDER, RAZOR and QUICK CLAWS,\p"
     "LIECHI, SALAC and PETAYA BERRIES,\n"
     "HEART SCALE, RED, YELLOW, PINK and\p"
-    "PURPLE NECTARS; and 10 TMs.");
+    "PURPLE NECTARS; and 11 TMs.");
 
 static const struct CarePackageItem sCarePackage7[] =
 {
@@ -745,7 +745,6 @@ static const u16 sCarePackageTMs0[] =
     ITEM_TM_REST,
     ITEM_TM_DRAINING_KISS,
     ITEM_TM_THIEF,
-    ITEM_TM_LEECH_LIFE,
     ITEM_TM_FOCUS_BLAST,
     ITEM_TM_GRASSY_GLIDE,
     ITEM_TM_POWER_UP_PUNCH,
@@ -768,7 +767,6 @@ static const u16 sCarePackageTMs0[] =
     ITEM_TM_FIRE_FANG,
     ITEM_TM_ICE_FANG,
     ITEM_TM_THUNDER_FANG,
-    ITEM_TM_POISON_FANG,
     ITEM_TM_KNOCK_OFF,
     ITEM_TM_WATER_PULSE,
     ITEM_TM_VACUUM_WAVE,
@@ -805,7 +803,6 @@ static const u16 sCarePackageTMs1[] =
     ITEM_TM_RISING_VOLTAGE,
     ITEM_TM_DRAIN_PUNCH,
     ITEM_TM_VENOSHOCK,
-    ITEM_TM_SHADOW_CLAW,
     ITEM_TM_DUAL_CHOP,
     ITEM_TM_TRIPLE_AXEL,
     ITEM_TM_GYRO_BALL,
@@ -822,6 +819,7 @@ static const u16 sCarePackageTMs1[] =
     ITEM_TM_FIRE_PUNCH,
     ITEM_TM_ICE_PUNCH,
     ITEM_TM_THUNDER_PUNCH,
+    ITEM_TM_POISON_FANG,
     ITEM_TM_WEATHER_BALL,
     ITEM_TM_AIR_SLASH,
     ITEM_TM_HEX,
@@ -851,9 +849,11 @@ static const u16 sCarePackageTMs2[] =
     ITEM_TM_SHADOW_BALL,
     ITEM_TM_DRAGON_DANCE,
     ITEM_TM_DEFOG,
+    ITEM_TM_LEECH_LIFE,
     ITEM_TM_ROOST,
     ITEM_TM_EXPANDING_FORCE,
     ITEM_TM_DRAGON_PULSE,
+    ITEM_TM_SHADOW_CLAW,
     ITEM_TM_DAZZLING_GLEAM,
     ITEM_TM_ROCK_POLISH,
     ITEM_TM_PSYSHOCK,
@@ -913,7 +913,6 @@ static const u16 sCarePackageTMs4[] =
     ITEM_TM_IRON_TAIL,
     ITEM_TM_EARTHQUAKE,
     ITEM_TM_STONE_EDGE,
-    ITEM_TM_SUPERCELL_SLAM,
     ITEM_TM_DREAM_EATER,
 };
 
@@ -936,6 +935,7 @@ static const u16 sCarePackageTMs6[] =
     ITEM_TM_GUNK_SHOT,
     ITEM_TM_MEGAHORN,
     ITEM_TM_CLOSE_COMBAT,
+    ITEM_TM_SUPERCELL_SLAM,
 };
 
 static const u16 sCarePackageTMs7[] =

@@ -1,5 +1,50 @@
 # Crystal Imperium changelog
 
+## 0.25.0-experimental (2026-12-16)
+
+### Emerald Imperium's moves (DECISIONS.md D74)
+- "copy everything from emerald imperium": every move now has Emerald Imperium's type, power, accuracy, PP,
+  category and flags, from its official dex: 163 moves changed.
+  - Types: **Covet is Fairy**, Cut and Snap Trap Steel, Flash Electric, Jaw Lock Fighting.
+  - 40 moves hit harder: **Mud-Slap 40** (was 20), **Rock Smash 60** (40), Mega Drain 60, Cut 75, Leech Life 80,
+    Shadow Punch 80, Poison Fang 75, Needle Arm 95, Shadow Claw 80, Attack Order 120, Inferno and Supercell Slam
+    120, Blast Burn, Hydro Cannon and Frenzy Plant 160... 15 hit softer: Self-Destruct 100 and Explosion 150
+    (Heart & Soul had 200 and 250), Poison Sting 15 (30 in Heart & Soul), Roar of Time 80, Chloroblast 120,
+    Zippy Zap 50, Sparkly Swirl 95...
+  - 90 moves are now 100% accurate: Hyper Beam, Rock Slide, Play Rough, Draco Meteor, Leaf Storm, Overheat,
+    Icicle Crash, Fury Swipes, Slam, the starters' strongest moves...; Stone Edge and Power Whip 90%.
+  - Less PP for 21 moves: Substitute, Fake Out, Charm and the Protect family 5, Giga Drain 10...
+- New effects that go with them (Radical Red's, which Imperium follows):
+  - **Flash** is a 60-power special Electric attack that may lower Attack (50%).
+  - **Roar of Time** (80 power) forces the target out like Dragon Tail and needs no recharge.
+  - **Jaw Lock** traps only the target; **Ice Hammer** no longer lowers your Speed.
+  - **Zippy Zap**: 50 power, 5 PP, +1 priority, still a sure critical hit (as you asked in 0.19.0), no evasion
+    boost.
+  - **Chloroblast** costs a third of the damage dealt instead of half your HP.
+  - **Bitter Malice** and **Barb Barrage** double against any status condition; Bitter Malice may frostbite.
+  - **Rock Slide** flinches 20% of the time; **Springtide Storm** can't miss in rain.
+  - **Raging Bull** has its user's main type: Granbull's is Fairy.
+  - **Frostbite replaces freeze**, as in Imperium: Ice Beam, Blizzard and the rest may frostbite (1/16 of the HP
+    each turn, Sp. Atk halved) instead of freezing. Ice Heal and the Aspear Berry cure it, and their texts now
+    say so; its FRB icon shows in battle, in the party and on the summary screen.
+- The TM shops follow the new power: Leech Life needs 2 badges, Poison Fang 1, Shadow Claw 2 and Supercell Slam
+  6; the care packages give them at those points.
+- Not taken from Radical Red, as Imperium's dex doesn't have them: no recharge after a KO for the starters'
+  160-power moves, Razor Shell's critical hits, Frost Breath's freeze, ability changes.
+- Fairy moves are Fairy only with the challenge menu's FAIRY TYPES on (the default); off, Heart & Soul makes them
+  Normal (Covet too).
+
+### Wild Pokémon: the day's set and surprises (D75)
+- "I want to be a bit more surprised with what I find": with the randomizer on for wild Pokémon and MAP SEEDED
+  on (the default):
+  - **Each area's randomized Pokémon change every day.** They stay the same all day, so DexNav's list still
+    matches what you meet, and change at midnight. Before, an area kept the same Pokémon for the whole game.
+  - **One wild battle in ten is a surprise:** a Pokémon drawn afresh (within BALANCING, LEGENDARIES and GEN
+    SCOPE) that isn't on DexNav's list. In the grass, on the water and fishing.
+- For even more: GEN SCOPE is GEN 1-3 by default (Heart & Soul's); set it to GEN 1-9 at a PC's challenge viewer
+  for every generation, or turn MAP SEEDED off there for a new Pokémon in every battle.
+- Tests: `test/randomizer_wild.c` (new), `dexnav_randomizer` (30 battles: 3 surprises, the rest on DexNav's list).
+
 ## 0.24.0-experimental (2026-12-12)
 
 ### Harder: trained trainers, prediction for everyone, no badge boosts on NORMAL (DECISIONS.md D73)

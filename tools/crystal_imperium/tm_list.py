@@ -86,10 +86,28 @@ def read(path):
         return f.read()
 
 
+_IMPERIUM_MOVES = None
+
+
+def imperium_override(move, field):
+    """A field's value in src/data/moves_info_imperium.h (Emerald Imperium's move data, D74, at the end of
+    gMovesInfo when B_IMPERIUM_MOVE_DATA is on): the value the game uses, or None if it keeps its entry's."""
+    global _IMPERIUM_MOVES
+    if _IMPERIUM_MOVES is None:
+        config = read("include/config/battle.h")
+        on = re.search(r"(?m)^#define B_IMPERIUM_MOVE_DATA\s+TRUE\b", config)
+        _IMPERIUM_MOVES = read("src/data/moves_info_imperium.h") if on else ""
+    m = re.search(r"\[MOVE_" + move + r"\]\." + field + r"\s*=\s*(COMPOUND_STRING\(.*?\)|[^,]+),", _IMPERIUM_MOVES)
+    return m.group(1).strip() if m else None
+
+
 def move_power(moves_info, move):
     m = re.search(r"\[MOVE_" + move + r"\]\s*=\s*\{(.*?)\n    \},", moves_info, re.S)
     if not m:
         sys.exit(f"MOVE_{move} not found in src/data/moves_info.h")
+    override = imperium_override(move, "power")
+    if override is not None:
+        return int(override)
     body = m.group(1)
     p = re.search(r"\.power\s*=\s*([^,\n]+),", body)
     if not p:
@@ -171,6 +189,9 @@ class Glyphs:
 
 def move_description(moves_info, move):
     body = re.search(r"\[MOVE_" + move + r"\]\s*=\s*\{(.*?)\n    \},", moves_info, re.S).group(1)
+    override = imperium_override(move, "description")
+    if override is not None:  # D74's own description, or a shared one
+        body = f".description = {override},\n"
     m = re.search(r"\.description\s*=\s*COMPOUND_STRING\((.*?)\),\n", body, re.S)
     if not m:  # a shared description: the first definition, which is the one the config selects
         name = re.search(r"\.description\s*=\s*(\w+)", body).group(1)

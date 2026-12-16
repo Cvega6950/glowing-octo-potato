@@ -9,6 +9,10 @@
 //         evolutions; FALSE = draw from every generation.
 #define RANDOMIZER_DEFAULT_GEN_SCOPE_1_3       TRUE
 
+// Crystal Imperium (DECISIONS.md D75): with MAP SEEDED on, the share of wild battles (percent) that are a
+// surprise, a Pokemon drawn afresh instead of one of the area's Pokemon of the day (src/randomizer.c)
+#define WILD_SURPRISE_PERCENT                  10
+
 // The rest of these defines are only usable from C code
 #ifndef __ASSEMBLER__
 

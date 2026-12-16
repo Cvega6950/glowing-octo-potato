@@ -8,6 +8,7 @@
 | Generated data is current | `boss_teams.py --check`, `ace_trainers.py --check`, `care_packages.py --check`, `tm_list.py --check`, `trainer_tests.py --check` (in `tools/crystal_imperium/`) | The boss parties and boss list (with the teams made for a stage and their stages, the named Eviolite species and the raised items), the Ace Trainers' parties, scripts and map objects, the care package table and script, the TM list, the TM item data and the shop lists, and the `designed_species` play test match their sources. |
 | Imperium species data is current | `imperium_species.py --ei-dex index.js --check` (in `tools/crystal_imperium/`; `--report` lists what was left out) | The abilities, level-up learnsets, Egg Moves and TM and tutor lists match the official Emerald Imperium dex's script (`ei_dex.py`: a saved copy of `EI_DEX_URL`, SHA-256 `EI_DEX_SHA256`, D45). The file isn't in the repository, so CI doesn't run this. |
 | Imperium evolutions are current | `imperium_evolutions.py --ei-dex index.js --check` (in `tools/crystal_imperium/`; `--report` lists every change) | Every species' evolutions match the dex as D44 and D45 map them, with the forms they keep, and `EVOLUTIONS.md` matches the data. Like the species data, CI can't run it without the file. |
+| Imperium move data is current | `imperium_moves.py --ei-dex index.js --check` (in `tools/crystal_imperium/`; `--report` lists what was left alone) | Every move's type, power, accuracy, PP, category and flags match the dex's, as overrides in `src/data/moves_info_imperium.h`, with the effects that change with them (D74). Like the species data, CI can't run it without the file. |
 | ROM build | `make hns` | Compiles and links within ROM/EWRAM/IWRAM limits; gbafix writes a valid header. |
 | Play tests on mGBA | `tools/emurun/run_all.sh` | Real gameplay in libmgba from power-on: see below. |
 | Play tests on VBA-M (Delta's core) | `EMURUN_CORE=... tools/emurun/run_all.sh vbam` | The same tests on VBA-M at the commit Delta's GBA core pins. `tools/emurun/build_vbam_core.sh` builds the core. |
@@ -82,7 +83,7 @@ TESTS="Boss tracker"` passed 10 of 10; the sampled counts were 0.22.0's.
 | `dexnav_caught` | DexNav marks caught Pokémon (D52): Route 29's DexNav and the SELECT list with nothing caught, then the same frames with everything caught (CAUGHTALL): the first two land slots' lower-right corners and the list's first row (Bulbasaur) show the Poké Ball | **PASS** | **PASS** |
 | `dexnav_caves` | Dark Cave: DexNav is too dark before Flash; Flash from the party menu (HM05, Zephyr Badge) lights the whole cave and DexNav searches; a save made there with the old lit circle continues fully lit; Union Cave 1F: the DexNav Geodude stays on its tile, the battle starts, caught | **PASS** | **PASS** |
 | `dexnav_hidden` | Detector mode finds hidden Pokémon while walking; creeping up starts the battle | **PASS** (hidden_detected 4/12, hidden_battle 4/12) | **PASS** (hidden_detected 2/12, hidden_battle 2/12) |
-| `dexnav_randomizer` | Randomizer on for wild Pokémon (map-seeded): DexNav lists Route 29's randomized Pokémon, not Hoothoot and Rattata, and every battle is listed | **PASS** (unrandomized 2/2, random_not_listed 0/12) | **PASS** (unrandomized 2/2, random_not_listed 0/12) |
+| `dexnav_randomizer` | Randomizer on for wild Pokémon (map-seeded): DexNav lists Route 29's randomized Pokémon of the day, not Hoothoot and Rattata, and the battles are listed but for surprises (D75: one in ten; 1 to 8 of 30 accepted) | **PASS** (unrandomized 2/2, 30 battles, random_not_listed 3/30; 0/12 before 0.25.0) | **PASS** (unrandomized 2/2, random_not_listed 0/12, 0.24.0) |
 | `dexnav_surf` | New Bark Town: Tentacool registered from the water row; surfing up to the tile where it appeared, it stays there, the battle starts, caught | **PASS** | **PASS** |
 | `dexnav_water_match` | New Bark Town: the water row lists Tentacool and 3 Water-type Wild Variety Pokémon; every surfing battle is listed; fishing gives the town's fishing Pokémon or listed ones | **PASS** (fish_battles 9/10, fish 0/10, surf 5/12, surf_not_listed 0/12) | **PASS** (fish_battles 9/10, fish 0/10, surf 3/12, surf_not_listed 0/12) |
 | `dexnav_wild_match` | The Wild Variety pool holds 446 Pokémon, then 121 legends (D45). Route 29 (D42): DexNav lists its 5 own Pokémon (day and night) and 6 Wild Variety Pokémon at night, the next day and at noon alike; every battle is listed, and at night the day's Pokémon turn up too; a listed Wild Variety Pokémon is searched for and battled; an outbreak is listed and met | **PASS** (day_a 4/12, day_a_not_listed 0/12, day_a_day_pokemon 3/12, changed_on_day_b 0/12, day_b_not_listed 0/8, changed_at_noon 0/12, search_target 0/1, battle_target 0/1) | **PASS** (day_a 3/12, day_a_not_listed 0/12, day_a_day_pokemon 4/12, changed_on_day_b 0/12, day_b_not_listed 0/8, changed_at_noon 0/12, search_target 0/1, battle_target 0/1) |
@@ -285,10 +286,19 @@ Parts of it are (0.18.0, D60):
 - `make check BUILD=hns TESTS="*Imperium"` runs Crystal Imperium's own tests: the trainer AI's
   behaviours (`test/battle/ai/ai_imperium.c`, 12), the badge boosts
   (`test/battle/badge_boost_imperium.c`: on EASY only since 0.24.0, D73; one test over the three
-  difficulties) and, since 0.20.0 (D62), Zippy Zap
-  (`test/battle/pikachu_imperium.c`, 2: its sure critical hit, 80 power and +2 priority, and in
-  battle it goes first, is a critical hit whatever the roll and raises evasion; both fail without
-  the sure critical hit). All 15 pass.
+  difficulties), since 0.20.0 (D62) Zippy Zap (`test/battle/pikachu_imperium.c`, 2: since 0.25.0
+  Emerald Imperium's 50 power, 5 PP and +1 priority with the sure critical hit, and in battle it goes
+  first, is a critical hit whatever the roll and doesn't raise evasion), and since 0.25.0 (D74)
+  Emerald Imperium's moves (`test/battle/move_imperium.c`, 15: a sample of the numbers, Covet's Fairy
+  type and flags; Flash a special Electric attack lowering Attack half the time; Covet hitting a Ghost
+  type; Roar of Time moving last, dragging the target out and leaving no recharge; Granbull's Raging
+  Bull Fairy and Tauros's Normal; Jaw Lock trapping only the target; Ice Hammer keeping the user's
+  Speed; Bitter Malice and Barb Barrage doubling against paralysis, burn and sleep; Bitter Malice
+  frostbiting 30% of the time and Barb Barrage poisoning 30%; Ice Beam frostbiting, not freezing;
+  Chloroblast's recoil a third of the damage; Rock Slide flinching 20%; Springtide Storm hitting in
+  rain). They set Heart & Soul's FAIRY TYPES where they need it (the zeroed test save has it off) and
+  check the battle's state rather than its text, which Heart & Soul's battle messages don't match
+  (the engine's own Headbutt flinch test fails the same way). All 30 pass.
 - `make check BUILD=hns TESTS="Lab starters"` (0.19.0, D61) runs the three tests of PROF. ELM's
   balls (`test/lab_starters.c`): every generation's three are first stages of the grass, fire and
   water types in that order, and `GetStarterPokemon` gives the same; 0 (a game that never chose)
@@ -321,6 +331,10 @@ Parts of it are (0.18.0, D60):
   255 and lowers its EV from 100 to 90; with no friendship and no EV it still gives 255; at 255 a Pomeg Berry
   lowers HP EVs from 15 to 5 and 0, then changes nothing; a Golbat at 70 has no level-up evolution and after one
   Pomeg Berry evolves into Crobat; HP Up still raises friendship by a few points. All 6 pass.
+- `make check BUILD=hns TESTS="Randomizer"` (0.25.0, D75) also runs the four tests of `test/randomizer_wild.c`:
+  with MAP SEEDED a map's 12 slots give the same Pokémon twice on one day and 11 or more of them change the
+  next day; of 1,000 battles from one slot 60 to 140 are surprises (`WILD_SURPRISE_PERCENT` 10); with the wild
+  randomizer off every battle is the table's Pokémon. All 7 pass.
 - `make check BUILD=hns TESTS="Randomizer legendaries"` (0.22.0, D71) runs the three tests of
   `test/randomizer_legendaries.c`: with BALANCING on and LEGENDARIES off no Pokémon becomes a legendary over three
   seeds (mode `MON_EVOLUTION`); with both on some do (`MON_EVOLUTION_WITH_LEGENDARIES`), which they never did
@@ -333,6 +347,14 @@ Parts of it are (0.18.0, D60):
   move 252 HP, 6 Defense and 252 Speed and Bold; a nature and EVs from the team data are kept, and a
   full spread is left as it is. All 6 pass. The engine's five `Badge boost` tests set EASY since
   0.24.0, the only difficulty that still boosts; all 5 pass.
+- The engine's tests that use the moves whose effects changed or frostbite (35 files, by filename:
+  `make check BUILD=hns TESTS=test/battle/...c`), compared with 0.24.0's test build (0.25.0, D74): 339
+  passed there and 325 here. 19 more stop at an ASSUMPTION_FAIL because they assume the old data: Chloroblast's
+  cost of half the user's HP (10), Jaw Lock trapping both sides (and Covert Cloak and Shield Dust tests through
+  it), Barb Barrage doubling only against poison, and an accuracy below 100% (Micle Berry 3, an AI test). Two go
+  from PASS to FAIL by design: Wobbuffet's Raging Bull is Psychic now, so it hits the Gastly that test expects
+  it to miss, and an AI switching test whose Rhyhorn has Rock Smash, now 60 power, wins the 1v1 the test
+  expects it to lose. The freeze tests became frostbite tests (`B_USE_FROSTBITE`) and pass.
 - `make check BUILD=hns TESTS="Light Ball"` runs the engine's two Light Ball tests, which expect ×1.5
   on Pikachu's Attack and Sp. Atk since 0.20.0 (D62). Both pass.
 - `make check BUILD=hns TESTS="AI"` runs the expansion's 376 AI tests: 312 pass, and every test

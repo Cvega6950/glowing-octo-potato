@@ -118,6 +118,12 @@ static const u8 sGMaxOneBlowDescription[] = _(
     "G-max Urshifu attack.\n"
     "Ignores Max Guard.");
 
+#if B_IMPERIUM_MOVE_DATA
+// Crystal Imperium: moves_info_imperium.h, at the end, replaces some moves' type, power, accuracy, PP,
+// category, flags and effects with Emerald Imperium's (DECISIONS.md D74)
+#pragma GCC diagnostic push
+#pragma GCC diagnostic ignored "-Woverride-init"
+#endif
 const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
 {
     [MOVE_NONE] =
@@ -23154,4 +23160,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .ignoresProtect = TRUE,
         .battleAnimScript = gBattleAnimMove_GMaxRapidFlow,
     },
+
+#if B_IMPERIUM_MOVE_DATA
+    #include "moves_info_imperium.h"
+#endif
 };
+#if B_IMPERIUM_MOVE_DATA
+#pragma GCC diagnostic pop
+#endif
