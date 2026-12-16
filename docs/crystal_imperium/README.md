@@ -132,8 +132,8 @@ From the first step of a new game:
   screen (A on the skills page shows IVs and EVs).
 - **Emerald Imperium's TMs:** 198 reusable TMs. TM01–TM172 are Imperium's list in its order
   (without its two custom moves), TM173–TM198 the Heart & Soul TMs Imperium doesn't have.
-  **The care packages bring them, free:** the starting package the 71 with status moves and
-  moves under 70 power, then each Johto badge's package the next ones (44 with the first, 40
+  **The care packages bring them, free:** the starting package the 69 with status moves and
+  moves under 70 power, then each Johto badge's package the next ones (44 with the first, 42
   with the second, 18 with the third: Ice Beam, Thunderbolt, Flamethrower...), all 198 by the
   eighth. Every Poké Mart still has a TM clerk (¥100 a TM, Imperium's price) whose stock grows
   with every badge in the same steps, for anything you're missing or, with INFINITE TMS off,

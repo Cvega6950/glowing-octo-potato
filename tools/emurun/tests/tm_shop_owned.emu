@@ -1,6 +1,6 @@
 # Crystal Imperium play test: the TM shops leave out the TMs the player has (DECISIONS.md D43). With
 # Heart & Soul's INFINITE TMS (on by default) teaching never uses a TM up, so there is nothing to buy.
-# The Cherrygrove City Mart's TM clerk sells 71 TMs with no badges. With every TM in the TM case
+# The Cherrygrove City Mart's TM clerk sells 69 TMs with no badges (71 before 0.25.0, D74). With every TM in the TM case
 # but ten of those, and one of the ten in the PC, the list shows the other nine. A TM bought leaves
 # the list at once and the cursor stays on its row: the next TM, or CANCEL after the last one; the
 # scroll offset stays within the shorter list, and the scroll arrows go once it fits the window.
@@ -23,7 +23,7 @@ wait 120
 press A
 wait 90
 shot 01_nine_listed.png
-expect16 {sMartInfo+12} 71 seventy_one_on_sale
+expect16 {sMartInfo+12} 69 sixty_nine_on_sale
 !expect_buy_list(9, ["ITEM_TM_FALSE_SWIPE", "ITEM_TM_BRINE", "ITEM_TM_ENDURE", "ITEM_TM_EMBARGO", "ITEM_TM_PAYBACK", "ITEM_TM_RECYCLE", "ITEM_TM_AVALANCHE", "ITEM_TM_PSYCH_UP", "ITEM_TM_CAPTIVATE"], absent=["ITEM_TM_SNATCH", "ITEM_TM_FLIP_TURN", "ITEM_TM_SWAGGER"], label="nine")
 !expect_buy_cursor(0, 0, "ITEM_TM_FALSE_SWIPE", "start")
 !expect_buy_arrows(True, "start")
@@ -104,7 +104,7 @@ shot 09_cancel_left_list.png
 mash B 300
 !expect_money("MAX_MONEY - 400", "nothing_more_paid")
 
-# INFINITE TMS off: all 71 listed although the player has them, and one more Flip Turn can be bought
+# INFINITE TMS off: all 69 listed although the player has them, and one more Flip Turn can be bought
 !set_challenge_option("tx_Mode_InfiniteTMs", 0)
 press A
 wait 120
@@ -113,7 +113,7 @@ wait 120
 press A
 wait 90
 shot 10_used_up_tms_listed.png
-!expect_buy_list(71, ["ITEM_TM_FLIP_TURN", "ITEM_TM_ROAR"], label="consumable")
+!expect_buy_list(69, ["ITEM_TM_FLIP_TURN", "ITEM_TM_ROAR"], label="consumable")
 # Flip Turn: "How many?" 1, then "That'll be ¥100" YES, then "Here you go"
 press A
 wait 90
@@ -125,6 +125,6 @@ press A
 wait 60
 shot 11_second_flip_turn.png
 !expect_money("MAX_MONEY - 500", "paid_for_second_flip_turn")
-!expect_buy_list(71, ["ITEM_TM_FLIP_TURN", "ITEM_TM_ROAR"], label="consumable_after")
+!expect_buy_list(69, ["ITEM_TM_FLIP_TURN", "ITEM_TM_ROAR"], label="consumable_after")
 !expect_buy_cursor(0, 0, "ITEM_TM_FLIP_TURN", "consumable_after")
 mash B 300

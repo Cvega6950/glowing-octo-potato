@@ -1,7 +1,8 @@
 # Crystal Imperium play test: a TM clerk in every Poke Mart (DECISIONS.md D36), next to the mart's
 # clerk at (2,2), talked to across the counter from (4,2), and one at the Indigo Plateau shop. All
 # of them, and the Goldenrod Dept. Store 5F, sell the same TMs for the badges the player has
-# (data/scripts/tm_shop_hns.inc): 71 with none, 115 with one, 155 with two, ... all 198 with eight.
+# (data/scripts/tm_shop_hns.inc): 69 with none, 113 with one, 155 with two, ... all 198 with eight (71 and
+# 115 before 0.25.0, D74).
 # A TM bought in one leaves every list (D43).
 !new_game()
 !max_money()
@@ -19,8 +20,8 @@ shot 01_cherrygrove_welcome.png
 press A
 wait 90
 shot 02_cherrygrove_list.png
-expect16 {sMartInfo+12} 71 cherrygrove_no_badges
-!expect_buy_list(71, ["ITEM_TM_FLIP_TURN", "ITEM_TM_ROAR"], label="cherrygrove")
+expect16 {sMartInfo+12} 69 cherrygrove_no_badges
+!expect_buy_list(69, ["ITEM_TM_FLIP_TURN", "ITEM_TM_ROAR"], label="cherrygrove")
 mash B 300
 
 # Azalea Town Mart, two badges

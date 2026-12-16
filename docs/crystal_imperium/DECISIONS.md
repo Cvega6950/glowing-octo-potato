@@ -561,7 +561,7 @@ The user wants every Gen 1–9 Pokémon available on every route. Fitting ~1,000
   copied. Heart & Soul's own TM gifts and item balls are unchanged (same moves as before), and
   the Goldenrod Dept. Store 5F sells every TM, more with each badge tier:
   - from the start: status moves and moves below 70 power, plus Heart & Soul's own 5F stock
-    (71 TMs);
+    (71 TMs; 69 since 0.25.0, D74);
   - 3 badges: strong setup and hazard moves, multi-hit and variable-power moves, 70–89 power
     (155);
   - 6 badges: 90–109 power (178);
@@ -1108,7 +1108,7 @@ DexNav shows and that wild encounters draw from:
   behind its counter.
 - **What.** One shop (`EventScript_TMShop`, written by `tools/crystal_imperium/tm_list.py`)
   with a list for every badge count. From the start come status moves and moves below 70 power,
-  with Heart & Soul's own 5F stock (71 TMs). Then one band a badge: multi-hit and variable-power
+  with Heart & Soul's own 5F stock (71 TMs; since 0.25.0's move power, D74, 69 and 113 with the 1st). Then one band a badge: multi-hit and variable-power
   moves and 70–79 power with the 1st (115); strong setup and hazard moves and 80–89 with the 2nd
   (155); 90–99 with the 3rd, as Imperium's Lavaridge vendor (173); then 100–109 (178),
   110–119 (181), 120–129 (191), 130 and more (196), and Explosion and Misty Explosion with the
@@ -1953,7 +1953,7 @@ follows is the first build's; D45 lists what changed.)
   hazards, 80–89), 18 with the third (90–99: Ice Beam, Thunderbolt, Flamethrower), 5, 3, 10 and 5
   with the fourth to seventh, and Explosion and Misty Explosion with the eighth. All 198 by the
   eighth badge; the Champion's and the Kanto packages bring none. Each package's message ends
-  "and 71 TMs". The tiers are `tm_list.py`'s (`badges_needed`), so the packages and the shops can't
+  "and 71 TMs" (since 0.25.0, D74: 69, 44, 42, 18, 4, 3, 11, 5 and 2). The tiers are `tm_list.py`'s (`badges_needed`), so the packages and the shops can't
   disagree.
 - A TM the player has already (bought, found or given by a Gym Leader) isn't given again while TMs
   are reusable (INFINITE TMS, on by default). With INFINITE TMS off, where teaching uses a TM up,
@@ -3087,8 +3087,9 @@ follows is the first build's; D45 lists what changed.)
 - **Descriptions.** Imperium's text isn't copied (D2): the moves whose effect changed get descriptions written
   here; Roar of Time uses Circle Throw's.
 - **What follows the numbers.** The TM shops' badge tiers (`tm_list.py` reads the overrides): Leech Life moves
-  from 0 badges to 2, Poison Fang from 0 to 1, Shadow Claw from 1 to 2 and Supercell Slam from 4 to 6; the care
-  packages' TMs with them (`care_packages.py`). The trainer standard (`validate.py`, which reads the compiled
+  from 0 badges to 2, Poison Fang from 0 to 1, Shadow Claw from 1 to 2 and Supercell Slam from 4 to 6, so the shops sell 69 TMs with no badges
+  and 113 with one (71 and 115 before; `tm_clerk`, `tm_clerks`, `tm_shop` and `tm_shop_owned` count them); the care
+  packages' TMs with them (`care_packages.py`): 69, 44, 42, 18, 4, 3, 11, 5 and 2. The trainer standard (`validate.py`, which reads the compiled
   moves): 0 errors. Imperium's dex isn't in CI (its script stays out of the repository, as for
   `imperium_species.py`); the generated file is checked in and `--check` runs where the dex is saved.
 - **Heart & Soul's FAIRY TYPES** (a challenge option, on in a new game): off, every Fairy move becomes Normal or

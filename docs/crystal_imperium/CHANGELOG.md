@@ -28,7 +28,8 @@
     each turn, Sp. Atk halved) instead of freezing. Ice Heal and the Aspear Berry cure it, and their texts now
     say so; its FRB icon shows in battle, in the party and on the summary screen.
 - The TM shops follow the new power: Leech Life needs 2 badges, Poison Fang 1, Shadow Claw 2 and Supercell Slam
-  6; the care packages give them at those points.
+  6, so the shops sell 69 TMs from the start (71 before) and 113 with the first badge (115); the care packages
+  give them at those points (69 in the starting one).
 - Not taken from Radical Red, as Imperium's dex doesn't have them: no recharge after a KO for the starters'
   160-power moves, Razor Shell's critical hits, Frost Breath's freeze, ability changes.
 - Fairy moves are Fairy only with the challenge menu's FAIRY TYPES on (the default); off, Heart & Soul makes them

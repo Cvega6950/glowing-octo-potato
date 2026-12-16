@@ -1,7 +1,7 @@
 # Crystal Imperium play test: the Goldenrod Dept. Store 5F TM shop sells Emerald Imperium's TMs, more
-# with each badge (data/scripts/tm_shop_hns.inc, the same shop as every Poke Mart's TM clerk): 71
-# TMs with no badges (Heart & Soul's own stock among them), 115 with one, 173 with three, 191 with
-# six, all 198 with eight. The badge count decides, not FLAG_BADGE06_GET (Gyms 5-7 come in any
+# with each badge (data/scripts/tm_shop_hns.inc, the same shop as every Poke Mart's TM clerk): 69
+# TMs with no badges (Heart & Soul's own stock among them), 113 with one (71 and 115 before 0.25.0,
+# D74), 173 with three, 191 with six, all 198 with eight. The badge count decides, not FLAG_BADGE06_GET (Gyms 5-7 come in any
 # order). The list leaves out the TMs the player has (D43): TM03 Flip Turn once bought, then TM01
 # Focus Punch.
 !new_game()
@@ -18,16 +18,16 @@ wait 120
 press A
 wait 90
 shot 01_shop_menu.png
-expect16 {sMartInfo+12} 71 shop_tier0_count
+expect16 {sMartInfo+12} 69 shop_tier0_count
 press A
 wait 90
 shot 02_tier0_list.png
-!expect_buy_list(71, ["ITEM_TM_FLIP_TURN", "ITEM_TM_ROAR"], label="tier0")
+!expect_buy_list(69, ["ITEM_TM_FLIP_TURN", "ITEM_TM_ROAR"], label="tier0")
 # Buy the first TM: TM03 Flip Turn. It leaves the list
 !buy_one()
 shot 03_bought_tier0.png
 !expect_money("MAX_MONEY - 100", "paid_for_flip_turn")
-!expect_buy_list(70, ["ITEM_TM_ROAR", "ITEM_TM_TOXIC"], absent=["ITEM_TM_FLIP_TURN"], label="tier0_bought")
+!expect_buy_list(68, ["ITEM_TM_ROAR", "ITEM_TM_TOXIC"], absent=["ITEM_TM_FLIP_TURN"], label="tier0_bought")
 mash B 300
 !expect_bag_has("TMsHMs", "ITEM_TM_FLIP_TURN", "bought_flip_turn")
 
@@ -37,11 +37,11 @@ press A
 wait 120
 press A
 wait 90
-expect16 {sMartInfo+12} 115 shop_one_badge_count
+expect16 {sMartInfo+12} 113 shop_one_badge_count
 press A
 wait 90
 shot 04_one_badge_list.png
-!expect_buy_list(114, ["ITEM_TM_ROAR", "ITEM_TM_TOXIC"], absent=["ITEM_TM_FLIP_TURN"], label="shop_one_badge")
+!expect_buy_list(112, ["ITEM_TM_ROAR", "ITEM_TM_TOXIC"], absent=["ITEM_TM_FLIP_TURN"], label="shop_one_badge")
 mash B 300
 !set_flag("FLAG_BADGE02_GET")
 !set_flag("FLAG_BADGE03_GET")
