@@ -31,6 +31,10 @@ cartridge clock starts at a fixed time (2026-10-24 01:30 UTC, night in the game)
 with emulated time on both emulators. Battle results depend on the RNG, which depends on the
 code and on the emulator, so balance checks sample several battles and accept a range.
 
+0.25.1 ROM (SHA-1 `60a5cb6646de4d5942d94d99129b78038ac8d8ca`), 2026-12-16, the wild randomizer back to an area's
+Pokémon for the whole game, from every generation (D76): all 89 play tests pass on mGBA, with 0.25.0's sampled
+counts exactly; `dexnav_randomizer` is 0.24.0's again (12 battles, all listed). The `Randomizer` unit tests pass (7).
+
 0.25.0 ROM (SHA-1 `40a69fade556a4b720a6bc3176ba28eec6d48a61`), 2026-12-16, Emerald Imperium's moves (D74) and the
 wild Pokémon of the day (D75): on mGBA 85 of the 89 play tests passed as they were, on the ROM before Ice Heal's and
 the Aspear Berry's texts said frostbite (SHA-1 `7f1e178c9ed870ec8c57a36391dfc5d331930f42`, otherwise the same). The

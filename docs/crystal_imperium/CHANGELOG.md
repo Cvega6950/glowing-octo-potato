@@ -10,7 +10,7 @@
   1-3), with no filter on strength. For a save from before, set GEN SCOPE to GEN 1-9 at a PC's challenge viewer.
 - 0.25.0's moves are unchanged.
 - Tests: `test/randomizer_wild.c` rewritten (all 7 `Randomizer` tests pass), `dexnav_randomizer` back to
-  0.24.0's (12 battles, all listed).
+  0.24.0's (12 battles, all listed). All 89 play tests pass on mGBA, with 0.25.0's battle counts.
 
 ## 0.25.0-experimental (2026-12-16)
 
