@@ -11,6 +11,9 @@
 - 0.25.0's moves are unchanged.
 - Tests: `test/randomizer_wild.c` rewritten (all 7 `Randomizer` tests pass), `dexnav_randomizer` back to
   0.24.0's (12 battles, all listed). All 89 play tests pass on mGBA, with 0.25.0's battle counts.
+- `bosses_m3`: Jasmine faces a six built for her (Fire in Drought's sun), as Chuck and Pryce do. With 0.25.0's
+  moves the general six won 0 of 16 against her on VBA-M (CI) and 1 of 16 on mGBA; the new six won 13 of 16 on
+  mGBA. Her team is unchanged.
 
 ## 0.25.0-experimental (2026-12-16)
 

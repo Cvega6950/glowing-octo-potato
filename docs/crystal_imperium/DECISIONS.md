@@ -3147,3 +3147,7 @@ follows is the first build's; D45 lists what changed.)
   from one slot with the RNG moving are all its Pokémon; a new game's default is every generation, and 90 or more
   of 360 draws over 30 maps are Gen 4–9 Pokémon; with the randomizer off, the table's Pokémon), and
   `dexnav_randomizer` as in 0.24.0 (12 battles, all listed).
+- **`bosses_m3`'s Jasmine.** CI run 49872869840 (0.25.1's code) failed on VBA-M only there: with 0.25.0's
+  moves (D74) the prepared six won 0 of 16 against Jasmine (1 of 16 on mGBA; 1 and 2 of 32 on mGBA with two
+  game plans). Like Chuck and Pryce she is fought by a six built for her since then, Fire first in Drought's
+  sun: 27 of 32 on mGBA when built (BALANCE.md). The test changed, not Jasmine.

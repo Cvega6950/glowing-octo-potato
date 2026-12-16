@@ -532,6 +532,13 @@ no items). The regression's counts for both emulators are in TESTING.md.
   with the plan but no Lum Berry, 2 of 24. On VBA-M: Morty 6 of 24 (13), Jasmine 4 of 16 (7), Chuck 2
   of 8 (8; 5 of 8 on 0.24.0 before its Lum Berry was held), Pryce 4 of 16 (8), Clair 1 of 16 (10); Bugsy's
   naive six 7 of 40 (9), his game plan 16 of 40.
+  **0.25.0 and 0.25.1 (D74, D76):** with Emerald Imperium's moves the prepared six won 1 of 16 against Jasmine
+  on mGBA and 0 of 16 on VBA-M (CI run 49872869840), and 1 and 2 of 32 on mGBA with two game plans: its only
+  strong Fire move is Arcanine's, against six Steel types whose Spikes, Stealth Rock and Whirlwind wear it down.
+  Since 0.25.1 Jasmine, like Chuck and Pryce, is fought by a six built for her: Drought Ninetales (Life Orb),
+  Choice Specs Typhlosion, Choice Band Arcanine, Focus Sash Houndoom, No Guard Machamp (Expert Belt) and
+  Garchomp (Leftovers), Fire first and Fighting and Ground for Steelix. It won 27 of 32 on mGBA when built and
+  13 of 16 in `bosses_m3`. The other leaders' samples were 0.24.0's give or take two wins.
 
 - **The Elite Four** (`bosses_e4`, cap 56): with every Pokémon at 56 (0.7.0), the planned six
   without items lost all 8 tries to Will on mGBA; holding items from the first eight packages

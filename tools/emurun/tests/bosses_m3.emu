@@ -89,8 +89,8 @@ loadstate base.ss
 expectne8 {gBattleOutcome} 0 clair_resolved
 
 # Winnable with a well-built team. Since 0.7.0 every boss Pokemon is at the cap, and the player's
-# teams hold items from the care packages they have by then (DECISIONS.md D16). Morty, Jasmine
-# and Clair face the prepared six (prepared_team with items: Life Orb, Leftovers, Choice Specs,
+# teams hold items from the care packages they have by then (DECISIONS.md D16). Morty and Clair
+# (and Jasmine before 0.25.1, below) face the prepared six (prepared_team with items: Life Orb, Leftovers, Choice Specs,
 # Focus Sash, Choice Band, Expert Belt), Clair played naively (one move per Pokemon, no switching),
 # Morty and Jasmine with a game plan since the trainer standard (its Choice holders keep to one move
 # each): against Morty's Mega Gengar the naive line won 2 and 0 of 24 (mGBA, VBA-M), against
@@ -106,18 +106,38 @@ expectne8 {gBattleOutcome} 0 clair_resolved
 # the Mega Evolutions of the 5th-Gym versions and Clair happen (Morty's and the Burned Tower
 # rival's, new with the trainer standard,
 # aren't checked). The prepared six beat Morty about 1 time in 5 and Jasmine about 1 in 3, so eight tries
-# missed every win by chance about 18% and 4% of the time. (With the battle's per-frame random number
+# missed every win by chance about 18% and 4% of the time (Jasmine's six since 0.25.1: below). (With the battle's per-frame random number
 # advance switched off, the battle code before and after DECISIONS.md D40 plays the same battles
 # move for move: D40 only changes which random numbers a battle draws, not the odds.)
 loadstate base.ss
 !prepared_team(42, items=True)
 savestate prep42.ss
 !sample_battle("TRAINER_MORTY_1_HNS", "0,0,0,0,3,0", 24, 1, 24, "prep42.ss", plan={"SPECIES_MAROWAK_ALOLA": [(1, 0), (0, 0), (3, 0)], "SPECIES_SABLEYE": [(2, 0), (0, 0)], "SPECIES_MISDREAVUS": [(0, 0), (4, 3)], "SPECIES_DRIFBLIM": [(5, 0), (0, 0), (4, 3)], "SPECIES_MIMIKYU": [(3, 0), (1, 0)], "SPECIES_GENGAR": [(3, 0), (0, 0)], "SPECIES_GENGAR_MEGA": [(3, 0), (0, 0)]})
+# Jasmine: since 0.25.1 a six built for her, Fire in Drought's sun with Fighting and Ground for
+# Steelix. With 0.25.0's moves (DECISIONS.md D74: Steelix's Rock Slide and Mawile's Play Rough
+# never miss) the prepared six won 1 of 16 on mGBA and 0 of 16 on VBA-M, and 1 and 2 of 32 on
+# mGBA with two game plans (0.24.0: 2 and 4 of 16): its only strong Fire move is Arcanine's, against
+# six Steel types whose Spikes, Stealth Rock and Whirlwind wear it down. This six won 27 of 32 on
+# mGBA when built; the Choice holders keep to one move each.
 loadstate base.ss
-!prepared_team(50, items=True)
-savestate prep50.ss
+!give_mon_complex("SPECIES_NINETALES", 50, "NATURE_TIMID", 1, ['MOVE_FLAMETHROWER', 'MOVE_EXTRASENSORY', 'MOVE_NASTY_PLOT', 'MOVE_WILL_O_WISP'])
+!give_mon_complex("SPECIES_TYPHLOSION", 50, "NATURE_MODEST", 0, ['MOVE_FLAMETHROWER', 'MOVE_ERUPTION', 'MOVE_FOCUS_BLAST', 'MOVE_EXTRASENSORY'])
+!give_mon_complex("SPECIES_ARCANINE", 50, "NATURE_ADAMANT", 0, ['MOVE_FLARE_BLITZ', 'MOVE_EXTREME_SPEED', 'MOVE_CLOSE_COMBAT', 'MOVE_WILD_CHARGE'])
+!give_mon_complex("SPECIES_HOUNDOOM", 50, "NATURE_TIMID", 0, ['MOVE_FLAMETHROWER', 'MOVE_DARK_PULSE', 'MOVE_SLUDGE_BOMB', 'MOVE_NASTY_PLOT'])
+!give_mon_complex("SPECIES_MACHAMP", 50, "NATURE_ADAMANT", 1, ['MOVE_DYNAMIC_PUNCH', 'MOVE_CLOSE_COMBAT', 'MOVE_KNOCK_OFF', 'MOVE_STONE_EDGE'])
+!give_mon_complex("SPECIES_GARCHOMP", 50, "NATURE_JOLLY", 1, ['MOVE_EARTHQUAKE', 'MOVE_FIRE_FANG', 'MOVE_DRAGON_CLAW', 'MOVE_SWORDS_DANCE'])
+!hold_item("ITEM_LIFE_ORB", 0)
+!hold_item("ITEM_CHOICE_SPECS", 1)
+!hold_item("ITEM_CHOICE_BAND", 2)
+!hold_item("ITEM_FOCUS_SASH", 3)
+!hold_item("ITEM_EXPERT_BELT", 4)
+!hold_item("ITEM_LEFTOVERS", 5)
+!expect_party_item("gPlayerParty", 0, "ITEM_LIFE_ORB", "jasmine_six_ninetales_life_orb")
+!expect_party_item("gPlayerParty", 1, "ITEM_CHOICE_SPECS", "jasmine_six_typhlosion_choice_specs")
+!expect_party_item("gPlayerParty", 5, "ITEM_LEFTOVERS", "jasmine_six_garchomp_leftovers")
+savestate jasmine50.ss
 seenreset
-!sample_battle("TRAINER_JASMINE_1_HNS", "1,2,2,0,0,2", 16, 1, 16, "prep50.ss", plan={"SPECIES_SKARMORY": [(5, 0), (4, 0), (2, 2)], "SPECIES_MAGNEZONE": [(4, 0), (2, 2), (5, 2)], "SPECIES_BRONZONG": [(4, 0), (2, 2), (0, 0)], "SPECIES_MAWILE": [(4, 0), (3, 0), (2, 2)], "SPECIES_SCIZOR": [(4, 0), (2, 2), (3, 2)], "SPECIES_STEELIX": [(1, 0), (5, 2), (4, 0), (3, 0)], "SPECIES_STEELIX_MEGA": [(1, 0), (5, 2), (4, 0), (3, 0)]})
+!sample_battle("TRAINER_JASMINE_1_HNS", "0,0,0,0,1,0", 16, 1, 16, "jasmine50.ss", plan={"SPECIES_SKARMORY": [(1, 0), (0, 0), (3, 0)], "SPECIES_MAGNEZONE": [(1, 0), (0, 0), (3, 0), (4, 1)], "SPECIES_BRONZONG": [(1, 0), (0, 0), (3, 0)], "SPECIES_MAWILE": [(1, 0), (0, 0), (3, 0)], "SPECIES_SCIZOR": [(1, 0), (0, 0), (2, 0)], "SPECIES_STEELIX": [(1, 0), (0, 0), (4, 1), (5, 0)], "SPECIES_STEELIX_MEGA": [(1, 0), (0, 0), (4, 1), (5, 0)]})
 !expect_const_seen("SPECIES_STEELIX_MEGA", "jasmine_mega_steelix")
 
 # Chuck: Psychic, Flying and Fairy attackers (Talonflame with a Lum Berry against Breloom's Spore)
