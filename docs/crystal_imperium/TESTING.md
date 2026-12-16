@@ -93,7 +93,7 @@ TESTS="Boss tracker"` passed 10 of 10; the sampled counts were 0.22.0's.
 | `dexnav_caught` | DexNav marks caught Pokémon (D52): Route 29's DexNav and the SELECT list with nothing caught, then the same frames with everything caught (CAUGHTALL): the first two land slots' lower-right corners and the list's first row (Bulbasaur) show the Poké Ball | **PASS** | **PASS** |
 | `dexnav_caves` | Dark Cave: DexNav is too dark before Flash; Flash from the party menu (HM05, Zephyr Badge) lights the whole cave and DexNav searches; a save made there with the old lit circle continues fully lit; Union Cave 1F: the DexNav Geodude stays on its tile, the battle starts, caught | **PASS** | **PASS** |
 | `dexnav_hidden` | Detector mode finds hidden Pokémon while walking; creeping up starts the battle | **PASS** (hidden_detected 4/12, hidden_battle 4/12) | **PASS** (hidden_detected 2/12, hidden_battle 2/12) |
-| `dexnav_randomizer` | Randomizer on for wild Pokémon (map-seeded): DexNav lists Route 29's randomized Pokémon of the day, not Hoothoot and Rattata, and the battles are listed but for surprises (D75: one in ten; 1 to 8 of 30 accepted) | **PASS** (unrandomized 2/2, 30 battles, random_not_listed 3/30; 0/12 before 0.25.0) | **PASS** (unrandomized 2/2, random_not_listed 0/12, 0.24.0) |
+| `dexnav_randomizer` | Randomizer on for wild Pokémon (map-seeded): DexNav lists Route 29's randomized Pokémon, not Hoothoot and Rattata, and every battle is listed (0.25.0's surprise battles, D75, are gone since 0.25.1, D76) | **PASS** (unrandomized 2/2, random_not_listed 0/12) | **PASS** (unrandomized 2/2, random_not_listed 0/12) |
 | `dexnav_surf` | New Bark Town: Tentacool registered from the water row; surfing up to the tile where it appeared, it stays there, the battle starts, caught | **PASS** | **PASS** |
 | `dexnav_water_match` | New Bark Town: the water row lists Tentacool and 3 Water-type Wild Variety Pokémon; every surfing battle is listed; fishing gives the town's fishing Pokémon or listed ones | **PASS** (fish_battles 9/10, fish 0/10, surf 5/12, surf_not_listed 0/12) | **PASS** (fish_battles 9/10, fish 0/10, surf 3/12, surf_not_listed 0/12) |
 | `dexnav_wild_match` | The Wild Variety pool holds 446 Pokémon, then 121 legends (D45). Route 29 (D42): DexNav lists its 5 own Pokémon (day and night) and 6 Wild Variety Pokémon at night, the next day and at noon alike; every battle is listed, and at night the day's Pokémon turn up too; a listed Wild Variety Pokémon is searched for and battled; an outbreak is listed and met | **PASS** (day_a 4/12, day_a_not_listed 0/12, day_a_day_pokemon 3/12, changed_on_day_b 0/12, day_b_not_listed 0/8, changed_at_noon 0/12, search_target 0/1, battle_target 0/1) | **PASS** (day_a 3/12, day_a_not_listed 0/12, day_a_day_pokemon 4/12, changed_on_day_b 0/12, day_b_not_listed 0/8, changed_at_noon 0/12, search_target 0/1, battle_target 0/1) |
@@ -341,10 +341,11 @@ Parts of it are (0.18.0, D60):
   255 and lowers its EV from 100 to 90; with no friendship and no EV it still gives 255; at 255 a Pomeg Berry
   lowers HP EVs from 15 to 5 and 0, then changes nothing; a Golbat at 70 has no level-up evolution and after one
   Pomeg Berry evolves into Crobat; HP Up still raises friendship by a few points. All 6 pass.
-- `make check BUILD=hns TESTS="Randomizer"` (0.25.0, D75) also runs the four tests of `test/randomizer_wild.c`:
-  with MAP SEEDED a map's 12 slots give the same Pokémon twice on one day and 11 or more of them change the
-  next day; of 1,000 battles from one slot 60 to 140 are surprises (`WILD_SURPRISE_PERCENT` 10); with the wild
-  randomizer off every battle is the table's Pokémon. All 7 pass.
+- `make check BUILD=hns TESTS="Randomizer"` (0.25.1, D76) also runs the four tests of `test/randomizer_wild.c`:
+  with MAP SEEDED a map's 12 slots keep their Pokémon on days 5, 6 and 300; 1,000 battles from one slot, the
+  RNG moving between them, are all its Pokémon (no surprises); a new game's GEN SCOPE is every generation and
+  90 or more of 360 draws over 30 maps are Gen 4–9 Pokémon; with the wild randomizer off every battle is the
+  table's Pokémon. All 7 pass.
 - `make check BUILD=hns TESTS="Randomizer legendaries"` (0.22.0, D71) runs the three tests of
   `test/randomizer_legendaries.c`: with BALANCING on and LEGENDARIES off no Pokémon becomes a legendary over three
   seeds (mode `MON_EVOLUTION`); with both on some do (`MON_EVOLUTION_WITH_LEGENDARIES`), which they never did

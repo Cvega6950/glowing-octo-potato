@@ -5,8 +5,6 @@
 #include "new_game.h"
 #include "item.h"
 #include "event_data.h"
-#include "random.h"
-#include "rtc.h"
 #include "constants/flags.h"
 #include "field_control_avatar.h"
 #include "pokemon.h"
@@ -1037,39 +1035,19 @@ u16 RandomizeMon(enum RandomizerReason reason, enum RandomizerSpeciesMode mode, 
     }
 }
 
-// Crystal Imperium (DECISIONS.md D75): with MAP SEEDED on, an encounter slot's Pokemon is the day's: the same
-// all day, so DexNav's list and the battles agree (D42), and another one the next day (the RTC day counter:
-// the real clock or Heart & Soul's fake one, which the overworld keeps up to date). Before 0.25.0 a slot kept
-// one Pokemon for the whole game.
 u16 RandomizeWildEncounter(u16 species, u8 mapNum, u8 mapGroup, enum WildPokemonArea area, u8 slot)
 {
     if (RandomizerFeatureEnabled(RANDOMIZE_WILD_MON))
     {
         u32 seed;
         if (gSaveBlock3Ptr->challengeSettings.tx_Random_MapBased)
-            seed = GetRandomizerSeed() ^ (mapGroup << 24 | mapNum << 16 | area << 8 | slot)
-                 ^ ((u32)(u16)gLocalTime.days * 0x9E3779B1);
+            seed = GetRandomizerSeed() ^ (mapGroup << 24 | mapNum << 16 | area << 8 | slot);
         else
             seed = Random32();
         return RandomizeMon(RANDOMIZER_REASON_WILD_ENCOUNTER, GetRandomizerOption(RANDOMIZER_OPTION_SPECIES_MODE), seed, species);
     }
 
     return species;
-}
-
-// Crystal Imperium (D75): the Pokemon of a wild battle (grass, water, fishing). With MAP SEEDED on and CHAOS
-// off, WILD_SURPRISE_PERCENT of them are a surprise: a Pokemon drawn afresh as the options allow (BALANCING's
-// group, LEGENDARIES, GEN SCOPE), not one of the day's that DexNav lists. The others are the slot's Pokemon of
-// the day. The roll and the draw use the game's RNG, as the encounter's own rolls do (the second RNG only moves
-// in battle, so every step until the next battle would roll the same). Without MAP SEEDED, or with CHAOS, every
-// battle is already a new random Pokemon.
-u16 RandomizeWildBattleMon(u16 species, u8 mapNum, u8 mapGroup, enum WildPokemonArea area, u8 slot)
-{
-    if (RandomizerFeatureEnabled(RANDOMIZE_WILD_MON) && gSaveBlock3Ptr->challengeSettings.tx_Random_MapBased
-     && !IsChaosMode() && Random() % 100 < WILD_SURPRISE_PERCENT)
-        return RandomizeMon(RANDOMIZER_REASON_WILD_ENCOUNTER, GetRandomizerOption(RANDOMIZER_OPTION_SPECIES_MODE), Random32(), species);
-
-    return RandomizeWildEncounter(species, mapNum, mapGroup, area, slot);
 }
 
 

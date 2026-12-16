@@ -3100,6 +3100,9 @@ follows is the first build's; D45 lists what changed.)
 
 ## D75. Wild Pokémon: the day's set and surprises
 
+- **Taken out in 0.25.1** at the user's request (D76): each area keeps its randomized Pokémon for the whole game
+  again, and there are no surprise battles.
+
 - The user: "also make the randomizer for wild pokemon more robust I want to be a bit more surprised with what I
   find".
 - **Why it wasn't.** With Heart & Soul's randomizer on for wild Pokémon, MAP SEEDED (on by default) gave each of an
@@ -3124,3 +3127,23 @@ follows is the first build's; D45 lists what changed.)
 - Evidence: `test/randomizer_wild.c` (4 tests: a slot's Pokémon is the same all day; 11 or 12 of a map's 12 slots
   change the next day; 60 to 140 of 1,000 battles are surprises; with the randomizer off a battle is the table's
   Pokémon), `dexnav_randomizer` (Route 29's randomized list; battles are listed but for surprises).
+
+## D76. Wild randomizer: the same Pokémon all game, every generation (0.25.1)
+
+- The user, after 0.25.0: "I don't want the wild people to change every time, the surprise part I don't like it
+  all, just wanted better Pokémon randomized that's all". Asked what "better" should mean (strong lines only,
+  strong lines from every generation, fully evolved only, or just every generation), they chose every
+  generation.
+- **D75 is taken out.** With MAP SEEDED on, an encounter slot keeps one randomized Pokémon for the whole game
+  again (seeded by the randomizer seed, the map and the slot, as before 0.25.0), and every wild battle is one of
+  the area's Pokémon that DexNav lists. `RandomizeWildBattleMon` and `WILD_SURPRISE_PERCENT` are gone, and MAP
+  SEEDED's description is Heart & Soul's again.
+- **A new game's GEN SCOPE is GEN 1-9** (`RANDOMIZER_DEFAULT_GEN_SCOPE_1_3` FALSE; Heart & Soul's default was
+  GEN 1-3): the randomizer draws from every generation, with no filter on strength. BALANCING still matches
+  evolution stages and LEGENDARIES still decides legendaries. A save from before keeps its GEN SCOPE, which is
+  LOCK_FREE: it can be set to GEN 1-9 at a PC's challenge viewer. The One-Type Challenge's starters follow GEN
+  SCOPE as before, so with that challenge a new game can offer starters from every generation.
+- Tests: `test/randomizer_wild.c` (an area's 12 slots keep their Pokémon on days 5, 6 and 300; 1,000 battles
+  from one slot with the RNG moving are all its Pokémon; a new game's default is every generation, and 90 or more
+  of 360 draws over 30 maps are Gen 4–9 Pokémon; with the randomizer off, the table's Pokémon), and
+  `dexnav_randomizer` as in 0.24.0 (12 battles, all listed).

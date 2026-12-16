@@ -1,5 +1,17 @@
 # Crystal Imperium changelog
 
+## 0.25.1-experimental (2026-12-16)
+
+### Wild randomizer: the same Pokémon all game, every generation (DECISIONS.md D76)
+- "I don't want the wild people to change every time, the surprise part I don't like it all, just wanted better
+  Pokémon randomized": 0.25.0's daily change and surprise battles are gone. With MAP SEEDED on (the default),
+  each area keeps its randomized Pokémon for the whole game again, and every wild battle is one DexNav lists.
+- **New games randomize from every generation:** GEN SCOPE starts at GEN 1-9 (Heart & Soul's default was GEN
+  1-3), with no filter on strength. For a save from before, set GEN SCOPE to GEN 1-9 at a PC's challenge viewer.
+- 0.25.0's moves are unchanged.
+- Tests: `test/randomizer_wild.c` rewritten (all 7 `Randomizer` tests pass), `dexnav_randomizer` back to
+  0.24.0's (12 battles, all listed).
+
 ## 0.25.0-experimental (2026-12-16)
 
 ### Emerald Imperium's moves (DECISIONS.md D74)

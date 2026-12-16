@@ -7,11 +7,9 @@
 // Default for the challenge menu's GEN SCOPE row on a new game.
 // TRUE  = restrict the randomizer to Gen 1-3 families and their cross-gen
 //         evolutions; FALSE = draw from every generation.
-#define RANDOMIZER_DEFAULT_GEN_SCOPE_1_3       TRUE
-
-// Crystal Imperium (DECISIONS.md D75): with MAP SEEDED on, the share of wild battles (percent) that are a
-// surprise, a Pokemon drawn afresh instead of one of the area's Pokemon of the day (src/randomizer.c)
-#define WILD_SURPRISE_PERCENT                  10
+// Crystal Imperium (DECISIONS.md D76): every generation since 0.25.1, at the user's request (Heart & Soul's
+// default was GEN 1-3).
+#define RANDOMIZER_DEFAULT_GEN_SCOPE_1_3       FALSE
 
 // The rest of these defines are only usable from C code
 #ifndef __ASSEMBLER__

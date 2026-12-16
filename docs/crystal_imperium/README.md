@@ -4,7 +4,7 @@ The Johto and Kanto adventure of **Pokémon Heart & Soul** (a Gen 2 remake on th
 pokeemerald-expansion GBA engine), rebuilt around the team building, quality of life and
 competitive difficulty of **Pokémon Emerald Imperium**, with every Gen 1–9 Pokémon catchable.
 
-> **Status: in development (0.25.0-experimental).** The full Heart & Soul story is in and playable.
+> **Status: in development (0.25.1-experimental).** The full Heart & Soul story is in and playable.
 > All the systems listed below work and are tested in an emulator. Every trainer fights at your
 > level cap (on NORMAL and HARD with Emerald Imperium's boss AI, move and switch prediction, and
 > trained Pokémon: full EVs and a nature), every boss from the rival to Red, rematches and postgame included,
@@ -53,8 +53,7 @@ From the first step of a new game:
     Variety Pokémon and three hidden ones. The list is the same at every hour and every day:
     an area's morning, day and night Pokémon are all there, and all of them turn up at any
     time. What you run into in the grass or on the water is on the list (with Heart & Soul's
-    randomizer on, the day's randomized Pokémon are, but for a surprise one battle in ten). Pick
-    any of them: A searches, R registers.
+    randomizer on, the randomized Pokémon are). Pick any of them: A searches, R registers.
   - SELECT lists **every** Gen 1–9 Pokémon (all 1,074: every evolution stage, regional
     forms, Legendaries), and you can search for any of them anywhere. LEFT/RIGHT jump 100.
   - Walk or run up to a Pokémon found by searching to battle it: no sneaking needed. It stays
@@ -280,7 +279,7 @@ Emerald Imperium's custom Megas (D58), every designed trainer team brought to th
 standard (D59: 193 of the 234 redesigned, the other 41 already met it), Emerald Imperium's trainer
 AI (D60), any generation's starters (D61), a Pikachu that keeps its stats and Zippy Zap's critical
 hit but one-shots fewer of the Elite Four (D62), the PC's RAISE TO LV. CAP (D63), Emerald Imperium's
-moves (D74) and a wild randomizer with the day's Pokémon and surprises (D75).
+moves (D74) and a wild randomizer that draws from every generation (D76).
 
 **Not done yet:** a full story playthrough; a test on a real iPhone; Imperium-style teams for
 Heart & Soul's other ordinary trainers (they keep their own teams, at your level cap, evolved,

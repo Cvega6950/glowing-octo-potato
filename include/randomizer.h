@@ -108,7 +108,6 @@ u16 RandomizeMon(enum RandomizerReason reason, enum RandomizerSpeciesMode mode, 
 u16 RandomizeMonBaseForm(enum RandomizerReason reason, enum RandomizerSpeciesMode mode, u32 seed, u16 species);
 
 u16 RandomizeWildEncounter(u16 species, u8 mapNum, u8 mapGroup, enum WildPokemonArea area, u8 slot);
-u16 RandomizeWildBattleMon(u16 species, u8 mapNum, u8 mapGroup, enum WildPokemonArea area, u8 slot);
 
 bool32 IsRandomizationPossible(u16 tableSpecies, u16 matchSpecies);
 
