@@ -46,6 +46,14 @@
   for every generation, or turn MAP SEEDED off there for a new Pokémon in every battle.
 - Tests: `test/randomizer_wild.c` (new), `dexnav_randomizer` (30 battles: 3 surprises, the rest on DexNav's list).
 
+### Results
+- On mGBA 85 of the 89 play tests passed as they were. The four TM shop tests (`tm_clerk`, `tm_clerks`, `tm_shop`,
+  `tm_shop_owned`) count 69 and 113 TMs now and pass.
+- The sampled boss battles stayed in their ranges with the new moves (0.24.0's in brackets): Morty 1 in 24 (2),
+  Jasmine 1 in 16 (2), Chuck 4 in 8 (2), Pryce 5 in 16 (4), Clair 2 in 16 (1); Koga 1 in 8 (1), Will 5 in 8 (4),
+  Bruno 6 in 12 (5), Karen 1 in 18 (1), Lance 3 in 24 (5); Blue 8 in 16 (8), Red 8 in 24 (8), Bugsy's game plan
+  14 in 40 (16), Whitney 0 in 24 (0).
+
 ## 0.24.0-experimental (2026-12-12)
 
 ### Harder: trained trainers, prediction for everyone, no badge boosts on NORMAL (DECISIONS.md D73)
