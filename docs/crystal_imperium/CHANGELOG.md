@@ -14,6 +14,8 @@
 - `bosses_m3`: Jasmine faces a six built for her (Fire in Drought's sun), as Chuck and Pryce do. With 0.25.0's
   moves the general six won 0 of 16 against her on VBA-M (CI) and 1 of 16 on mGBA; the new six won 13 of 16 on
   mGBA. Her team is unchanged.
+- CI (run 49919991737) passes on both emulators: all 89 play tests on VBA-M too, Jasmine 16 of 16 there; the
+  other sampled battles stayed in range (TESTING.md has the counts).
 
 ## 0.25.0-experimental (2026-12-16)
 

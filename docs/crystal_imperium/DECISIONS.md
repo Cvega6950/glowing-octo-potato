@@ -3150,4 +3150,5 @@ follows is the first build's; D45 lists what changed.)
 - **`bosses_m3`'s Jasmine.** CI run 49872869840 (0.25.1's code) failed on VBA-M only there: with 0.25.0's
   moves (D74) the prepared six won 0 of 16 against Jasmine (1 of 16 on mGBA; 1 and 2 of 32 on mGBA with two
   game plans). Like Chuck and Pryce she is fought by a six built for her since then, Fire first in Drought's
-  sun: 27 of 32 on mGBA when built (BALANCE.md). The test changed, not Jasmine.
+  sun: 27 of 32 on mGBA when built, 16 of 16 on VBA-M in CI run 49919991737 (BALANCE.md). The test changed,
+  not Jasmine.

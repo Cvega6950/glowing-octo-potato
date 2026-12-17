@@ -538,7 +538,7 @@ no items). The regression's counts for both emulators are in TESTING.md.
   Since 0.25.1 Jasmine, like Chuck and Pryce, is fought by a six built for her: Drought Ninetales (Life Orb),
   Choice Specs Typhlosion, Choice Band Arcanine, Focus Sash Houndoom, No Guard Machamp (Expert Belt) and
   Garchomp (Leftovers), Fire first and Fighting and Ground for Steelix. It won 27 of 32 on mGBA when built and
-  13 of 16 in `bosses_m3`. The other leaders' samples were 0.24.0's give or take two wins.
+  13 of 16 in `bosses_m3` (16 of 16 on VBA-M, CI run 49919991737). The other leaders' samples were 0.24.0's give or take two wins.
 
 - **The Elite Four** (`bosses_e4`, cap 56): with every Pokémon at 56 (0.7.0), the planned six
   without items lost all 8 tries to Will on mGBA; holding items from the first eight packages
