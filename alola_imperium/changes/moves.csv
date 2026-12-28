@@ -1,0 +1,147 @@
+﻿Move,change
+Double Slap,accuracy 85 to 100
+Cut,type Normal to Steel; power 50 to 75; accuracy 95 to 100; pp 30 to 25
+Fly,accuracy 95 to 100
+Slam,accuracy 75 to 100
+Fury Attack,power 15 to 20; accuracy 85 to 100
+Take Down,accuracy 85 to 100
+Pin Missile,accuracy 95 to 100
+Hyper Beam,accuracy 90 to 100
+Submission,accuracy 80 to 100
+Absorb,power 20 to 25
+Mega Drain,power 40 to 60
+Razor Leaf,accuracy 95 to 100
+Rock Throw,accuracy 90 to 100
+Self-Destruct,power 200 to 100
+Leech Life,pp 10 to 15
+Lovely Kiss,accuracy 75 to 85
+Explosion,power 250 to 150
+Fury Swipes,accuracy 80 to 100
+Bonemerang,accuracy 90 to 100
+Rock Slide,accuracy 90 to 100; flinch 30 to 20
+Hyper Fang,accuracy 90 to 100
+Tri Attack,power 80 to 90
+Substitute,pp 10 to 5
+Triple Kick,power 10 to 20
+Aeroblast,accuracy 95 to 100
+Mud-Slap,quality 6 to 0; power 20 to 40; stat1 6 to 0; stages1 -1 to 0; chance1 100 to 0
+Octazooka,quality 6 to 0; accuracy 85 to 100; stat1 6 to 0; stages1 -1 to 0; chance1 50 to 0
+Icy Wind,accuracy 95 to 100
+Bone Rush,accuracy 90 to 100
+Charm,pp 20 to 5
+Swagger,accuracy 85 to 90
+Steel Wing,accuracy 90 to 100
+Metal Claw,accuracy 95 to 100
+Rock Smash,power 40 to 60
+Fake Out,pp 10 to 5
+Arm Thrust,power 15 to 25
+Luster Purge,power 70 to 85; pp 5 to 10
+Mist Ball,power 70 to 85; pp 5 to 10
+Feather Dance,pp 15 to 5
+Blaze Kick,accuracy 90 to 100
+Needle Arm,power 60 to 95
+Poison Fang,power 50 to 75
+Crush Claw,accuracy 95 to 100
+Blast Burn,power 150 to 160; accuracy 90 to 100
+Hydro Cannon,power 150 to 160; accuracy 90 to 100
+Air Cutter,accuracy 95 to 100
+Overheat,accuracy 90 to 100
+Rock Tomb,accuracy 95 to 100
+Shadow Punch,power 60 to 80
+Sky Uppercut,accuracy 90 to 100
+Muddy Water,power 90 to 95; stat1 6 to 3; chance1 30 to 40
+Frenzy Plant,power 150 to 160; accuracy 90 to 100
+Mud Shot,accuracy 95 to 100
+Poison Tail,power 50 to 60
+Covet,type Normal to Fairy
+Rock Blast,accuracy 90 to 100
+Psycho Boost,accuracy 90 to 100
+Hammer Arm,accuracy 90 to 100
+Aqua Tail,accuracy 90 to 100
+Air Slash,accuracy 95 to 100
+Dragon Rush,flinch 20 to 30
+Giga Impact,accuracy 90 to 100
+Shadow Claw,power 70 to 80
+Thunder Fang,accuracy 95 to 100
+Ice Fang,accuracy 95 to 100
+Fire Fang,accuracy 95 to 100
+Mud Bomb,quality 6 to 0; accuracy 85 to 100; stat1 6 to 0; stages1 -1 to 0; chance1 30 to 0
+Zen Headbutt,accuracy 90 to 100
+Mirror Shot,accuracy 85 to 100
+Draco Meteor,accuracy 90 to 100
+Leaf Storm,accuracy 90 to 100
+Power Whip,accuracy 85 to 90
+Rock Wrecker,accuracy 90 to 100
+Stone Edge,accuracy 80 to 90
+Chatter,power 65 to 80
+Charge Beam,accuracy 90 to 100; chance1 70 to 100
+Attack Order,power 90 to 120
+Head Smash,accuracy 80 to 85
+Double Hit,accuracy 90 to 100
+Spacial Rend,accuracy 95 to 100
+Dark Void,accuracy 50 to 80
+Low Sweep,power 65 to 60
+Circle Throw,accuracy 90 to 100
+Inferno,power 100 to 120
+Frost Breath,accuracy 90 to 100
+Dragon Tail,accuracy 90 to 100
+Electroweb,accuracy 95 to 100
+Drill Run,accuracy 95 to 100
+Dual Chop,accuracy 90 to 100
+Razor Shell,quality 6 to 0; accuracy 95 to 100; crit stage 0 to 1; stat1 2 to 0; stages1 -1 to 0; chance1 50 to 0
+Leaf Tornado,quality 6 to 0; accuracy 90 to 100; stat1 6 to 0; stages1 -1 to 0; chance1 50 to 0
+Night Daze,quality 6 to 0; power 85 to 95; accuracy 95 to 100; stat1 6 to 0; stages1 -1 to 0; chance1 40 to 0
+Tail Slap,accuracy 85 to 100
+Gear Grind,accuracy 85 to 100
+Glaciate,accuracy 95 to 100
+Ice Burn,accuracy 90 to 100
+Snarl,accuracy 95 to 100
+Icicle Crash,accuracy 90 to 100
+Flying Press,accuracy 95 to 100
+Mat Block,pp 10 to 5
+Belch,accuracy 90 to 100
+Ion Deluge,pp 25 to 5
+Parabolic Charge,power 65 to 75
+Play Rough,accuracy 90 to 100
+King’s Shield,pp 10 to 5
+Diamond Storm,category 1 to 2; accuracy 95 to 100
+Steam Eruption,power 110 to 120; accuracy 95 to 100
+Spiky Shield,pp 10 to 5
+Light of Ruin,accuracy 90 to 100
+Baneful Bunker,pp 10 to 5
+Ice Hammer,quality 7 to 0; accuracy 90 to 100; stat1 5 to 0; stages1 -1 to 0; chance1 100 to 0
+High Horsepower,accuracy 95 to 100
+Revelation Dance,power 90 to 100
+Dragon Hammer,power 90 to 100
+Fleur Cannon,accuracy 90 to 100
+Nature’s Madness,accuracy 90 to 100
+Snipe Shot,power 80 to 70; crit stage 1 to 2
+Strange Steam,accuracy 95 to 100
+Obstruct,pp 10 to 5
+Meteor Assault,power 150 to 160
+Steel Beam,accuracy 95 to 100
+Scale Shot,accuracy 90 to 100
+Meteor Beam,accuracy 90 to 100
+Shell Side Arm,power 90 to 100
+Grassy Glide,power 55 to 60
+Skitter Smack,accuracy 90 to 100
+Dual Wingbeat,accuracy 90 to 100
+Psyshield Bash,accuracy 90 to 100
+Springtide Storm,accuracy 80 to 90
+Mystical Power,accuracy 90 to 100
+Chloroblast,power 150 to 120; accuracy 95 to 100; pp 5 to 15
+Mountain Gale,power 100 to 120; accuracy 85 to 90
+Triple Arrows,pp 10 to 15
+Bleakwind Storm,accuracy 80 to 90
+Wildbolt Storm,accuracy 80 to 90
+Sandsear Storm,accuracy 80 to 90
+Silk Trap,pp 10 to 5
+Spin Out,power 100 to 110
+Triple Dive,power 30 to 40; accuracy 95 to 90
+Ruination,accuracy 90 to 100
+Pounce,power 50 to 60
+Twin Beam,power 40 to 50
+Matcha Gotcha,accuracy 90 to 100
+Burning Bulwark,pp 10 to 5
+Mighty Cleave,power 95 to 90
+Supercell Slam,power 100 to 120

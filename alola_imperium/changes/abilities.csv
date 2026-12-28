@@ -1,0 +1,441 @@
+﻿Pokemon,ability 1 before,ability 2 before,hidden before,ability 1 now,ability 2 now,hidden now
+Pidgey,Keen Eye,Tangled Feet,Big Pecks,Frisk,Frisk,No Guard
+Pidgeotto,Keen Eye,Tangled Feet,Big Pecks,Frisk,Frisk,No Guard
+Pidgeot,Keen Eye,Tangled Feet,Big Pecks,Frisk,Frisk,No Guard
+Spearow,Keen Eye,Keen Eye,Sniper,Frisk,Technician,Sniper
+Fearow,Keen Eye,Keen Eye,Sniper,Frisk,Technician,Sniper
+Ekans,Intimidate,Shed Skin,Unnerve,Intimidate,Shed Skin,Corrosion
+Arbok,Intimidate,Shed Skin,Unnerve,Intimidate,Shed Skin,Strong Jaw
+Nidoran,Poison Point,Rivalry,Hustle,Poison Touch,Rivalry,Hustle
+Nidorina,Poison Point,Rivalry,Hustle,Poison Touch,Rivalry,Hustle
+Nidoqueen,Poison Point,Rivalry,Sheer Force,Poison Touch,Rivalry,Sheer Force
+Nidoran,Poison Point,Rivalry,Hustle,Poison Touch,Rivalry,Hustle
+Nidorino,Poison Point,Rivalry,Hustle,Poison Touch,Rivalry,Hustle
+Nidoking,Poison Point,Rivalry,Sheer Force,Poison Touch,Rivalry,Sheer Force
+Wigglytuff,Cute Charm,Competitive,Frisk,Sheer Force,Competitive,Frisk
+Zubat,Inner Focus,Inner Focus,Infiltrator,Infiltrator,Sniper,Corrosion
+Golbat,Inner Focus,Inner Focus,Infiltrator,Infiltrator,Sniper,Corrosion
+Golduck,Damp,Cloud Nine,Swift Swim,Swift Swim,Cloud Nine,Neuroforce
+Rapidash,Run Away,Flash Fire,Flame Body,Reckless,Flash Fire,Flame Body
+Farfetch’d,Keen Eye,Inner Focus,Defiant,Frisk,Inner Focus,Sharpness
+Doduo,Run Away,Early Bird,Tangled Feet,Run Away,Early Bird,Run Away
+Dodrio,Run Away,Early Bird,Tangled Feet,Rock Head,Early Bird,Rock Head
+Dewgong,Thick Fat,Hydration,Ice Body,Thick Fat,Ice Scales,Ice Body
+Muk,Stench,Sticky Hold,Poison Touch,Regenerator,Sticky Hold,Poison Touch
+Gengar,Cursed Body,Cursed Body,Cursed Body,Levitate,Levitate,Levitate
+Drowzee,Insomnia,Forewarn,Inner Focus,Insomnia,Bad Dreams,Psychic Surge
+Hypno,Insomnia,Forewarn,Inner Focus,Insomnia,Bad Dreams,Psychic Surge
+Voltorb,Soundproof,Static,Aftermath,Soundproof,Static,Galvanize
+Electrode,Soundproof,Static,Aftermath,Soundproof,Static,Galvanize
+Cubone,Rock Head,Lightning Rod,Battle Armor,Rock Head,Battle Armor,Battle Armor
+Marowak,Rock Head,Lightning Rod,Battle Armor,Rock Head,Battle Armor,Battle Armor
+Hitmonlee,Limber,Reckless,Unburden,Unburden,Reckless,Unburden
+Hitmonchan,Keen Eye,Iron Fist,Inner Focus,Frisk,Iron Fist,Inner Focus
+Koffing,Levitate,Levitate,Levitate,Levitate,Neutralizing Gas,Levitate
+Weezing,Levitate,Levitate,Levitate,Levitate,Neutralizing Gas,Toxic Debris
+Chansey,Natural Cure,Serene Grace,Healer,Natural Cure,Serene Grace,Natural Cure
+Seadra,Poison Point,Sniper,Damp,Poison Touch,Sniper,Damp
+Goldeen,Swift Swim,Water Veil,Lightning Rod,Lightning Rod,Water Veil,Rain Dish
+Seaking,Swift Swim,Water Veil,Lightning Rod,Lightning Rod,Water Veil,Rain Dish
+Mr. Mime,Soundproof,Filter,Technician,Soundproof,Filter,Misty Surge
+Jynx,Oblivious,Forewarn,Dry Skin,Dry Skin,Dry Skin,Dry Skin
+Electabuzz,Static,Static,Vital Spirit,Static,Vital Spirit,Iron Fist
+Magmar,Flame Body,Flame Body,Vital Spirit,Flame Body,Magma Armor,Vital Spirit
+Magikarp,Swift Swim,Swift Swim,Rattled,Swift Swim,Swift Swim,Hydration
+Lapras,Water Absorb,Shell Armor,Hydration,Water Absorb,Hydration,Water Absorb
+Eevee,Run Away,Adaptability,Anticipation,Run Away,Adaptability,Run Away
+Flareon,Flash Fire,Flash Fire,Guts,Flash Fire,Flash Fire,Toxic Boost
+Kabuto,Swift Swim,Battle Armor,Weak Armor,Weak Armor,Battle Armor,Swift Swim
+Kabutops,Swift Swim,Battle Armor,Weak Armor,Sharpness,Sharpness,Swift Swim
+Articuno,Pressure,Pressure,Snow Cloak,Pressure,Pressure,Shield Dust
+Meganium,Overgrow,Overgrow,Leaf Guard,Overgrow,Overgrow,Triage
+Typhlosion,Blaze,Blaze,Flash Fire,Flash Fire,Flash Fire,Flash Fire
+Totodile,Torrent,Torrent,Sheer Force,Sheer Force,Sheer Force,Strong Jaw
+Croconaw,Torrent,Torrent,Sheer Force,Sheer Force,Sheer Force,Strong Jaw
+Feraligatr,Torrent,Torrent,Sheer Force,Sheer Force,Sheer Force,Strong Jaw
+Sentret,Run Away,Keen Eye,Frisk,Run Away,Frisk,Run Away
+Furret,Run Away,Keen Eye,Frisk,Adaptability,Frisk,Adaptability
+Hoothoot,Insomnia,Keen Eye,Tinted Lens,Tinted Lens,Frisk,Insomnia
+Noctowl,Insomnia,Keen Eye,Tinted Lens,Tinted Lens,Frisk,Insomnia
+Ledyba,Swarm,Early Bird,Rattled,Swarm,Early Bird,Swarm
+Ledian,Swarm,Early Bird,Iron Fist,Swarm,Iron Fist,Swarm
+Ariados,Swarm,Insomnia,Sniper,Swarm,No Guard,Sniper
+Crobat,Inner Focus,Inner Focus,Infiltrator,Infiltrator,Sniper,Corrosion
+Bellossom,Chlorophyll,Chlorophyll,Healer,Chlorophyll,Chlorophyll,Chlorophyll
+Sudowoodo,Sturdy,Rock Head,Rattled,Sturdy,Rock Head,Sturdy
+Jumpluff,Chlorophyll,Leaf Guard,Infiltrator,Chlorophyll,Leaf Guard,Aerilate
+Unown,Levitate,Levitate,Levitate,Levitate,Levitate,Simple
+Girafarig,Inner Focus,Early Bird,Sap Sipper,Sap Sipper,Early Bird,Inner Focus
+Dunsparce,Serene Grace,Run Away,Rattled,Serene Grace,Run Away,Serene Grace
+Snubbull,Intimidate,Run Away,Rattled,Intimidate,Strong Jaw,Defiant
+Granbull,Intimidate,Quick Feet,Rattled,Intimidate,Strong Jaw,Rattled
+Qwilfish,Poison Point,Swift Swim,Intimidate,Toxic Debris,Swift Swim,Intimidate
+Scizor,Swarm,Technician,Light Metal,Swarm,Technician,Swarm
+Shuckle,Sturdy,Gluttony,Contrary,Sturdy,Solid Rock,Contrary
+Sneasel,Inner Focus,Keen Eye,Pickpocket,Inner Focus,Frisk,Infiltrator
+Teddiursa,Pickup,Quick Feet,Honey Gather,Pickup,Quick Feet,Unnerve
+Magcargo,Magma Armor,Flame Body,Weak Armor,Simple,Flame Body,Weak Armor
+Swinub,Oblivious,Snow Cloak,Thick Fat,Oblivious,Oblivious,Thick Fat
+Piloswine,Oblivious,Snow Cloak,Thick Fat,Oblivious,Oblivious,Thick Fat
+Corsola,Hustle,Natural Cure,Regenerator,Hustle,Regenerator,Hustle
+Remoraid,Hustle,Sniper,Moody,Hustle,Sniper,Skill Link
+Octillery,Suction Cups,Sniper,Moody,Mega Launcher,Sniper,Skill Link
+Delibird,Vital Spirit,Hustle,Insomnia,Vital Spirit,Hustle,Refrigerate
+Skarmory,Keen Eye,Sturdy,Weak Armor,Frisk,Sturdy,Weak Armor
+Donphan,Sturdy,Sturdy,Sand Veil,Sturdy,Sturdy,Technician
+Stantler,Intimidate,Frisk,Sap Sipper,Intimidate,Reckless,Sap Sipper
+Smeargle,Own Tempo,Technician,Moody,Own Tempo,Technician,Own Tempo
+Smoochum,Oblivious,Forewarn,Hydration,Oblivious,Oblivious,Hydration
+Elekid,Static,Static,Vital Spirit,Static,Vital Spirit,Iron Fist
+Magby,Flame Body,Flame Body,Vital Spirit,Flame Body,Magma Armor,Vital Spirit
+Blissey,Natural Cure,Serene Grace,Healer,Natural Cure,Serene Grace,Natural Cure
+Torchic,Blaze,Blaze,Speed Boost,Blaze,Early Bird,Speed Boost
+Combusken,Blaze,Blaze,Speed Boost,Blaze,Early Bird,Speed Boost
+Blaziken,Blaze,Blaze,Speed Boost,Blaze,Early Bird,Speed Boost
+Poochyena,Run Away,Quick Feet,Rattled,Run Away,Quick Feet,Moxie
+Mightyena,Intimidate,Quick Feet,Moxie,Intimidate,Strong Jaw,Moxie
+Cascoon,Shed Skin,Shed Skin,Shed Skin,Shed Skin,Shed Skin,Run Away
+Seedot,Chlorophyll,Early Bird,Pickpocket,Chlorophyll,Early Bird,Infiltrator
+Nuzleaf,Chlorophyll,Early Bird,Pickpocket,Chlorophyll,Early Bird,Infiltrator
+Shiftry,Chlorophyll,Early Bird,Pickpocket,Chlorophyll,Wind Rider,Infiltrator
+Swellow,Guts,Guts,Scrappy,Guts,Guts,Aerilate
+Wingull,Keen Eye,Hydration,Rain Dish,Frisk,Rain Dish,Hydration
+Pelipper,Keen Eye,Drizzle,Rain Dish,Frisk,Rain Dish,Drizzle
+Whismur,Soundproof,Soundproof,Rattled,Soundproof,Oblivious,Scrappy
+Loudred,Soundproof,Soundproof,Scrappy,Soundproof,Scrappy,Punk Rock
+Exploud,Soundproof,Soundproof,Scrappy,Soundproof,Scrappy,Punk Rock
+Skitty,Cute Charm,Normalize,Wonder Skin,Cute Charm,Wonder Skin,Wonder Skin
+Delcatty,Cute Charm,Normalize,Wonder Skin,Cute Charm,Wonder Skin,Wonder Skin
+Sableye,Keen Eye,Stall,Prankster,Frisk,Frisk,Prankster
+Meditite,Pure Power,Pure Power,Telepathy,Huge Power,Huge Power,Telepathy
+Medicham,Pure Power,Pure Power,Telepathy,Huge Power,Huge Power,Telepathy
+Manectric,Static,Lightning Rod,Minus,Static,Lightning Rod,Intimidate
+Plusle,Plus,Plus,Lightning Rod,Plus,Lightning Rod,Transistor
+Minun,Minus,Minus,Volt Absorb,Minus,Galvanize,Volt Absorb
+Volbeat,Illuminate,Swarm,Prankster,Prankster,Illuminate,Prankster
+Roselia,Natural Cure,Poison Point,Leaf Guard,Natural Cure,Poison Touch,Leaf Guard
+Swalot,Liquid Ooze,Sticky Hold,Gluttony,Liquid Ooze,Sticky Hold,Magic Guard
+Wailord,Water Veil,Oblivious,Pressure,Water Veil,Multiscale,Pressure
+Torkoal,White Smoke,Drought,Shell Armor,White Smoke,Shell Armor,Drought
+Spinda,Own Tempo,Tangled Feet,Contrary,Own Tempo,Own Tempo,Contrary
+Vibrava,Levitate,Levitate,Levitate,Levitate,Compound Eyes,Tinted Lens
+Flygon,Levitate,Levitate,Levitate,Levitate,Compound Eyes,Tinted Lens
+Cacnea,Sand Veil,Sand Veil,Water Absorb,Sand Veil,Water Absorb,Sand Rush
+Cacturne,Sand Veil,Sand Veil,Water Absorb,Sand Veil,Water Absorb,Sand Rush
+Zangoose,Immunity,Immunity,Toxic Boost,Tough Claws,Tough Claws,Toxic Boost
+Seviper,Shed Skin,Shed Skin,Infiltrator,Merciless,Shed Skin,Infiltrator
+Barboach,Oblivious,Anticipation,Hydration,Hydration,Hydration,Oblivious
+Whiscash,Oblivious,Anticipation,Hydration,Hydration,Hydration,Water Bubble
+Anorith,Battle Armor,Battle Armor,Swift Swim,Battle Armor,Skill Link,Swift Swim
+Armaldo,Battle Armor,Battle Armor,Swift Swim,Battle Armor,Skill Link,Swift Swim
+Kecleon,Color Change,Color Change,Protean,Protean,Protean,Protean
+Shuppet,Insomnia,Frisk,Cursed Body,Insomnia,Frisk,Wandering Spirit
+Banette,Insomnia,Frisk,Cursed Body,Insomnia,Frisk,Wandering Spirit
+Tropius,Chlorophyll,Solar Power,Harvest,Chlorophyll,Wind Rider,Harvest
+Snorunt,Inner Focus,Ice Body,Moody,Inner Focus,Ice Body,Refrigerate
+Glalie,Inner Focus,Ice Body,Moody,Inner Focus,Ice Body,Refrigerate
+Walrein,Thick Fat,Ice Body,Oblivious,Thick Fat,Ice Body,Fur Coat
+Clamperl,Shell Armor,Shell Armor,Rattled,Shell Armor,Shell Armor,Hydration
+Huntail,Swift Swim,Swift Swim,Water Veil,Intimidate,Intimidate,Defiant
+Gorebyss,Swift Swim,Swift Swim,Hydration,Dazzling,Dazzling,Regenerator
+Luvdisc,Swift Swim,Swift Swim,Hydration,Swift Swim,Swift Swim,Soul-Heart
+Beldum,Clear Body,Clear Body,Light Metal,Clear Body,Clear Body,Magnet Pull
+Metang,Clear Body,Clear Body,Light Metal,Clear Body,Clear Body,Tough Claws
+Metagross,Clear Body,Clear Body,Light Metal,Clear Body,Clear Body,Tough Claws
+Regirock,Clear Body,Clear Body,Sturdy,Clear Body,Clear Body,Solid Rock
+Regice,Clear Body,Clear Body,Ice Body,Clear Body,Clear Body,Filter
+Registeel,Clear Body,Clear Body,Light Metal,Clear Body,Clear Body,Clear Body
+Turtwig,Overgrow,Overgrow,Shell Armor,Shell Armor,Rock Head,Shell Armor
+Grotle,Overgrow,Overgrow,Shell Armor,Shell Armor,Rock Head,Shell Armor
+Torterra,Overgrow,Overgrow,Shell Armor,Shell Armor,Rock Head,Shell Armor
+Starly,Keen Eye,Keen Eye,Reckless,Frisk,Frisk,Reckless
+Bidoof,Simple,Unaware,Moody,Simple,Unaware,Simple
+Bibarel,Simple,Unaware,Moody,Simple,Unaware,Simple
+Kricketot,Shed Skin,Shed Skin,Run Away,Technician,Technician,Technician
+Kricketune,Swarm,Swarm,Technician,Technician,Technician,Technician
+Budew,Natural Cure,Poison Point,Leaf Guard,Natural Cure,Poison Touch,Leaf Guard
+Roserade,Natural Cure,Poison Point,Technician,Natural Cure,Poison Touch,Technician
+Bastiodon,Sturdy,Sturdy,Soundproof,Dauntless Shield,Dauntless Shield,Soundproof
+Wormadam,Anticipation,Anticipation,Overcoat,Overcoat,Overcoat,Overcoat
+Combee,Honey Gather,Honey Gather,Hustle,Swarm,Swarm,Hustle
+Vespiquen,Pressure,Pressure,Unnerve,Queenly Majesty,Queenly Majesty,Unnerve
+Pachirisu,Run Away,Pickup,Volt Absorb,Prankster,Pickup,Volt Absorb
+Buizel,Swift Swim,Swift Swim,Water Veil,Water Veil,Water Veil,Technician
+Floatzel,Swift Swim,Swift Swim,Water Veil,Water Veil,Water Veil,Technician
+Buneary,Run Away,Klutz,Limber,Run Away,Run Away,Limber
+Lopunny,Cute Charm,Klutz,Limber,Cute Charm,Cute Charm,Limber
+Glameow,Limber,Own Tempo,Keen Eye,Limber,Own Tempo,Frisk
+Stunky,Stench,Aftermath,Keen Eye,Stench,Aftermath,Frisk
+Skuntank,Stench,Aftermath,Keen Eye,Stench,Aftermath,Frisk
+Bonsly,Sturdy,Rock Head,Rattled,Sturdy,Sturdy,Rock Head
+Chatot,Keen Eye,Tangled Feet,Big Pecks,Punk Rock,Punk Rock,Frisk
+Spiritomb,Pressure,Pressure,Infiltrator,Pressure,Pressure,Intimidate
+Hippopotas,Sand Stream,Sand Stream,Sand Force,Sand Stream,Sand Force,Sand Stream
+Hippowdon,Sand Stream,Sand Stream,Sand Force,Sand Stream,Sand Force,Sand Stream
+Skorupi,Battle Armor,Sniper,Keen Eye,Battle Armor,Sniper,Frisk
+Drapion,Battle Armor,Sniper,Keen Eye,Battle Armor,Sniper,Frisk
+Croagunk,Anticipation,Dry Skin,Poison Touch,Dry Skin,Dry Skin,Poison Touch
+Toxicroak,Anticipation,Dry Skin,Poison Touch,Dry Skin,Dry Skin,Poison Touch
+Lumineon,Swift Swim,Storm Drain,Water Veil,Dazzling,Storm Drain,Water Veil
+Snover,Snow Warning,Snow Warning,Soundproof,Snow Warning,Ice Body,Soundproof
+Abomasnow,Snow Warning,Snow Warning,Soundproof,Snow Warning,Slush Rush,Soundproof
+Weavile,Pressure,Pressure,Pickpocket,Pressure,Pressure,Infiltrator
+Lickilicky,Own Tempo,Oblivious,Cloud Nine,Own Tempo,Unaware,Cloud Nine
+Electivire,Motor Drive,Motor Drive,Vital Spirit,Motor Drive,Vital Spirit,Iron Fist
+Magmortar,Flame Body,Flame Body,Vital Spirit,Flame Body,Quick Draw,Mega Launcher
+Leafeon,Leaf Guard,Leaf Guard,Chlorophyll,Leaf Guard,Sap Sipper,Chlorophyll
+Glaceon,Snow Cloak,Snow Cloak,Ice Body,Ice Body,Ice Body,Slush Rush
+Mamoswine,Oblivious,Snow Cloak,Thick Fat,Oblivious,Oblivious,Thick Fat
+Probopass,Sturdy,Magnet Pull,Sand Force,Sturdy,Magnet Pull,Levitate
+Dusknoir,Pressure,Pressure,Frisk,Pressure,Pressure,Hustle
+Froslass,Snow Cloak,Snow Cloak,Cursed Body,Ice Body,Ice Body,Stakeout
+Regigigas,Slow Start,Slow Start,Slow Start,Slow Start,Slow Start,Comatose
+Emboar,Blaze,Blaze,Reckless,Blaze,Reckless,Reckless
+Oshawott,Torrent,Torrent,Shell Armor,Torrent,Shell Armor,Torrent
+Dewott,Torrent,Torrent,Shell Armor,Torrent,Shell Armor,Torrent
+Samurott,Torrent,Torrent,Shell Armor,Torrent,Shell Armor,Sharpness
+Patrat,Run Away,Keen Eye,Analytic,Analytic,No Guard,Frisk
+Watchog,Illuminate,Keen Eye,Analytic,Analytic,No Guard,Frisk
+Liepard,Limber,Unburden,Prankster,Moxie,Unburden,Prankster
+Munna,Forewarn,Synchronize,Telepathy,Synchronize,Synchronize,Telepathy
+Musharna,Forewarn,Synchronize,Telepathy,Synchronize,Synchronize,Unaware
+Pidove,Big Pecks,Super Luck,Rivalry,Frisk,Super Luck,Rivalry
+Tranquill,Big Pecks,Super Luck,Rivalry,Frisk,Super Luck,Rivalry
+Unfezant,Big Pecks,Super Luck,Rivalry,Frisk,Super Luck,Rivalry
+Blitzle,Lightning Rod,Motor Drive,Sap Sipper,Lightning Rod,Sap Sipper,Flare Boost
+Zebstrika,Lightning Rod,Motor Drive,Sap Sipper,Lightning Rod,Sap Sipper,Flare Boost
+Woobat,Unaware,Klutz,Simple,Unaware,Unaware,Simple
+Swoobat,Unaware,Klutz,Simple,Unaware,Unaware,Simple
+Audino,Healer,Regenerator,Klutz,Regenerator,Regenerator,Regenerator
+Throh,Guts,Inner Focus,Mold Breaker,Guts,Technician,Mold Breaker
+Sawk,Sturdy,Inner Focus,Mold Breaker,Sturdy,Inner Focus,Contrary
+Leavanny,Swarm,Chlorophyll,Overcoat,Swarm,Chlorophyll,Sharpness
+Venipede,Poison Point,Swarm,Speed Boost,Poison Touch,Swarm,Speed Boost
+Whirlipede,Poison Point,Swarm,Speed Boost,Poison Touch,Swarm,Speed Boost
+Scolipede,Poison Point,Swarm,Speed Boost,Poison Touch,Swarm,Speed Boost
+Maractus,Water Absorb,Chlorophyll,Storm Drain,Water Absorb,Chlorophyll,Grassy Surge
+Scraggy,Shed Skin,Moxie,Intimidate,Shed Skin,Intimidate,Moxie
+Scrafty,Shed Skin,Moxie,Intimidate,Shed Skin,Intimidate,Moxie
+Yamask,Mummy,Mummy,Mummy,Mummy,Mummy,Shadow Shield
+Cofagrigus,Mummy,Mummy,Mummy,Mummy,Mummy,Shadow Shield
+Ducklett,Keen Eye,Big Pecks,Hydration,Frisk,Frisk,Hydration
+Swanna,Keen Eye,Big Pecks,Hydration,Frisk,Frisk,No Guard
+Vanillite,Ice Body,Snow Cloak,Weak Armor,Ice Body,Slush Rush,Weak Armor
+Vanillish,Ice Body,Snow Cloak,Weak Armor,Ice Body,Slush Rush,Weak Armor
+Emolga,Static,Static,Motor Drive,Motor Drive,Motor Drive,Lightning Rod
+Frillish,Water Absorb,Cursed Body,Damp,Water Absorb,Damp,Water Bubble
+Jellicent,Water Absorb,Cursed Body,Damp,Water Absorb,Damp,Water Bubble
+Alomomola,Healer,Hydration,Regenerator,Hydration,Hydration,Regenerator
+Ferrothorn,Iron Barbs,Iron Barbs,Anticipation,Iron Barbs,Iron Barbs,Iron Barbs
+Klinklang,Plus,Minus,Clear Body,Clear Body,Clear Body,Steely Spirit
+Beheeyem,Telepathy,Synchronize,Analytic,Analytic,Synchronize,Analytic
+Litwick,Flash Fire,Flame Body,Infiltrator,Flash Fire,Flame Body,Shadow Tag
+Lampent,Flash Fire,Flame Body,Infiltrator,Flash Fire,Flame Body,Shadow Tag
+Chandelure,Flash Fire,Flame Body,Infiltrator,Flash Fire,Flame Body,Shadow Tag
+Cubchoo,Snow Cloak,Slush Rush,Rattled,Slush Rush,Slush Rush,Swift Swim
+Beartic,Snow Cloak,Slush Rush,Swift Swim,Slush Rush,Slush Rush,Swift Swim
+Accelgor,Hydration,Sticky Hold,Unburden,Hydration,Unburden,Sheer Force
+Stunfisk,Static,Limber,Sand Veil,Static,Water Absorb,Sand Veil
+Golett,Iron Fist,Klutz,No Guard,Iron Fist,Iron Fist,No Guard
+Golurk,Iron Fist,Klutz,No Guard,Iron Fist,Iron Fist,No Guard
+Rufflet,Keen Eye,Sheer Force,Hustle,Frisk,Sheer Force,Hustle
+Braviary,Keen Eye,Sheer Force,Defiant,Frisk,Sheer Force,Defiant
+Vullaby,Big Pecks,Overcoat,Weak Armor,Frisk,Overcoat,Weak Armor
+Mandibuzz,Big Pecks,Overcoat,Weak Armor,Frisk,Overcoat,Weak Armor
+Cobalion,Justified,Justified,Justified,Justified,Justified,Sharpness
+Terrakion,Justified,Justified,Justified,Justified,Justified,Sharpness
+Virizion,Justified,Justified,Justified,Justified,Justified,Sharpness
+Keldeo,Justified,Justified,Justified,Justified,Justified,Sharpness
+Chespin,Overgrow,Overgrow,Bulletproof,Bulletproof,Bulletproof,Iron Barbs
+Quilladin,Overgrow,Overgrow,Bulletproof,Bulletproof,Bulletproof,Iron Barbs
+Chesnaught,Overgrow,Overgrow,Bulletproof,Bulletproof,Bulletproof,Iron Barbs
+Fennekin,Blaze,Blaze,Magician,Blaze,Blaze,Magic Guard
+Braixen,Blaze,Blaze,Magician,Blaze,Blaze,Magic Guard
+Delphox,Blaze,Blaze,Magician,Blaze,Blaze,Magic Guard
+Greninja,Torrent,Torrent,Protean,Torrent,Battle Bond,Protean
+Fletchling,Big Pecks,Big Pecks,Gale Wings,Frisk,Frisk,Gale Wings
+Pyroar,Rivalry,Unnerve,Moxie,Rivalry,Unnerve,Adaptability
+Flabébé,Flower Veil,Flower Veil,Symbiosis,Natural Cure,Natural Cure,Natural Cure
+Floette,Flower Veil,Flower Veil,Symbiosis,Natural Cure,Natural Cure,Natural Cure
+Florges,Flower Veil,Flower Veil,Symbiosis,Natural Cure,Natural Cure,Natural Cure
+Espurr,Keen Eye,Infiltrator,Own Tempo,Frisk,Infiltrator,Own Tempo
+Meowstic,Keen Eye,Infiltrator,Prankster,Prankster,Infiltrator,Infiltrator
+Honedge,No Guard,No Guard,No Guard,Sharpness,Sharpness,Sharpness
+Doublade,No Guard,No Guard,No Guard,Sharpness,Sharpness,Sharpness
+Spritzee,Healer,Healer,Aroma Veil,Fairy Aura,Fairy Aura,Aroma Veil
+Aromatisse,Healer,Healer,Aroma Veil,Fairy Aura,Fairy Aura,Aroma Veil
+Binacle,Tough Claws,Sniper,Pickpocket,Tough Claws,Sniper,Infiltrator
+Barbaracle,Tough Claws,Sniper,Pickpocket,Tough Claws,Sniper,Infiltrator
+Skrelp,Poison Point,Poison Touch,Adaptability,Poison Touch,Poison Touch,Adaptability
+Dragalge,Poison Point,Poison Touch,Adaptability,Poison Touch,Poison Touch,Adaptability
+Dedenne,Cheek Pouch,Pickup,Plus,Cheek Pouch,Pickup,Electric Surge
+Pumpkaboo,Pickup,Frisk,Insomnia,Pickup,Frisk,Flare Boost
+Gourgeist,Pickup,Frisk,Insomnia,Pickup,Frisk,Flare Boost
+Avalugg,Own Tempo,Ice Body,Sturdy,Filter,Ice Body,Sturdy
+Rowlet,Overgrow,Overgrow,Long Reach,Overgrow,Overgrow,Tinted Lens
+Dartrix,Overgrow,Overgrow,Long Reach,Overgrow,Overgrow,Tinted Lens
+Decidueye,Overgrow,Overgrow,Long Reach,Overgrow,Overgrow,Tinted Lens
+Pikipek,Keen Eye,Skill Link,Pickup,Frisk,Skill Link,Pickup
+Trumbeak,Keen Eye,Skill Link,Pickup,Frisk,Skill Link,Pickup
+Toucannon,Keen Eye,Skill Link,Sheer Force,Frisk,Skill Link,Sheer Force
+Charjabug,Battery,Battery,Battery,Swarm,Swarm,Swarm
+Cutiefly,Honey Gather,Shield Dust,Sweet Veil,Swarm,Shield Dust,Sweet Veil
+Ribombee,Honey Gather,Shield Dust,Sweet Veil,Swarm,Shield Dust,Sweet Veil
+Rockruff,Keen Eye,Vital Spirit,Steadfast,Frisk,Vital Spirit,Steadfast
+Lycanroc,Keen Eye,Sand Rush,Steadfast,Inner Focus,Sand Rush,Steadfast
+Mudsdale,Own Tempo,Stamina,Inner Focus,Own Tempo,Stamina,Tangling Hair
+Stufful,Fluffy,Klutz,Cute Charm,Fluffy,Fluffy,Cute Charm
+Bewear,Fluffy,Klutz,Unnerve,Fluffy,Fluffy,Unnerve
+Comfey,Flower Veil,Triage,Natural Cure,Triage,Triage,Natural Cure
+Turtonator,Shell Armor,Shell Armor,Shell Armor,Shell Armor,Magma Armor,Dauntless Shield
+Togedemaru,Iron Barbs,Lightning Rod,Sturdy,Iron Barbs,Motor Drive,Sturdy
+Dhelmise,Steelworker,Steelworker,Steelworker,Steely Spirit,Steely Spirit,Steely Spirit
+Guzzlord,Beast Boost,Beast Boost,Beast Boost,Beast Boost,Beast Boost,Dark Aura
+Rookidee,Keen Eye,Unnerve,Big Pecks,Frisk,Unnerve,Frisk
+Corvisquire,Keen Eye,Unnerve,Big Pecks,Frisk,Unnerve,Frisk
+Corviknight,Pressure,Unnerve,Mirror Armor,Pressure,Unnerve,Pressure
+Yamper,Ball Fetch,Ball Fetch,Rattled,Pickup,Pickup,Competitive
+Arrokuda,Swift Swim,Swift Swim,Propeller Tail,Swift Swim,Swift Swim,Swift Swim
+Toxel,Rattled,Static,Klutz,Lightning Rod,Static,Lightning Rod
+Sinistea,Weak Armor,Weak Armor,Cursed Body,Weak Armor,Weak Armor,Heatproof
+Polteageist,Weak Armor,Weak Armor,Cursed Body,Weak Armor,Weak Armor,Heatproof
+Hatenna,Healer,Anticipation,Magic Bounce,Magic Bounce,Magic Guard,Magic Bounce
+Hattrem,Healer,Anticipation,Magic Bounce,Magic Bounce,Magic Guard,Magic Bounce
+Hatterene,Healer,Anticipation,Magic Bounce,Magic Bounce,Magic Guard,Magic Bounce
+Impidimp,Prankster,Frisk,Pickpocket,Prankster,Frisk,Infiltrator
+Morgrem,Prankster,Frisk,Pickpocket,Prankster,Frisk,Infiltrator
+Grimmsnarl,Prankster,Frisk,Pickpocket,Prankster,Frisk,Infiltrator
+Cursola,Weak Armor,Weak Armor,Perish Body,Weak Armor,Unburden,Perish Body
+Sirfetch’d,Steadfast,Steadfast,Scrappy,Sharpness,Sharpness,Scrappy
+Mr. Rime,Tangled Feet,Screen Cleaner,Ice Body,Screen Cleaner,Screen Cleaner,Ice Body
+Runerigus,Wandering Spirit,Wandering Spirit,Wandering Spirit,Wandering Spirit,Wandering Spirit,Shadow Shield
+Stonjourner,Power Spot,Power Spot,Power Spot,Rocky Payload,Power Spot,Rocky Payload
+Cufant,Sheer Force,Sheer Force,Heavy Metal,Heavy Metal,Heavy Metal,Heavy Metal
+Copperajah,Sheer Force,Sheer Force,Heavy Metal,Heavy Metal,Heavy Metal,Heavy Metal
+Duraludon,Light Metal,Heavy Metal,Stalwart,Heavy Metal,Heavy Metal,Stalwart
+Dreepy,Clear Body,Infiltrator,Cursed Body,Clear Body,Infiltrator,Run Away
+Drakloak,Clear Body,Infiltrator,Cursed Body,Clear Body,Infiltrator,Stalwart
+Dragapult,Clear Body,Infiltrator,Cursed Body,Clear Body,Infiltrator,Stalwart
+Zarude,Leaf Guard,Leaf Guard,Leaf Guard,Leaf Guard,Leaf Guard,Defiant
+Wyrdeer,Intimidate,Frisk,Sap Sipper,Intimidate,Sap Sipper,Fur Coat
+Kleavor,Swarm,Sheer Force,Sharpness,Sheer Force,Technician,Sharpness
+Overqwil,Poison Point,Swift Swim,Intimidate,Toxic Debris,Swift Swim,Intimidate
+Charizard (form 2),Drought,Drought,Drought,Drought,Drought,Sheer Force
+Slowbro (form 1),Shell Armor,Shell Armor,Shell Armor,Regenerator,Regenerator,Shell Armor
+Ampharos (form 1),Mold Breaker,Mold Breaker,Mold Breaker,Thick Fat,Thick Fat,Mold Breaker
+Steelix (form 1),Sand Force,Sand Force,Sand Force,Heatproof,Heatproof,Heatproof
+Houndoom (form 1),Solar Power,Solar Power,Solar Power,Dark Aura,Dark Aura,Solar Power
+Tyranitar (form 1),Sand Stream,Sand Stream,Sand Stream,Sand Stream,Sand Stream,Sand Force
+Sceptile (form 1),Lightning Rod,Lightning Rod,Lightning Rod,Technician,Technician,Technician
+Sableye (form 1),Magic Bounce,Magic Bounce,Magic Bounce,Prankster,Prankster,Magic Bounce
+Medicham (form 1),Pure Power,Pure Power,Pure Power,Huge Power,Huge Power,Huge Power
+Absol (form 1),Magic Bounce,Magic Bounce,Magic Bounce,Magic Bounce,Sharpness,Sharpness
+Abomasnow (form 1),Snow Warning,Snow Warning,Snow Warning,Slush Rush,Slush Rush,Snow Warning
+Gallade (form 1),Inner Focus,Inner Focus,Inner Focus,Sharpness,Sharpness,Inner Focus
+Audino (form 1),Healer,Healer,Healer,Regenerator,Regenerator,Regenerator
+Sandshrew (form 1),Snow Cloak,Snow Cloak,Slush Rush,Slush Rush,Slush Rush,Ice Body
+Sandslash (form 1),Snow Cloak,Snow Cloak,Slush Rush,Slush Rush,Slush Rush,Ice Scales
+Vulpix (form 1),Snow Cloak,Snow Cloak,Snow Warning,Serene Grace,Serene Grace,Snow Warning
+Ninetales (form 1),Snow Cloak,Snow Cloak,Snow Warning,Serene Grace,Serene Grace,Snow Warning
+Geodude (form 1),Magnet Pull,Sturdy,Galvanize,Rock Head,Sturdy,Galvanize
+Graveler (form 1),Magnet Pull,Sturdy,Galvanize,Rock Head,Sturdy,Galvanize
+Golem (form 1),Magnet Pull,Sturdy,Galvanize,Rock Head,Magnet Pull,Galvanize
+Exeggutor (form 1),Frisk,Frisk,Harvest,Chlorophyll,Chlorophyll,Harvest
+Marowak (form 1),Cursed Body,Lightning Rod,Rock Head,Rock Head,Lightning Rod,Rock Head
+Marowak (form 2),Cursed Body,Lightning Rod,Rock Head,Rock Head,Lightning Rod,Rock Head
+Ponyta (form 1),Run Away,Pastel Veil,Anticipation,Run Away,Immunity,Flash Fire
+Rapidash (form 1),Run Away,Pastel Veil,Anticipation,Run Away,Immunity,Flash Fire
+Slowking (form 1),Curious Medicine,Own Tempo,Regenerator,Oblivious,Own Tempo,Regenerator
+Corsola (form 1),Weak Armor,Weak Armor,Cursed Body,Weak Armor,Unburden,Perish Body
+Yamask (form 1),Wandering Spirit,Wandering Spirit,Wandering Spirit,Wandering Spirit,Wandering Spirit,Shadow Shield
+Stunfisk (form 1),Mimicry,Mimicry,Mimicry,Filter,Filter,Iron Barbs
+Voltorb (form 1),Soundproof,Static,Aftermath,Soundproof,Static,Reckless
+Electrode (form 1),Soundproof,Static,Aftermath,Soundproof,Static,Reckless
+Typhlosion (form 1),Blaze,Blaze,Frisk,Blaze,Blaze,Flash Fire
+Qwilfish (form 1),Poison Point,Swift Swim,Intimidate,Poison Touch,Swift Swim,Intimidate
+Sneasel (form 1),Inner Focus,Keen Eye,Pickpocket,Inner Focus,Frisk,Poison Touch
+Samurott (form 1),Torrent,Torrent,Sharpness,Torrent,Shell Armor,Sharpness
+Braviary (form 1),Keen Eye,Sheer Force,Tinted Lens,Frisk,Sheer Force,Tinted Lens
+Sliggoo (form 1),Sap Sipper,Shell Armor,Gooey,Sap Sipper,Overcoat,Gooey
+Goodra (form 1),Sap Sipper,Shell Armor,Gooey,Sap Sipper,Overcoat,Gooey
+Avalugg (form 1),Strong Jaw,Ice Body,Sturdy,Strong Jaw,Sturdy,Technician
+Wormadam (form 1),Anticipation,Anticipation,Overcoat,Overcoat,Overcoat,Overcoat
+Wormadam (form 2),Anticipation,Anticipation,Overcoat,Overcoat,Overcoat,Overcoat
+Rotom (form 4),Levitate,Levitate,Levitate,Motor Drive,Motor Drive,Motor Drive
+Basculin (form 2),Rattled,Adaptability,Mold Breaker,Rock Head,Adaptability,Mold Breaker
+Darmanitan (form 1),Sheer Force,Sheer Force,Zen Mode,Zen Mode,Zen Mode,Zen Mode
+Darmanitan (form 3),Gorilla Tactics,Gorilla Tactics,Zen Mode,Zen Mode,Zen Mode,Zen Mode
+Keldeo (form 1),Justified,Justified,Justified,Justified,Justified,Sharpness
+Floette (form 1),Flower Veil,Flower Veil,Symbiosis,Natural Cure,Natural Cure,Natural Cure
+Floette (form 2),Flower Veil,Flower Veil,Symbiosis,Natural Cure,Natural Cure,Natural Cure
+Floette (form 3),Flower Veil,Flower Veil,Symbiosis,Natural Cure,Natural Cure,Natural Cure
+Floette (form 4),Flower Veil,Flower Veil,Symbiosis,Natural Cure,Natural Cure,Natural Cure
+Floette (form 5),Flower Veil,Flower Veil,Symbiosis,Natural Cure,Natural Cure,Natural Cure
+Meowstic (form 1),Keen Eye,Infiltrator,Competitive,Competitive,Infiltrator,Infiltrator
+Gourgeist (form 1),Pickup,Frisk,Insomnia,Pickup,Frisk,Flare Boost
+Gourgeist (form 2),Pickup,Frisk,Insomnia,Pickup,Frisk,Flare Boost
+Gourgeist (form 3),Pickup,Frisk,Insomnia,Pickup,Frisk,Flare Boost
+Zygarde (form 2),Power Construct,Power Construct,Power Construct,Inner Focus,Inner Focus,Inner Focus
+Lycanroc (form 1),Keen Eye,Vital Spirit,No Guard,Frisk,Vital Spirit,No Guard
+Sinistea (form 1),Weak Armor,Weak Armor,Cursed Body,Weak Armor,Weak Armor,Heatproof
+Polteageist (form 1),Weak Armor,Weak Armor,Cursed Body,Weak Armor,Weak Armor,Heatproof
+Zarude (form 1),Leaf Guard,Leaf Guard,Leaf Guard,Leaf Guard,Leaf Guard,Defiant
+Fidough,Own Tempo,Own Tempo,Klutz,Own Tempo,Own Tempo,Own Tempo
+Smoliv,Early Bird,Early Bird,Harvest,Early Bird,Harvest,Early Bird
+Dolliv,Early Bird,Early Bird,Harvest,Early Bird,Harvest,Early Bird
+Arboliva,Seed Sower,Seed Sower,Harvest,Seed Sower,Harvest,Seed Sower
+Charcadet,Flash Fire,Flash Fire,Flame Body,Flash Fire,Weak Armor,Flame Body
+Armarouge,Flash Fire,Flash Fire,Weak Armor,Flash Fire,Weak Armor,Mega Launcher
+Ceruledge,Flash Fire,Flash Fire,Weak Armor,Flash Fire,Weak Armor,Sharpness
+Wattrel,Wind Power,Volt Absorb,Competitive,Static,Volt Absorb,Competitive
+Kilowattrel,Wind Power,Volt Absorb,Competitive,Static,Volt Absorb,Competitive
+Mabosstiff,Intimidate,Guard Dog,Stakeout,Intimidate,Defiant,Stakeout
+Shroodle,Unburden,Pickpocket,Prankster,Unburden,Poison Touch,Prankster
+Bramblin,Wind Rider,Wind Rider,Infiltrator,Infiltrator,Infiltrator,Wind Rider
+Brambleghast,Wind Rider,Wind Rider,Infiltrator,Infiltrator,Infiltrator,Wind Rider
+Toedscool,Mycelium Might,Mycelium Might,Mycelium Might,Clear Body,Mold Breaker,Clear Body
+Toedscruel,Mycelium Might,Mycelium Might,Mycelium Might,Clear Body,Mold Breaker,Clear Body
+Capsakid,Chlorophyll,Insomnia,Klutz,Chlorophyll,Insomnia,Chlorophyll
+Scovillain,Chlorophyll,Insomnia,Moody,Chlorophyll,Insomnia,Chlorophyll
+Flittle,Anticipation,Frisk,Speed Boost,Speed Boost,Frisk,Speed Boost
+Espathra,Opportunist,Frisk,Speed Boost,Speed Boost,Frisk,Speed Boost
+Tinkatink,Mold Breaker,Own Tempo,Pickpocket,Mold Breaker,Own Tempo,Mold Breaker
+Tinkatuff,Mold Breaker,Own Tempo,Pickpocket,Mold Breaker,Own Tempo,Mold Breaker
+Tinkaton,Mold Breaker,Own Tempo,Pickpocket,Mold Breaker,Own Tempo,Mold Breaker
+Wiglett,Gooey,Rattled,Sand Veil,Gooey,Arena Trap,Sand Veil
+Wugtrio,Gooey,Rattled,Sand Veil,Gooey,Arena Trap,Sand Veil
+Bombirdier,Big Pecks,Keen Eye,Rocky Payload,Rocky Payload,Rocky Payload,Rocky Payload
+Palafin (form 1),Zero to Hero,Zero to Hero,Zero to Hero,Zero to Hero,Zero to Hero,Mold Breaker
+Varoom,Overcoat,Overcoat,Slow Start,Overcoat,Overcoat,Filter
+Glimmet,Toxic Debris,Toxic Debris,Corrosion,Toxic Debris,Corrosion,Toxic Debris
+Glimmora,Toxic Debris,Toxic Debris,Corrosion,Toxic Debris,Corrosion,Toxic Debris
+Flamigo,Scrappy,Tangled Feet,Costar,Scrappy,Scrappy,Scrappy
+Cetoddle,Thick Fat,Snow Cloak,Sheer Force,Thick Fat,Slush Rush,Sheer Force
+Tatsugiri,Commander,Commander,Storm Drain,Storm Drain,Storm Drain,Storm Drain
+Tatsugiri (form 1),Commander,Commander,Storm Drain,Storm Drain,Storm Drain,Storm Drain
+Tatsugiri (form 2),Commander,Commander,Storm Drain,Storm Drain,Storm Drain,Storm Drain
+Clodsire,Poison Point,Water Absorb,Unaware,Poison Touch,Water Absorb,Unaware
+Farigiraf,Cud Chew,Armor Tail,Sap Sipper,Sap Sipper,Armor Tail,Parental Bond
+Dudunsparce,Serene Grace,Run Away,Rattled,Serene Grace,Run Away,Serene Grace
+Dudunsparce (form 1),Serene Grace,Run Away,Rattled,Serene Grace,Run Away,Serene Grace
+Scream Tail,Protosynthesis,Protosynthesis,Protosynthesis,Protosynthesis,Protosynthesis,Tangling Hair
+Brute Bonnet,Protosynthesis,Protosynthesis,Protosynthesis,Protosynthesis,Protosynthesis,Poison Heal
+Slither Wing,Protosynthesis,Protosynthesis,Protosynthesis,Protosynthesis,Protosynthesis,Multiscale
+Sandy Shocks,Protosynthesis,Protosynthesis,Protosynthesis,Protosynthesis,Protosynthesis,Water Compaction
+Iron Thorns,Quark Drive,Quark Drive,Quark Drive,Quark Drive,Quark Drive,Solid Rock
+Gimmighoul,Rattled,Rattled,Rattled,Clear Body,Clear Body,Clear Body
+Tauros (form 1),Intimidate,Anger Point,Cud Chew,Intimidate,Anger Point,Sheer Force
+Tauros (form 2),Intimidate,Anger Point,Cud Chew,Intimidate,Anger Point,Gluttony
+Tauros (form 3),Intimidate,Anger Point,Cud Chew,Intimidate,Anger Point,Gluttony
+Wooper (form 1),Poison Point,Water Absorb,Unaware,Poison Touch,Water Absorb,Unaware
+Iron Leaves,Quark Drive,Quark Drive,Quark Drive,Quark Drive,Quark Drive,Sharpness
+Dipplin,Supersweet Syrup,Gluttony,Sticky Hold,Sticky Hold,Gluttony,Sticky Hold
+Poltchageist,Hospitality,Hospitality,Heatproof,Heatproof,Heatproof,Heatproof
+Poltchageist (form 1),Hospitality,Hospitality,Heatproof,Heatproof,Heatproof,Heatproof
+Sinistcha,Hospitality,Hospitality,Heatproof,Heatproof,Heatproof,Heatproof
+Sinistcha (form 1),Hospitality,Hospitality,Heatproof,Heatproof,Heatproof,Heatproof
+Okidogi,Toxic Chain,Toxic Chain,Guard Dog,Toxic Chain,Toxic Chain,Defiant
+Hydrapple,Supersweet Syrup,Regenerator,Sticky Hold,Sticky Hold,Regenerator,Sticky Hold
+Iron Boulder,Quark Drive,Quark Drive,Quark Drive,Quark Drive,Quark Drive,Sharpness
+Iron Crown,Quark Drive,Quark Drive,Quark Drive,Quark Drive,Quark Drive,Sharpness
+Terapagos,Tera Shift,Tera Shift,Tera Shift,Tera Shell,Tera Shell,Tera Shell

@@ -1,0 +1,42 @@
+{
+ "ability made for Emerald Imperium": {
+  "STRIKER": 10,
+  "FELINE_PROWESS": 8,
+  "BONE_ZONE": 4,
+  "FATAL_PRECISION": 4,
+  "SAGE_POWER": 4,
+  "BULL_RUSH": 3,
+  "SELF_SUFFICIENT": 3,
+  "BLAZING_SOUL": 2,
+  "QUILL_RUSH": 1,
+  "BAD_COMPANY": 1
+ },
+ "move not in the Ultra Sun mod": {
+  "ZIPPY_ZAP": 16,
+  "AQUA_FANG": 11,
+  "SAPPY_SEED": 5,
+  "SPARKLY_SWIRL": 5,
+  "FREEZY_FROST": 5,
+  "BOUNCY_BUBBLE": 4,
+  "DARK_HOLE": 1,
+  "FLOATY_FALL": 1,
+  "BUZZY_BUZZ": 1,
+  "SIZZLY_SLIDE": 1,
+  "GLITZY_GLOW": 1,
+  "BADDY_BAD": 1
+ },
+ "move that works differently in Emerald Imperium": {
+  "Sand Attack": 1,
+  "Flash": 1,
+  "Beat Up": 1,
+  "Roar of Time": 1,
+  "Spectral Thief (numbers copied)": 1,
+  "Plasma Fists (numbers copied)": 1,
+  "Jaw Lock": 1,
+  "Snap Trap": 1,
+  "Eerie Spell (numbers copied)": 1,
+  "Barb Barrage": 1,
+  "Bitter Malice": 1,
+  "Salt Cure (numbers copied)": 1
+ }
+}

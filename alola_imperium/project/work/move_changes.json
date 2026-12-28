@@ -1,0 +1,1417 @@
+{
+ "changes": {
+  "MOVE_DOUBLE_SLAP": {
+   "accuracy": [
+    85,
+    100
+   ]
+  },
+  "MOVE_ICE_PUNCH": {
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = (0 == 1 ? 7 : 4), .chance = 10, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 7, .chance = 10, }}"
+   ]
+  },
+  "MOVE_CUT": {
+   "power": [
+    50,
+    75
+   ],
+   "accuracy": [
+    95,
+    100
+   ],
+   "pp": [
+    30,
+    25
+   ],
+   "type": [
+    1,
+    9
+   ]
+  },
+  "MOVE_FLY": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_SLAM": {
+   "accuracy": [
+    75,
+    100
+   ]
+  },
+  "MOVE_SAND_ATTACK": {
+   "effect": [
+    "EFFECT_ACCURACY_DOWN",
+    "EFFECT_ATTACK_DOWN"
+   ]
+  },
+  "MOVE_FURY_ATTACK": {
+   "power": [
+    15,
+    20
+   ],
+   "accuracy": [
+    85,
+    100
+   ]
+  },
+  "MOVE_TAKE_DOWN": {
+   "accuracy": [
+    85,
+    100
+   ]
+  },
+  "MOVE_PIN_MISSILE": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_ICE_BEAM": {
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = (0 == 1 ? 7 : 4), .chance = 10, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 7, .chance = 10, }}"
+   ]
+  },
+  "MOVE_BLIZZARD": {
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = (0 == 1 ? 7 : 4), .chance = 10, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 7, .chance = 10, }}"
+   ]
+  },
+  "MOVE_HYPER_BEAM": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_SUBMISSION": {
+   "accuracy": [
+    80,
+    100
+   ]
+  },
+  "MOVE_ABSORB": {
+   "power": [
+    20,
+    25
+   ]
+  },
+  "MOVE_MEGA_DRAIN": {
+   "power": [
+    40,
+    60
+   ]
+  },
+  "MOVE_RAZOR_LEAF": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_ROCK_THROW": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_SELF_DESTRUCT": {
+   "power": [
+    200,
+    100
+   ]
+  },
+  "MOVE_LEECH_LIFE": {
+   "pp": [
+    10,
+    15
+   ]
+  },
+  "MOVE_LOVELY_KISS": {
+   "accuracy": [
+    75,
+    85
+   ]
+  },
+  "MOVE_FLASH": {
+   "power": [
+    0,
+    60
+   ],
+   "type": [
+    1,
+    14
+   ],
+   "category": [
+    2,
+    1
+   ],
+   "effect": [
+    "EFFECT_ACCURACY_DOWN",
+    "EFFECT_HIT"
+   ],
+   "additionalEffects": [
+    null,
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 22, .chance = 50, }}"
+   ]
+  },
+  "MOVE_EXPLOSION": {
+   "power": [
+    250,
+    150
+   ]
+  },
+  "MOVE_FURY_SWIPES": {
+   "accuracy": [
+    80,
+    100
+   ]
+  },
+  "MOVE_BONEMERANG": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_ROCK_SLIDE": {
+   "accuracy": [
+    90,
+    100
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 9, .chance = 30, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 9, .chance = 20, }}"
+   ]
+  },
+  "MOVE_HYPER_FANG": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_TRI_ATTACK": {
+   "power": [
+    80,
+    90
+   ]
+  },
+  "MOVE_SUBSTITUTE": {
+   "pp": [
+    10,
+    5
+   ]
+  },
+  "MOVE_TRIPLE_KICK": {
+   "power": [
+    10,
+    20
+   ]
+  },
+  "MOVE_AEROBLAST": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_POWDER_SNOW": {
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = (0 == 1 ? 7 : 4), .chance = 10, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 7, .chance = 10, }}"
+   ]
+  },
+  "MOVE_MUD_SLAP": {
+   "power": [
+    20,
+    40
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 27, .chance = 100, }}",
+    null
+   ]
+  },
+  "MOVE_OCTAZOOKA": {
+   "accuracy": [
+    85,
+    100
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 27, .chance = 50, }}",
+    null
+   ]
+  },
+  "MOVE_ICY_WIND": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_BONE_RUSH": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_CHARM": {
+   "pp": [
+    20,
+    5
+   ]
+  },
+  "MOVE_FALSE_SWIPE": {
+   "slicingMove": [
+    null,
+    1
+   ]
+  },
+  "MOVE_SWAGGER": {
+   "accuracy": [
+    85,
+    90
+   ]
+  },
+  "MOVE_STEEL_WING": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_METAL_CLAW": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_ROCK_SMASH": {
+   "power": [
+    40,
+    60
+   ]
+  },
+  "MOVE_BEAT_UP": {
+   "power": [
+    1,
+    25
+   ],
+   "effect": [
+    "EFFECT_BEAT_UP",
+    "EFFECT_MULTI_HIT"
+   ]
+  },
+  "MOVE_FAKE_OUT": {
+   "pp": [
+    10,
+    5
+   ]
+  },
+  "MOVE_ARM_THRUST": {
+   "power": [
+    15,
+    25
+   ]
+  },
+  "MOVE_LUSTER_PURGE": {
+   "power": [
+    95,
+    85
+   ],
+   "pp": [
+    5,
+    10
+   ]
+  },
+  "MOVE_MIST_BALL": {
+   "power": [
+    95,
+    85
+   ],
+   "pp": [
+    5,
+    10
+   ]
+  },
+  "MOVE_FEATHER_DANCE": {
+   "pp": [
+    15,
+    5
+   ]
+  },
+  "MOVE_BLAZE_KICK": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_NEEDLE_ARM": {
+   "power": [
+    60,
+    95
+   ]
+  },
+  "MOVE_POISON_FANG": {
+   "power": [
+    50,
+    75
+   ]
+  },
+  "MOVE_CRUSH_CLAW": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_BLAST_BURN": {
+   "power": [
+    150,
+    160
+   ],
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_HYDRO_CANNON": {
+   "power": [
+    150,
+    160
+   ],
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_AIR_CUTTER": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_OVERHEAT": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_ROCK_TOMB": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_SHADOW_PUNCH": {
+   "power": [
+    60,
+    80
+   ]
+  },
+  "MOVE_SKY_UPPERCUT": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_MUDDY_WATER": {
+   "power": [
+    90,
+    95
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 27, .chance = 30, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 22, .chance = 40, }}"
+   ]
+  },
+  "MOVE_FRENZY_PLANT": {
+   "power": [
+    150,
+    160
+   ],
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_MUD_SHOT": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_POISON_TAIL": {
+   "power": [
+    50,
+    60
+   ]
+  },
+  "MOVE_COVET": {
+   "type": [
+    1,
+    19
+   ]
+  },
+  "MOVE_ROCK_BLAST": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_PSYCHO_BOOST": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_HAMMER_ARM": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_AQUA_TAIL": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_AIR_SLASH": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_DRAGON_RUSH": {
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 9, .chance = 20, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 9, .chance = 30, }}"
+   ]
+  },
+  "MOVE_GIGA_IMPACT": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_SHADOW_CLAW": {
+   "power": [
+    70,
+    80
+   ],
+   "slicingMove": [
+    null,
+    1
+   ]
+  },
+  "MOVE_THUNDER_FANG": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_ICE_FANG": {
+   "accuracy": [
+    95,
+    100
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = (0 == 1 ? 7 : 4), .chance = 10, }, { .moveEffect = 9, .chance = 10, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 7, .chance = 10, }, { .moveEffect = 9, .chance = 10, }}"
+   ]
+  },
+  "MOVE_FIRE_FANG": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_MUD_BOMB": {
+   "accuracy": [
+    85,
+    100
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 27, .chance = 30, }}",
+    null
+   ]
+  },
+  "MOVE_ZEN_HEADBUTT": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_MIRROR_SHOT": {
+   "accuracy": [
+    85,
+    100
+   ]
+  },
+  "MOVE_DRACO_METEOR": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_LEAF_STORM": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_POWER_WHIP": {
+   "accuracy": [
+    85,
+    90
+   ]
+  },
+  "MOVE_ROCK_WRECKER": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_STONE_EDGE": {
+   "accuracy": [
+    80,
+    90
+   ]
+  },
+  "MOVE_CHATTER": {
+   "power": [
+    65,
+    80
+   ]
+  },
+  "MOVE_CHARGE_BEAM": {
+   "accuracy": [
+    90,
+    100
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 18, .self = 1, .chance = 70, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 18, .self = 1, .chance = 100, }}"
+   ]
+  },
+  "MOVE_ATTACK_ORDER": {
+   "power": [
+    90,
+    120
+   ]
+  },
+  "MOVE_HEAD_SMASH": {
+   "accuracy": [
+    80,
+    85
+   ]
+  },
+  "MOVE_DOUBLE_HIT": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_ROAR_OF_TIME": {
+   "power": [
+    150,
+    80
+   ],
+   "accuracy": [
+    90,
+    100
+   ],
+   "pp": [
+    5,
+    10
+   ],
+   "priority": [
+    0,
+    -6
+   ],
+   "effect": [
+    "EFFECT_HIT",
+    "EFFECT_HIT_SWITCH_TARGET"
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 30, .self = 1, }}",
+    null
+   ]
+  },
+  "MOVE_SPACIAL_REND": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_DARK_VOID": {
+   "accuracy": [
+    50,
+    80
+   ]
+  },
+  "MOVE_LOW_SWEEP": {
+   "power": [
+    65,
+    60
+   ]
+  },
+  "MOVE_CIRCLE_THROW": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_INFERNO": {
+   "power": [
+    100,
+    120
+   ]
+  },
+  "MOVE_FROST_BREATH": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_DRAGON_TAIL": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_ELECTROWEB": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_DRILL_RUN": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_DUAL_CHOP": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_RAZOR_SHELL": {
+   "accuracy": [
+    95,
+    100
+   ],
+   "criticalHitStage": [
+    null,
+    1
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 23, .chance = 50, }}",
+    null
+   ]
+  },
+  "MOVE_LEAF_TORNADO": {
+   "accuracy": [
+    90,
+    100
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 27, .chance = 50, }}",
+    null
+   ]
+  },
+  "MOVE_NIGHT_DAZE": {
+   "power": [
+    85,
+    95
+   ],
+   "accuracy": [
+    95,
+    100
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 27, .chance = 40, }}",
+    null
+   ]
+  },
+  "MOVE_TAIL_SLAP": {
+   "accuracy": [
+    85,
+    100
+   ]
+  },
+  "MOVE_HEAD_CHARGE": {
+   "additionalEffects": [
+    null,
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 23, .chance = 10, }}"
+   ]
+  },
+  "MOVE_GEAR_GRIND": {
+   "accuracy": [
+    85,
+    100
+   ]
+  },
+  "MOVE_GLACIATE": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_ICE_BURN": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_SNARL": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_ICICLE_CRASH": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_FLYING_PRESS": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_MAT_BLOCK": {
+   "pp": [
+    15,
+    5
+   ]
+  },
+  "MOVE_BELCH": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_ION_DELUGE": {
+   "pp": [
+    25,
+    5
+   ]
+  },
+  "MOVE_PARABOLIC_CHARGE": {
+   "power": [
+    65,
+    75
+   ]
+  },
+  "MOVE_FREEZE_DRY": {
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = (0 == 1 ? 7 : 4), .chance = 10, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 7, .chance = 10, }}"
+   ]
+  },
+  "MOVE_PLAY_ROUGH": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_KINGS_SHIELD": {
+   "pp": [
+    10,
+    5
+   ]
+  },
+  "MOVE_DIAMOND_STORM": {
+   "accuracy": [
+    95,
+    100
+   ],
+   "category": [
+    0,
+    1
+   ]
+  },
+  "MOVE_STEAM_ERUPTION": {
+   "power": [
+    110,
+    120
+   ],
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_SPIKY_SHIELD": {
+   "pp": [
+    10,
+    5
+   ]
+  },
+  "MOVE_LIGHT_OF_RUIN": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_BANEFUL_BUNKER": {
+   "pp": [
+    10,
+    5
+   ]
+  },
+  "MOVE_ICE_HAMMER": {
+   "accuracy": [
+    90,
+    100
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 24, .self = 1, }}",
+    null
+   ]
+  },
+  "MOVE_HIGH_HORSEPOWER": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_REVELATION_DANCE": {
+   "power": [
+    90,
+    100
+   ]
+  },
+  "MOVE_DRAGON_HAMMER": {
+   "power": [
+    90,
+    100
+   ]
+  },
+  "MOVE_FLEUR_CANNON": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_SPECTRAL_THIEF": {
+   "effect": [
+    "EFFECT_HIT",
+    "EFFECT_SPECTRAL_THIEF"
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 61, }}",
+    null
+   ]
+  },
+  "MOVE_NATURES_MADNESS": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_PLASMA_FISTS": {
+   "effect": [
+    "EFFECT_PLASMA_FISTS",
+    "EFFECT_HIT"
+   ],
+   "additionalEffects": [
+    null,
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 81, .chance = 100, .sheerForceBoost = SHEER_FORCE_NO_BOOST, }}"
+   ]
+  },
+  "MOVE_ZIPPY_ZAP": {
+   "power": [
+    80,
+    50
+   ],
+   "pp": [
+    10,
+    5
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 21, .chance = 100, }}",
+    null
+   ]
+  },
+  "MOVE_FLOATY_FALL": {
+   "accuracy": [
+    95,
+    100
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 9, .chance = 30, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 9, .chance = 30, .sheerForceBoost = SHEER_FORCE_NO_BOOST, }}"
+   ]
+  },
+  "MOVE_BOUNCY_BUBBLE": {
+   "power": [
+    60,
+    90
+   ],
+   "pp": [
+    20,
+    5
+   ],
+   "argument": [
+    100,
+    50
+   ]
+  },
+  "MOVE_BUZZY_BUZZ": {
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 5, .chance = 100, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 5, .chance = 100, .sheerForceBoost = SHEER_FORCE_NO_BOOST, }}"
+   ]
+  },
+  "MOVE_SIZZLY_SLIDE": {
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 3, .chance = 100, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 3, .chance = 100, .sheerForceBoost = SHEER_FORCE_NO_BOOST, }}"
+   ]
+  },
+  "MOVE_GLITZY_GLOW": {
+   "effect": [
+    "EFFECT_GLITZY_GLOW",
+    "EFFECT_HIT"
+   ],
+   "additionalEffects": [
+    null,
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 86, .chance = 100, .sheerForceBoost = SHEER_FORCE_NO_BOOST, }}"
+   ]
+  },
+  "MOVE_BADDY_BAD": {
+   "effect": [
+    "EFFECT_BADDY_BAD",
+    "EFFECT_HIT"
+   ],
+   "additionalEffects": [
+    null,
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 85, .chance = 100, .sheerForceBoost = SHEER_FORCE_NO_BOOST, }}"
+   ]
+  },
+  "MOVE_SAPPY_SEED": {
+   "power": [
+    100,
+    95
+   ],
+   "accuracy": [
+    90,
+    100
+   ],
+   "pp": [
+    10,
+    5
+   ],
+   "effect": [
+    "EFFECT_SAPPY_SEED",
+    "EFFECT_HIT"
+   ],
+   "additionalEffects": [
+    null,
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 84, .chance = 100, .sheerForceBoost = SHEER_FORCE_NO_BOOST, }}"
+   ]
+  },
+  "MOVE_FREEZY_FROST": {
+   "power": [
+    100,
+    95
+   ],
+   "accuracy": [
+    90,
+    100
+   ],
+   "pp": [
+    10,
+    5
+   ],
+   "effect": [
+    "EFFECT_FREEZY_FROST",
+    "EFFECT_HIT"
+   ],
+   "additionalEffects": [
+    null,
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 83, .chance = 100, .sheerForceBoost = SHEER_FORCE_NO_BOOST, }}"
+   ]
+  },
+  "MOVE_SPARKLY_SWIRL": {
+   "power": [
+    120,
+    95
+   ],
+   "accuracy": [
+    85,
+    100
+   ]
+  },
+  "MOVE_SNIPE_SHOT": {
+   "power": [
+    80,
+    70
+   ],
+   "criticalHitStage": [
+    1,
+    2
+   ]
+  },
+  "MOVE_JAW_LOCK": {
+   "power": [
+    80,
+    90
+   ],
+   "type": [
+    18,
+    2
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 69, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 33, .chance = 100, }}"
+   ]
+  },
+  "MOVE_SNAP_TRAP": {
+   "power": [
+    35,
+    100
+   ],
+   "accuracy": [
+    100,
+    85
+   ],
+   "pp": [
+    15,
+    5
+   ],
+   "type": [
+    13,
+    9
+   ]
+  },
+  "MOVE_STRANGE_STEAM": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_OBSTRUCT": {
+   "pp": [
+    10,
+    5
+   ]
+  },
+  "MOVE_METEOR_ASSAULT": {
+   "power": [
+    150,
+    160
+   ]
+  },
+  "MOVE_STEEL_BEAM": {
+   "accuracy": [
+    95,
+    100
+   ]
+  },
+  "MOVE_SCALE_SHOT": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_METEOR_BEAM": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_SHELL_SIDE_ARM": {
+   "power": [
+    90,
+    100
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 2, .chance = 20, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 2, .chance = 10, }}"
+   ]
+  },
+  "MOVE_GRASSY_GLIDE": {
+   "power": [
+    55,
+    60
+   ]
+  },
+  "MOVE_SKITTER_SMACK": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_DUAL_WINGBEAT": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_FREEZING_GLARE": {
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = (0 == 1 ? 7 : 4), .chance = 10, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 7, .chance = 30, }}"
+   ]
+  },
+  "MOVE_EERIE_SPELL": {
+   "effect": [
+    "EFFECT_EERIE_SPELL",
+    "EFFECT_HIT"
+   ],
+   "additionalEffects": [
+    null,
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 88, .chance = 100, }}"
+   ]
+  },
+  "MOVE_PSYSHIELD_BASH": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_SPRINGTIDE_STORM": {
+   "accuracy": [
+    80,
+    90
+   ]
+  },
+  "MOVE_MYSTICAL_POWER": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_CHLOROBLAST": {
+   "power": [
+    150,
+    120
+   ],
+   "accuracy": [
+    95,
+    100
+   ],
+   "pp": [
+    5,
+    15
+   ]
+  },
+  "MOVE_MOUNTAIN_GALE": {
+   "power": [
+    100,
+    120
+   ],
+   "accuracy": [
+    85,
+    90
+   ]
+  },
+  "MOVE_BARB_BARRAGE": {
+   "pp": [
+    10,
+    15
+   ],
+   "argument": [
+    136,
+    4351
+   ]
+  },
+  "MOVE_BITTER_MALICE": {
+   "power": [
+    75,
+    60
+   ],
+   "effect": [
+    "EFFECT_HIT",
+    "EFFECT_DOUBLE_POWER_ON_ARG_STATUS"
+   ],
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 22, .chance = 100, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 7, .chance = 30, }}"
+   ],
+   "argument": [
+    null,
+    4351
+   ]
+  },
+  "MOVE_TRIPLE_ARROWS": {
+   "pp": [
+    10,
+    15
+   ]
+  },
+  "MOVE_BLEAKWIND_STORM": {
+   "accuracy": [
+    80,
+    90
+   ]
+  },
+  "MOVE_WILDBOLT_STORM": {
+   "accuracy": [
+    80,
+    90
+   ]
+  },
+  "MOVE_SANDSEAR_STORM": {
+   "accuracy": [
+    80,
+    90
+   ]
+  },
+  "MOVE_SILK_TRAP": {
+   "pp": [
+    10,
+    5
+   ]
+  },
+  "MOVE_SPIN_OUT": {
+   "power": [
+    100,
+    110
+   ]
+  },
+  "MOVE_SALT_CURE": {
+   "effect": [
+    "EFFECT_SALT_CURE",
+    "EFFECT_HIT"
+   ],
+   "additionalEffects": [
+    null,
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 87, .chance = 100, }}"
+   ]
+  },
+  "MOVE_TRIPLE_DIVE": {
+   "power": [
+    30,
+    40
+   ],
+   "accuracy": [
+    95,
+    90
+   ]
+  },
+  "MOVE_RUINATION": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_POUNCE": {
+   "power": [
+    50,
+    60
+   ]
+  },
+  "MOVE_TWIN_BEAM": {
+   "power": [
+    40,
+    50
+   ]
+  },
+  "MOVE_ARMOR_CANNON": {
+   "pulseMove": [
+    null,
+    1
+   ]
+  },
+  "MOVE_MATCHA_GOTCHA": {
+   "accuracy": [
+    90,
+    100
+   ]
+  },
+  "MOVE_ELECTRO_SHOT": {
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 18, .self = 1, .onChargeTurnOnly = 1, }, { .moveEffect = 0, .chance = 100, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 18, .self = 1, .onChargeTurnOnly = 1, .sheerForceBoost = SHEER_FORCE_BOOST, }}"
+   ]
+  },
+  "MOVE_BURNING_BULWARK": {
+   "pp": [
+    10,
+    5
+   ]
+  },
+  "MOVE_MIGHTY_CLEAVE": {
+   "power": [
+    95,
+    90
+   ]
+  },
+  "MOVE_SUPERCELL_SLAM": {
+   "power": [
+    100,
+    120
+   ]
+  },
+  "MOVE_MALIGNANT_CHAIN": {
+   "additionalEffects": [
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 6, .chance = 50, }}",
+    "(const struct AdditionalEffect[]) {{ .moveEffect = 6, .chance = 50, .sheerForceBoost = SHEER_FORCE_BOOST, }}"
+   ]
+  }
+ },
+ "new": {
+  "MOVE_AQUA_FANG": {
+   "name": "(const u8[]) _(\"Aqua Fang\")",
+   "description": "(const u8[]) _(\"The user bites the\\n\" \"foe with aquatic force.\")",
+   "effect": "EFFECT_HIT",
+   "power": "80",
+   "type": "12",
+   "accuracy": "100",
+   "pp": "10",
+   "target": "0",
+   "priority": "0",
+   "category": "0",
+   "makesContact": "1",
+   "bitingMove": "1",
+   "contestEffect": "0",
+   "contestCategory": "1",
+   "contestComboStarterId": "74",
+   "contestComboMoves": "{73, 72}",
+   "battleAnimScript": "gBattleAnimMove_AquaFang"
+  },
+  "MOVE_DARK_HOLE": {
+   "name": "(const u8[]) _(\"Dark Hole\")",
+   "description": "(const u8[]) _(\"Sends the foe to the\\n\" \"abyss. May induce sleep.\")",
+   "effect": "EFFECT_HIT",
+   "power": "100",
+   "type": "18",
+   "accuracy": "100",
+   "pp": "5",
+   "target": "0",
+   "priority": "0",
+   "category": "1",
+   "argument": "(1 << 0 | 1 << 1 | 1 << 2)",
+   "additionalEffects": "(const struct AdditionalEffect[]) {{ .moveEffect = 1, .chance = 40, }}",
+   "numAdditionalEffects": "(size_t)(sizeof((const struct AdditionalEffect[]) {{ .moveEffect = 1, .chance = 40, }}) / sizeof(((const struct AdditionalEffect[]) {{ .moveEffect = 1, .chance = 40, }})[0]))",
+   "contestEffect": "13",
+   "contestCategory": "3",
+   "contestComboStarterId": "0",
+   "contestComboMoves": "{0}",
+   "battleAnimScript": "gBattleAnimMove_DarkHole"
+  },
+  "MOVE_DRACO_BARRAGE": {
+   "name": "(const u8[]) _(\"Draco Barrage\")",
+   "description": "(const u8[]) _(\"Ignores Fairy immunity; 33%\\n\" \"recoil; best of phys. or spec.\")",
+   "effect": "EFFECT_SHELL_SIDE_ARM",
+   "power": "100",
+   "type": "17",
+   "accuracy": "100",
+   "pp": "5",
+   "recoil": "33",
+   "target": "0",
+   "priority": "0",
+   "category": "1",
+   "contestEffect": "35",
+   "contestCategory": "3",
+   "contestComboStarterId": "0",
+   "contestComboMoves": "{0}",
+   "battleAnimScript": "gBattleAnimMove_DevastatingDrake"
+  }
+ }
+}

@@ -1,0 +1,1079 @@
+﻿Pokemon,moves before,moves now
+Bulbasaur,14,14
+Ivysaur,16,16
+Venusaur,20,21
+Charmander,12,14
+Charmeleon,13,16
+Charizard,22,26
+Squirtle,14,15
+Wartortle,16,18
+Blastoise,18,22
+Caterpie,3,3
+Metapod,2,3
+Butterfree,18,20
+Weedle,3,3
+Kakuna,2,3
+Beedrill,15,16
+Pidgey,14,14
+Pidgeotto,16,15
+Pidgeot,18,18
+Rattata,13,13
+Raticate,18,16
+Spearow,12,13
+Fearow,17,19
+Ekans,17,17
+Arbok,24,25
+Pikachu,18,19
+Raichu,4,9
+Sandshrew,17,18
+Sandslash,21,20
+Nidorina,13,13
+Nidoqueen,9,10
+Nidoran,13,12
+Nidorino,13,12
+Nidoking,9,10
+Clefairy,23,22
+Clefable,6,7
+Vulpix,20,21
+Ninetales,6,7
+Jigglypuff,19,20
+Wigglytuff,6,10
+Zubat,15,15
+Golbat,19,19
+Oddish,16,17
+Gloom,18,19
+Vileplume,7,11
+Paras,12,13
+Parasect,16,18
+Venonat,14,14
+Venomoth,22,20
+Diglett,14,12
+Dugtrio,20,18
+Meowth,15,17
+Persian,21,23
+Golduck,20,21
+Mankey,19,19
+Primeape,23,25
+Arcanine,6,9
+Poliwrath,9,10
+Abra,1,2
+Kadabra,17,14
+Alakazam,17,14
+Machop,17,17
+Machoke,19,19
+Machamp,22,23
+Bellsprout,14,14
+Weepinbell,16,16
+Victreebel,11,15
+Tentacool,17,17
+Tentacruel,22,20
+Geodude,16,17
+Graveler,18,21
+Golem,20,22
+Ponyta,14,15
+Rapidash,20,21
+Slowpoke,16,18
+Slowbro,20,19
+Magnemite,18,18
+Magneton,24,24
+Farfetch’d,19,19
+Doduo,16,15
+Dodrio,20,20
+Seel,17,16
+Dewgong,22,19
+Grimer,16,16
+Muk,20,19
+Shellder,17,17
+Cloyster,10,11
+Gastly,15,16
+Haunter,18,18
+Gengar,18,17
+Onix,22,23
+Drowzee,17,18
+Hypno,23,23
+Krabby,15,15
+Kingler,18,19
+Voltorb,17,18
+Electrode,20,21
+Exeggcute,15,17
+Exeggutor,10,10
+Hitmonlee,24,23
+Hitmonchan,25,25
+Koffing,15,14
+Weezing,19,17
+Rhyhorn,15,14
+Rhydon,20,18
+Chansey,18,18
+Kangaskhan,15,16
+Horsea,12,11
+Seadra,16,14
+Goldeen,14,12
+Seaking,17,15
+Staryu,19,18
+Starmie,7,8
+Mr. Mime,25,26
+Scyther,18,17
+Jynx,20,25
+Electabuzz,15,16
+Magmar,15,16
+Pinsir,16,18
+Tauros,15,16
+Gyarados,15,15
+Lapras,15,19
+Eevee,17,15
+Vaporeon,16,14
+Jolteon,16,18
+Flareon,16,17
+Porygon,15,13
+Omanyte,14,14
+Omastar,18,19
+Kabuto,12,11
+Kabutops,19,18
+Aerodactyl,18,14
+Snorlax,17,18
+Articuno,16,17
+Zapdos,16,16
+Dratini,14,13
+Dragonair,16,15
+Dragonite,23,23
+Mewtwo,20,19
+Mew,13,13
+Chikorita,14,15
+Bayleef,16,18
+Meganium,20,20
+Cyndaquil,16,17
+Quilava,17,17
+Typhlosion,21,20
+Totodile,16,17
+Croconaw,17,19
+Feraligatr,19,23
+Sentret,14,13
+Furret,19,19
+Hoothoot,18,17
+Noctowl,21,22
+Ledyba,14,12
+Ledian,16,18
+Ariados,25,25
+Crobat,21,21
+Chinchou,16,16
+Lanturn,26,26
+Pichu,6,7
+Igglybuff,6,7
+Togepi,15,14
+Togetic,19,20
+Natu,16,18
+Xatu,21,22
+Mareep,15,14
+Flaaffy,17,17
+Ampharos,25,25
+Bellossom,12,15
+Marill,16,17
+Azumarill,18,20
+Politoed,7,8
+Skiploom,22,22
+Jumpluff,22,22
+Aipom,14,15
+Sunkern,16,16
+Sunflora,19,23
+Yanma,16,16
+Espeon,16,16
+Umbreon,16,16
+Murkrow,15,15
+Slowking,19,21
+Unown,1,3
+Girafarig,18,15
+Pineco,14,15
+Forretress,27,29
+Dunsparce,23,24
+Gligar,15,13
+Steelix,25,27
+Snubbull,15,14
+Granbull,17,22
+Qwilfish,23,20
+Scizor,19,20
+Shuckle,20,19
+Heracross,18,19
+Teddiursa,16,16
+Ursaring,16,16
+Slugma,16,17
+Magcargo,21,21
+Swinub,15,16
+Piloswine,20,21
+Corsola,18,19
+Octillery,20,20
+Delibird,2,3
+Skarmory,16,14
+Houndour,16,17
+Houndoom,21,24
+Kingdra,17,15
+Phanpy,13,14
+Donphan,17,20
+Porygon2,18,16
+Stantler,17,16
+Hitmontop,23,21
+Smoochum,15,15
+Magby,14,13
+Blissey,18,18
+Raikou,16,16
+Entei,18,18
+Suicune,17,17
+Tyranitar,20,21
+Lugia,16,15
+Ho-Oh,16,15
+Celebi,14,14
+Treecko,14,15
+Grovyle,19,21
+Sceptile,22,27
+Torchic,12,13
+Combusken,17,18
+Blaziken,21,21
+Mudkip,13,15
+Marshtomp,17,20
+Swampert,18,19
+Poochyena,16,15
+Mightyena,26,23
+Zigzagoon,16,15
+Linoone,20,18
+Silcoon,2,3
+Beautifly,14,15
+Cascoon,2,3
+Dustox,14,14
+Lotad,13,13
+Lombre,13,13
+Ludicolo,4,5
+Nuzleaf,13,15
+Shiftry,7,12
+Taillow,13,12
+Swellow,18,19
+Pelipper,24,22
+Ralts,17,15
+Kirlia,20,17
+Gardevoir,25,20
+Surskit,11,11
+Masquerain,20,18
+Breloom,17,18
+Vigoroth,14,15
+Slaking,20,21
+Nincada,11,10
+Ninjask,20,19
+Shedinja,15,14
+Loudred,18,17
+Exploud,25,23
+Makuhita,17,16
+Hariyama,20,18
+Azurill,10,10
+Nosepass,16,17
+Skitty,19,19
+Delcatty,4,5
+Sableye,20,21
+Mawile,20,18
+Meditite,17,17
+Medicham,24,24
+Manectric,19,18
+Plusle,21,20
+Minun,21,22
+Volbeat,16,15
+Illumise,16,17
+Roselia,17,18
+Swalot,24,24
+Carvanha,14,14
+Sharpedo,22,21
+Camerupt,21,23
+Torkoal,18,17
+Spoink,15,15
+Grumpig,21,22
+Spinda,13,14
+Trapinch,17,15
+Vibrava,19,18
+Flygon,21,22
+Cacnea,17,16
+Cacturne,23,23
+Swablu,17,18
+Altaria,24,26
+Zangoose,16,17
+Seviper,20,23
+Lunatone,19,20
+Solrock,17,17
+Barboach,15,14
+Whiscash,23,24
+Corphish,15,16
+Crawdaunt,20,21
+Baltoy,18,18
+Claydol,22,21
+Anorith,15,16
+Armaldo,17,21
+Milotic,20,18
+Castform,13,13
+Kecleon,19,19
+Shuppet,16,17
+Banette,20,21
+Dusclops,25,26
+Tropius,17,18
+Absol,22,17
+Snorunt,13,12
+Glalie,19,18
+Spheal,15,16
+Sealeo,17,18
+Walrein,19,19
+Clamperl,5,6
+Huntail,15,17
+Gorebyss,15,17
+Relicanth,17,17
+Luvdisc,17,18
+Salamence,22,23
+Regirock,17,18
+Regice,17,18
+Registeel,19,19
+Latias,20,20
+Latios,20,20
+Kyogre,14,13
+Groudon,14,13
+Rayquaza,13,13
+Jirachi,16,17
+Deoxys,14,14
+Turtwig,12,12
+Grotle,14,15
+Torterra,18,21
+Chimchar,13,13
+Monferno,16,17
+Infernape,18,19
+Piplup,13,15
+Prinplup,17,19
+Empoleon,18,25
+Starly,12,11
+Staravia,13,12
+Staraptor,16,16
+Bidoof,14,14
+Bibarel,18,18
+Kricketot,4,5
+Kricketune,16,21
+Shinx,13,13
+Luxio,13,13
+Luxray,16,16
+Budew,6,7
+Roserade,7,10
+Rampardos,16,18
+Shieldon,12,13
+Bastiodon,16,18
+Burmy,4,5
+Wormadam,19,20
+Mothim,18,15
+Vespiquen,21,23
+Pachirisu,15,16
+Floatzel,19,20
+Cherubi,12,16
+Cherrim,16,19
+Ambipom,17,17
+Drifloon,15,14
+Drifblim,19,18
+Buneary,17,17
+Lopunny,24,24
+Mismagius,9,10
+Honchkrow,12,15
+Glameow,14,15
+Purugly,17,18
+Stunky,17,16
+Skuntank,21,20
+Bronzor,16,17
+Bronzong,22,25
+Mime Jr.,19,18
+Chatot,19,16
+Spiritomb,13,15
+Gible,10,9
+Gabite,14,12
+Garchomp,17,16
+Riolu,11,11
+Lucario,21,22
+Hippopotas,11,9
+Hippowdon,16,15
+Skorupi,17,16
+Drapion,21,22
+Croagunk,16,16
+Toxicroak,18,19
+Finneon,14,14
+Lumineon,18,20
+Snover,12,14
+Abomasnow,15,16
+Weavile,20,20
+Magnezone,26,26
+Rhyperior,22,20
+Electivire,21,21
+Magmortar,18,18
+Togekiss,5,7
+Yanmega,22,20
+Leafeon,16,16
+Glaceon,16,15
+Gliscor,22,22
+Mamoswine,21,24
+Porygon-Z,19,17
+Gallade,26,24
+Dusknoir,24,26
+Froslass,20,21
+Rotom,16,14
+Uxie,15,17
+Mesprit,15,17
+Azelf,14,15
+Dialga,13,12
+Palkia,13,12
+Heatran,18,12
+Regigigas,16,15
+Giratina,13,12
+Cresselia,17,17
+Phione,11,12
+Manaphy,13,14
+Darkrai,12,9
+Shaymin,12,13
+Victini,17,21
+Snivy,15,16
+Servine,18,20
+Serperior,18,22
+Tepig,15,15
+Pignite,20,20
+Emboar,20,20
+Oshawott,15,15
+Dewott,18,21
+Samurott,21,25
+Patrat,17,17
+Watchog,23,23
+Lillipup,15,16
+Herdier,16,18
+Stoutland,19,20
+Purrloin,17,16
+Liepard,20,18
+Pansage,16,16
+Simisage,4,7
+Pansear,16,16
+Simisear,4,6
+Panpour,16,16
+Simipour,4,5
+Munna,17,16
+Pidove,15,15
+Tranquill,18,18
+Unfezant,18,19
+Blitzle,13,13
+Zebstrika,18,18
+Roggenrola,13,12
+Boldore,18,16
+Gigalith,17,15
+Woobat,14,16
+Swoobat,17,19
+Drilbur,15,13
+Excadrill,20,16
+Audino,21,21
+Gurdurr,18,19
+Conkeldurr,18,18
+Seismitoad,19,20
+Throh,16,16
+Sawk,15,16
+Swadloon,7,7
+Leavanny,17,20
+Venipede,15,16
+Whirlipede,19,20
+Scolipede,22,21
+Petilil,16,18
+Lilligant,8,14
+Basculin,18,18
+Sandile,17,17
+Krokorok,19,17
+Krookodile,20,18
+Maractus,22,20
+Dwebble,15,15
+Crustle,18,16
+Scraggy,16,16
+Scrafty,18,17
+Sigilyph,17,18
+Yamask,15,15
+Cofagrigus,19,19
+Tirtouga,18,18
+Carracosta,19,22
+Archen,18,16
+Archeops,19,17
+Minccino,17,18
+Cinccino,6,7
+Gothita,17,16
+Gothorita,19,20
+Gothitelle,19,19
+Solosis,16,16
+Duosion,19,19
+Reuniclus,21,21
+Ducklett,15,15
+Swanna,18,18
+Vanillite,15,15
+Vanillish,18,18
+Vanilluxe,21,21
+Deerling,15,15
+Sawsbuck,20,18
+Emolga,16,16
+Karrablast,15,16
+Escavalier,21,24
+Foongus,15,15
+Amoonguss,18,18
+Joltik,16,15
+Galvantula,19,20
+Klinklang,21,22
+Eelektross,10,11
+Litwick,17,16
+Lampent,19,17
+Axew,16,15
+Fraxure,19,19
+Haxorus,20,22
+Cubchoo,16,18
+Beartic,25,25
+Cryogonal,22,19
+Shelmet,15,15
+Accelgor,21,20
+Stunfisk,19,17
+Mienfoo,16,18
+Mienshao,21,20
+Druddigon,16,16
+Golett,16,17
+Golurk,21,24
+Pawniard,16,15
+Bisharp,22,20
+Bouffalant,14,17
+Rufflet,16,18
+Braviary,23,24
+Vullaby,16,16
+Mandibuzz,23,23
+Heatmor,20,21
+Durant,17,15
+Deino,16,16
+Zweilous,18,18
+Hydreigon,20,17
+Volcarona,25,25
+Tornadus,20,21
+Thundurus,20,20
+Reshiram,16,14
+Zekrom,16,14
+Landorus,20,19
+Kyurem,15,16
+Keldeo,16,15
+Meloetta,18,21
+Genesect,20,19
+Chespin,14,14
+Quilladin,16,16
+Chesnaught,24,24
+Fennekin,16,17
+Braixen,17,19
+Delphox,25,26
+Froakie,14,14
+Frogadier,15,15
+Greninja,24,27
+Fletchling,14,14
+Fletchinder,17,17
+Talonflame,20,20
+Spewpa,3,3
+Vivillon,17,18
+Pyroar,18,20
+Flabébé,14,14
+Floette,15,16
+Florges,12,13
+Skiddo,16,16
+Pancham,14,15
+Pangoro,24,26
+Furfrou,13,12
+Espurr,9,10
+Meowstic,23,23
+Doublade,16,17
+Aegislash,14,15
+Swirlix,16,16
+Slurpuff,18,18
+Malamar,20,21
+Binacle,16,14
+Barbaracle,21,18
+Skrelp,16,13
+Dragalge,21,18
+Clawitzer,20,21
+Heliolisk,7,8
+Tyrunt,15,14
+Tyrantrum,22,23
+Amaura,18,18
+Aurorus,22,23
+Sylveon,17,16
+Hawlucha,17,17
+Dedenne,16,15
+Carbink,16,17
+Goodra,19,20
+Phantump,14,15
+Trevenant,19,17
+Pumpkaboo,15,15
+Gourgeist,21,20
+Bergmite,15,15
+Avalugg,24,24
+Noibat,16,16
+Noivern,23,22
+Xerneas,18,17
+Yveltal,18,16
+Zygarde,16,17
+Hoopa,20,19
+Volcanion,16,17
+Rowlet,16,17
+Dartrix,18,19
+Decidueye,24,26
+Litten,16,18
+Torracat,18,20
+Incineroar,23,25
+Brionne,18,18
+Primarina,20,18
+Trumbeak,17,17
+Toucannon,19,19
+Yungoos,16,16
+Gumshoos,19,20
+Vikavolt,19,22
+Crabominable,18,19
+Oricorio,16,16
+Cutiefly,11,11
+Ribombee,16,16
+Rockruff,15,14
+Lycanroc,21,20
+Wishiwashi,15,14
+Mareanie,13,12
+Toxapex,18,18
+Mudsdale,17,18
+Araquanid,18,19
+Lurantis,18,19
+Morelull,14,14
+Shiinotic,17,17
+Salandit,14,13
+Salazzle,22,22
+Bounsweet,9,10
+Steenee,17,18
+Tsareena,21,22
+Oranguru,15,14
+Passimian,15,17
+Wimpod,2,1
+Golisopod,17,17
+Sandygast,14,16
+Palossand,16,17
+Pyukumuku,17,16
+Turtonator,15,16
+Mimikyu,16,15
+Bruxish,12,12
+Drampa,15,15
+Dhelmise,18,18
+Jangmo-o,14,15
+Hakamo-o,21,22
+Kommo-o,23,25
+Solgaleo,18,17
+Lunala,18,17
+Buzzwole,20,21
+Pheromosa,19,19
+Kartana,19,19
+Guzzlord,19,22
+Magearna,20,17
+Marshadow,21,15
+Poipole,13,12
+Naganadel,17,16
+Blacephalon,12,12
+Melmetal,15,15
+Grookey,11,12
+Thwackey,12,15
+Rillaboom,16,19
+Scorbunny,11,12
+Raboot,11,14
+Cinderace,14,17
+Sobble,11,12
+Drizzile,11,16
+Inteleon,14,18
+Skwovet,13,15
+Greedent,14,17
+Corvisquire,11,11
+Corviknight,15,15
+Dottler,4,8
+Orbeetle,16,19
+Nickit,11,11
+Thievul,13,16
+Gossifleur,11,11
+Eldegoss,13,14
+Wooloo,12,12
+Dubwool,13,13
+Chewtle,9,9
+Drednaw,14,15
+Yamper,11,11
+Boltund,13,15
+Rolycoly,10,11
+Carkol,12,14
+Coalossal,13,18
+Applin,2,4
+Flapple,17,22
+Appletun,17,21
+Silicobra,12,13
+Sandaconda,12,16
+Cramorant,12,13
+Arrokuda,10,10
+Barraskewda,11,11
+Toxel,6,6
+Toxtricity,23,26
+Sizzlipede,13,13
+Centiskorch,14,16
+Clobbopus,11,12
+Grapploct,14,18
+Sinistea,11,13
+Polteageist,15,17
+Hatenna,11,10
+Hattrem,12,13
+Hatterene,14,16
+Impidimp,13,14
+Morgrem,14,16
+Grimmsnarl,17,22
+Obstagoon,21,24
+Perrserker,16,18
+Cursola,14,14
+Sirfetch’d,18,19
+Mr. Rime,30,30
+Runerigus,18,20
+Milcery,12,12
+Alcremie,13,15
+Falinks,14,15
+Pincurchin,14,13
+Snom,2,2
+Frosmoth,18,18
+Stonjourner,13,13
+Eiscue,12,13
+Indeedee,13,13
+Cufant,13,13
+Copperajah,14,16
+Arctozolt,13,13
+Arctovish,13,13
+Duraludon,13,13
+Dreepy,4,4
+Drakloak,17,17
+Dragapult,18,20
+Zacian,14,11
+Zamazenta,13,11
+Eternatus,15,15
+Kubfu,15,15
+Urshifu,17,18
+Zarude,17,20
+Regidrago,14,15
+Glastrier,14,14
+Spectrier,14,15
+Calyrex,16,15
+Wyrdeer,15,17
+Kleavor,14,22
+Ursaluna,18,20
+Basculegion,18,26
+Sneasler,15,20
+Overqwil,17,22
+Enamorus,17,20
+Venusaur (form 1),20,21
+Charizard (form 1),22,26
+Charizard (form 2),22,26
+Blastoise (form 1),18,22
+Beedrill (form 1),15,16
+Pidgeot (form 1),18,18
+Alakazam (form 1),17,14
+Slowbro (form 1),20,19
+Gengar (form 1),18,17
+Kangaskhan (form 1),15,16
+Pinsir (form 1),16,18
+Gyarados (form 1),15,15
+Aerodactyl (form 1),18,14
+Mewtwo (form 1),20,19
+Mewtwo (form 2),20,19
+Ampharos (form 1),25,25
+Steelix (form 1),25,27
+Scizor (form 1),19,20
+Heracross (form 1),18,19
+Houndoom (form 1),21,24
+Tyranitar (form 1),20,21
+Sceptile (form 1),22,27
+Blaziken (form 1),21,21
+Swampert (form 1),18,19
+Gardevoir (form 1),25,20
+Sableye (form 1),20,21
+Mawile (form 1),20,18
+Medicham (form 1),24,24
+Manectric (form 1),19,18
+Sharpedo (form 1),22,21
+Camerupt (form 1),21,23
+Altaria (form 1),24,26
+Banette (form 1),20,21
+Absol (form 1),22,17
+Glalie (form 1),19,18
+Salamence (form 1),22,23
+Latias (form 1),20,20
+Latios (form 1),20,20
+Lopunny (form 1),24,24
+Garchomp (form 1),17,16
+Lucario (form 1),21,22
+Abomasnow (form 1),15,16
+Gallade (form 1),26,24
+Audino (form 1),21,21
+Rayquaza (form 1),13,13
+Kyogre (form 1),14,13
+Groudon (form 1),14,13
+Rattata (form 1),13,12
+Raticate (form 1),18,17
+Raticate (form 2),18,17
+Raichu (form 1),7,6
+Sandshrew (form 1),17,15
+Sandslash (form 1),8,9
+Vulpix (form 1),20,19
+Ninetales (form 1),8,10
+Diglett (form 1),14,12
+Dugtrio (form 1),20,18
+Geodude (form 1),16,17
+Graveler (form 1),18,19
+Golem (form 1),20,22
+Grimer (form 1),16,16
+Muk (form 1),20,20
+Exeggutor (form 1),10,11
+Meowth (form 2),13,14
+Ponyta (form 1),13,13
+Rapidash (form 1),16,18
+Slowbro (form 2),19,20
+Farfetch’d (form 1),15,14
+Weezing (form 1),22,24
+Mr. Mime (form 1),26,26
+Articuno (form 1),15,17
+Zapdos (form 1),16,17
+Moltres (form 1),16,17
+Slowking (form 1),21,21
+Corsola (form 1),13,13
+Zigzagoon (form 1),14,13
+Linoone (form 1),18,20
+Darumaka (form 1),14,14
+Darmanitan (form 2),15,17
+Yamask (form 1),16,18
+Stunfisk (form 1),15,14
+Growlithe (form 1),15,19
+Arcanine (form 1),19,12
+Voltorb (form 1),17,21
+Electrode (form 1),18,22
+Typhlosion (form 1),18,22
+Qwilfish (form 1),17,22
+Sneasel (form 1),13,18
+Samurott (form 1),18,27
+Lilligant (form 1),23,16
+Zorua (form 1),13,15
+Zoroark (form 1),16,24
+Braviary (form 1),17,22
+Sliggoo (form 1),14,12
+Goodra (form 1),19,21
+Avalugg (form 1),20,26
+Decidueye (form 1),16,27
+Pikachu (form 1),18,19
+Pikachu (form 2),18,19
+Pikachu (form 3),18,19
+Pikachu (form 4),18,19
+Pikachu (form 5),18,19
+Pikachu (form 6),18,19
+Pikachu (form 7),18,19
+Pikachu (form 8),20,19
+Castform (form 1),13,13
+Castform (form 2),13,13
+Castform (form 3),13,13
+Deoxys (form 1),14,14
+Deoxys (form 2),16,14
+Deoxys (form 3),14,14
+Wormadam (form 1),19,19
+Wormadam (form 2),20,20
+Cherrim (form 1),16,19
+Rotom (form 1),16,16
+Rotom (form 2),16,16
+Rotom (form 3),16,17
+Rotom (form 4),16,17
+Rotom (form 5),16,17
+Dialga (form 1),13,12
+Palkia (form 1),12,12
+Giratina (form 1),13,12
+Shaymin (form 1),12,13
+Basculin (form 1),18,18
+Basculin (form 2),16,18
+Darmanitan (form 3),15,17
+Tornadus (form 1),20,21
+Thundurus (form 1),20,20
+Landorus (form 1),20,19
+Enamorus (form 1),17,20
+Kyurem (form 1),15,16
+Kyurem (form 2),15,16
+Keldeo (form 1),16,15
+Meloetta (form 1),18,21
+Greninja (form 1),24,27
+Greninja (form 2),24,27
+Floette (form 1),15,16
+Floette (form 2),15,16
+Floette (form 3),15,16
+Floette (form 4),15,16
+Floette (form 5),16,15
+Furfrou (form 1),13,12
+Furfrou (form 2),13,12
+Furfrou (form 3),13,12
+Furfrou (form 4),13,12
+Furfrou (form 5),13,12
+Furfrou (form 6),13,12
+Furfrou (form 7),13,12
+Furfrou (form 8),13,12
+Furfrou (form 9),13,12
+Meowstic (form 1),23,22
+Aegislash (form 1),14,15
+Pumpkaboo (form 1),15,15
+Pumpkaboo (form 2),15,15
+Pumpkaboo (form 3),15,15
+Gourgeist (form 1),21,20
+Gourgeist (form 2),21,20
+Gourgeist (form 3),21,20
+Zygarde (form 1),16,17
+Zygarde (form 2),16,17
+Zygarde (form 3),16,17
+Zygarde (form 4),16,17
+Hoopa (form 1),18,17
+Oricorio (form 1),16,16
+Oricorio (form 2),16,16
+Oricorio (form 3),16,16
+Rockruff (form 1),15,14
+Lycanroc (form 1),21,23
+Lycanroc (form 2),21,20
+Wishiwashi (form 1),15,14
+Mimikyu (form 1),16,15
+Mimikyu (form 2),16,15
+Mimikyu (form 3),16,15
+Magearna (form 1),20,17
+Cramorant (form 1),12,13
+Cramorant (form 2),12,13
+Toxtricity (form 1),23,26
+Sinistea (form 1),11,13
+Polteageist (form 1),15,17
+Alcremie (form 1),13,15
+Alcremie (form 2),13,15
+Alcremie (form 3),13,15
+Alcremie (form 4),13,15
+Alcremie (form 5),13,15
+Alcremie (form 6),13,15
+Alcremie (form 7),13,15
+Alcremie (form 8),13,15
+Eiscue (form 1),12,13
+Indeedee (form 1),12,12
+Zacian (form 1),14,11
+Zamazenta (form 1),13,11
+Eternatus (form 1),15,15
+Urshifu (form 1),17,18
+Zarude (form 1),17,20
+Calyrex (form 1),31,22
+Calyrex (form 2),31,22
+Basculegion (form 1),18,26
+Sprigatito,13,12
+Floragato,14,13
+Meowscarada,18,18
+Fuecoco,12,12
+Crocalor,14,13
+Skeledirge,18,17
+Quaxly,12,10
+Quaxwell,15,11
+Quaquaval,19,16
+Lechonk,13,13
+Oinkologne,15,15
+Oinkologne (form 1),15,15
+Tarountula,14,14
+Spidops,15,23
+Nymble,13,13
+Lokix,19,18
+Pawmi,15,14
+Pawmo,16,16
+Pawmot,19,17
+Tandemaus,14,15
+Maushold,16,15
+Maushold (form 1),16,15
+Fidough,15,14
+Dachsbun,15,15
+Smoliv,13,13
+Dolliv,13,14
+Arboliva,17,18
+Nacli,14,13
+Naclstack,15,15
+Garganacl,19,19
+Charcadet,10,10
+Armarouge,18,17
+Ceruledge,16,21
+Tadbulb,13,14
+Bellibolt,14,16
+Wattrel,12,12
+Kilowattrel,14,16
+Maschiff,15,15
+Mabosstiff,17,17
+Shroodle,15,15
+Grafaiai,15,19
+Bramblin,15,17
+Brambleghast,15,19
+Toedscool,17,17
+Toedscruel,18,19
+Klawf,15,14
+Capsakid,12,12
+Scovillain,17,16
+Rellor,10,11
+Rabsca,17,18
+Flittle,10,11
+Espathra,16,18
+Tinkatuff,16,17
+Tinkaton,17,19
+Wiglett,12,11
+Wugtrio,13,14
+Bombirdier,16,15
+Finizen,13,13
+Palafin,17,19
+Palafin (form 1),17,19
+Revavroom,17,19
+Cyclizar,14,14
+Orthworm,14,15
+Glimmora,17,18
+Greavard,15,16
+Houndstone,16,19
+Flamigo,15,16
+Cetoddle,15,15
+Cetitan,15,15
+Veluza,13,13
+Dondozo,17,16
+Tatsugiri,12,13
+Tatsugiri (form 1),12,13
+Tatsugiri (form 2),12,13
+Annihilape,19,22
+Clodsire,13,12
+Farigiraf,16,15
+Dudunsparce,17,26
+Dudunsparce (form 1),17,26
+Kingambit,17,22
+Frigibax,13,12
+Arctibax,12,12
+Baxcalibur,17,17
+Gholdengo,12,11
+Chien-Pao,19,17
+Ting-Lu,18,17
+Koraidon,16,15
+Miraidon,16,14
+Tauros (form 1),14,15
+Tauros (form 2),14,15
+Tauros (form 3),14,15
+Wooper (form 1),12,12
+Walking Wake,15,16
+Iron Leaves,17,18
+Dipplin,16,16
+Poltchageist,13,14
+Poltchageist (form 1),13,14
+Sinistcha,14,16
+Sinistcha (form 1),14,16
+Okidogi,12,13
+Munkidori,13,13
+Fezandipiti,14,14
+Ogerpon,15,19
+Ogerpon (form 1),15,19
+Ogerpon (form 2),15,19
+Ogerpon (form 3),15,19
+Ursaluna (form 1),16,20
+Archaludon,14,16
+Hydrapple,16,17
+Gouging Fire,17,20
+Raging Bolt,17,18
+Iron Boulder,17,17
+Iron Crown,17,17
+Terapagos,12,11
+Terapagos (form 1),12,11
+Terapagos (form 2),12,11
+Pecharunt,13,15
+Gumshoos (form 1),19,20
+Vikavolt (form 1),19,22
+Lurantis (form 1),18,19
+Salazzle (form 1),22,22
+Kommo-o (form 1),23,25
+Ribombee (form 1),16,16
+Araquanid (form 1),18,19
