@@ -31,6 +31,11 @@ cartridge clock starts at a fixed time (2026-10-24 01:30 UTC, night in the game)
 with emulated time on both emulators. Battle results depend on the RNG, which depends on the
 code and on the emulator, so balance checks sample several battles and accept a range.
 
+0.26.0 ROM (SHA-1 `926dacaf657a434fda7348933a2a4f865e0136a0`), 2026-12-29, the randomizer's Pokémon from strong
+lines only and every generation for old saves (D77): all 89 play tests pass on mGBA, with 0.25.1's sampled counts
+exactly, and `dexnav_randomizer`'s 12 battles are all listed. The save compatibility test passes (a Heart & Soul
+save's GEN 1-3 becomes GEN 1-9). The unit tests pass (`Randomizer` 12, `*Imperium` 30, `Old saves` 1).
+
 0.25.1 ROM (SHA-1 `60a5cb6646de4d5942d94d99129b78038ac8d8ca`), 2026-12-16, the wild randomizer back to an area's
 Pokémon for the whole game, from every generation (D76): all 89 play tests pass on mGBA, with 0.25.0's sampled
 counts exactly; `dexnav_randomizer` is 0.24.0's again (12 battles, all listed). The `Randomizer` unit tests pass (7).
