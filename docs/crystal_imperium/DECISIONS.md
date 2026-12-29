@@ -3152,3 +3152,38 @@ follows is the first build's; D45 lists what changed.)
   game plans). Like Chuck and Pryce she is fought by a six built for her since then, Fire first in Drought's
   sun: 27 of 32 on mGBA when built, 16 of 16 on VBA-M in CI run 49919991737 (BALANCE.md). The test changed,
   not Jasmine.
+
+## D77. Randomizer: strong lines only, and every generation for old saves (0.26.0)
+
+- The user, after 0.25.1: "Randomizer still gives shitty Pokémon options". In 0.25.1 they had chosen every
+  generation with no filter on strength (D76). A save from before 0.25.1 also kept GEN SCOPE at GEN 1-3, so its
+  randomized Pokémon didn't change at all.
+- **Strong lines only.** The Pokémon the randomizer gives the player (wild Pokémon, static encounters, gift and
+  starter Pokémon, eggs) come from lines whose strongest Pokémon has a base stat total of at least 500
+  (`RANDOMIZER_STRONG_LINE_BST`). That is the species itself or a Pokémon it evolves into, with this game's
+  stats (Emerald Imperium's and our own changes). Mega Evolutions don't count: they are form changes.
+  - About half of the first stages pass. In: every starter, the pseudo-legendary lines, Eevee, Riolu, Ralts,
+    Growlithe, Magikarp, Gastly, Abra, Machop and Scyther. Out: Caterpie, Weedle, Pidgey, Rattata, Sentret,
+    Hoothoot, Zigzagoon, Bidoof, Patrat, Wurmple and the like.
+  - About four in ten single-stage Pokémon pass (Tauros, Heracross, Lapras, Aerodactyl…). A third of those
+    are Paradox Pokémon, which the randomizer's LEGENDARIES option counts as ordinary Pokémon (Heart & Soul's
+    rule).
+  - A higher bar would cut good lines: at 510, Gengar, Alakazam, Machamp, Scizor, Excadrill and Talonflame
+    would go.
+- **How it draws.** BALANCING still matches the evolution stage, so an early route gives first stages (a
+  Larvitar, not a Tyranitar). LEGENDARIES and GEN SCOPE work as before.
+  - The randomizer makes the same draws as before, until a strong line comes up. A slot whose Pokémon was
+    already a strong line keeps it.
+  - After 64 draws without one (a group, or a gen scope, with no strong line), any Pokémon of the group will
+    do, as before. The starter and gift list does the same for a Pokémon it already has.
+  - Trainers' randomized Pokémon, learnsets and evolutions are randomized as before.
+- **Every generation for old saves.** A save from before 0.26.0 gets GEN SCOPE set to GEN 1-9 once when it
+  loads (save version 7, as D38 turned FAST BATTLES on). The player can set GEN 1-3 again at a PC. New games
+  have had GEN 1-9 since 0.25.1 (D76).
+- The WILD and STARTER options' descriptions say "all from strong evolution lines".
+- Tests:
+  - `test/randomizer_strong.c`: the 500 bar on known lines; 360 wild draws over 30 maps, with every
+    generation and with GEN 1-3, all strong lines at Pidgey's stage; static and gift Pokémon strong;
+    trainers' Pokémon still include weak lines.
+  - `old_save_test.sh`: a Heart & Soul 2.0.6 save's GEN 1-3 becomes GEN 1-9, save version 7.
+  - `dexnav_randomizer` as before. Its 12 Route 29 battles meet Ralts, Pidove, Rolycoly, Amaura and Grimer.

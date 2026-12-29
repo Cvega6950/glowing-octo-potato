@@ -986,6 +986,14 @@ u8 LoadGameSave(u8 saveType)
         gSaveBlock3Ptr->challengeSettings.fastBattle = 0;
         gSaveBlock1Ptr->saveVersion = 6;
     }
+    if (gSaveBlock1Ptr->saveVersion < 7)
+    {
+        // Crystal Imperium 0.26.0 (DECISIONS.md D77): the randomizer draws from every generation, as a new
+        // game's has since 0.25.1 (D76). A save from before gets GEN SCOPE set to GEN 1-9 once; the player
+        // can set GEN 1-3 again at a PC.
+        gSaveBlock3Ptr->challengeSettings.tx_Random_GenScope = 0;
+        gSaveBlock1Ptr->saveVersion = 7;
+    }
 
     // Add version migration steps here:
     // if (gSaveBlock1Ptr->saveVersion < 1)

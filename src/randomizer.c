@@ -347,6 +347,68 @@ static bool32 IsSpeciesPermitted(u16 species)
     return IsSpeciesValidForRandomizer(species) && IsSpeciesInGenScope(species);
 };
 
+// Crystal Imperium (DECISIONS.md D77): the Pokemon the randomizer gives the player come from strong lines
+// only. A species qualifies when it, or a Pokemon it can evolve into, has a base stat total of at least
+// RANDOMIZER_STRONG_LINE_BST (Mega Evolutions are form changes, not evolutions, so they don't count). The
+// evolution stage still matches, so an early route gives a Larvitar or a Charmander, not a Tyranitar.
+static u32 GetSpeciesBaseStatTotal(u16 species)
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[species];
+
+    return info->baseHP + info->baseAttack + info->baseDefense
+         + info->baseSpeed + info->baseSpAttack + info->baseSpDefense;
+}
+
+static u32 GetLineStrength(u16 species, u32 depth)
+{
+    const struct Evolution *evolutions = GetSpeciesEvolutions(species);
+    u32 i, best = GetSpeciesBaseStatTotal(species);
+
+    if (evolutions == NULL || depth >= RANDOMIZER_MAX_EVO_STAGES)
+        return best;
+    for (i = 0; evolutions[i].method != EVOLUTIONS_END; i++)
+    {
+        u16 target = SanitizeSpeciesId(evolutions[i].targetSpecies);
+        u32 strength;
+
+        if (evolutions[i].method == EVO_NONE || target == SPECIES_NONE || target == species)
+            continue;
+        strength = GetLineStrength(target, depth + 1);
+        if (strength > best)
+            best = strength;
+    }
+    return best;
+}
+
+bool32 IsStrongLineSpecies(u16 species)
+{
+    if (species == SPECIES_NONE || species >= RANDOMIZER_SPECIES_COUNT)
+        return FALSE;
+    return GetLineStrength(species, 0) >= RANDOMIZER_STRONG_LINE_BST;
+}
+
+// Whether a randomization gives the player a Pokemon (D77). Trainers' Pokemon, learnsets and evolutions are
+// randomized as before.
+static bool32 IsStrongLineReason(enum RandomizerReason reason)
+{
+    if (RANDOMIZER_STRONG_LINE_BST == 0)
+        return FALSE;
+    switch (reason)
+    {
+    case RANDOMIZER_REASON_WILD_ENCOUNTER:
+    case RANDOMIZER_REASON_FIXED_ENCOUNTER:
+    case RANDOMIZER_REASON_STARTER_AND_GIFT_MON:
+    case RANDOMIZER_REASON_EGG:
+        return TRUE;
+    default:
+        return FALSE;
+    }
+}
+
+// Draws for a strong line before the randomizer settles for any Pokemon of the group (a group, or a gen
+// scope, without strong lines)
+#define STRONG_LINE_ATTEMPTS 64
+
 u32 GenerateSeedForRandomizer(void)
 {
     u32 data;
@@ -854,7 +916,7 @@ void PreloadRandomizationTables(void)
 
 #endif
 
-static u16 RandomizeMonTableLookup(struct Sfc32State* state, enum RandomizerSpeciesMode mode, u16 species)
+static u16 RandomizeMonTableLookup(struct Sfc32State* state, enum RandomizerSpeciesMode mode, u16 species, bool32 strongOnly)
 {
     u16 minGroup, maxGroup, originalGroup, resultIndex;
     u16 minIndex, maxIndex;
@@ -886,6 +948,19 @@ static u16 RandomizeMonTableLookup(struct Sfc32State* state, enum RandomizerSpec
     if (maxIndex < minIndex)
         return species;
 
+    // Crystal Imperium (D77): the player's Pokemon come from strong lines. The draws are the ones made
+    // before, so where the first allowed draw was a strong line, the Pokemon is the same as it was
+    if (strongOnly)
+    {
+        for (attempts = 0; attempts < STRONG_LINE_ATTEMPTS; attempts++)
+        {
+            resultIndex = RandomizerNextRange(state, maxIndex - minIndex + 1) + minIndex;
+            result = table->groupIndexToSpecies[resultIndex];
+            if (IsSpeciesPermitted(result) && IsStrongLineSpecies(result))
+                return result;
+        }
+    }
+
     for (attempts = 0; attempts < 8; attempts++)
     {
         resultIndex = RandomizerNextRange(state, maxIndex - minIndex + 1) + minIndex;
@@ -897,7 +972,7 @@ static u16 RandomizeMonTableLookup(struct Sfc32State* state, enum RandomizerSpec
     return species;
 }
 
-static u16 RandomizeMonFromSeed(struct Sfc32State *state, enum RandomizerSpeciesMode mode, u16 species)
+static u16 RandomizeMonFromSeed(struct Sfc32State *state, enum RandomizerSpeciesMode mode, u16 species, bool32 strongOnly)
 {
     if (!IsSpeciesValidForRandomizer(species))
         return species;
@@ -905,9 +980,12 @@ static u16 RandomizeMonFromSeed(struct Sfc32State *state, enum RandomizerSpecies
     if (mode >= MAX_MON_MODE)
         mode = MON_RANDOM;
 
-    return RandomizeMonTableLookup(state, mode, species);
+    return RandomizeMonTableLookup(state, mode, species, strongOnly);
 
 }
+
+// GetUniqueMonList's draws for an unused strong line, before any Pokemon of the group will do
+#define STRONG_LINE_UNIQUE_TRIES 64
 
 void GetUniqueMonList(enum RandomizerReason reason, enum RandomizerSpeciesMode mode, u32 seed1, u16 seed2, u8 count, const u16 *originalSpecies, u16 *resultSpecies)
 {
@@ -919,6 +997,7 @@ void GetUniqueMonList(enum RandomizerReason reason, enum RandomizerSpeciesMode m
     {
         u16 curOriginal = originalSpecies[i];
         bool32 foundNextMon = FALSE;
+        u32 tries = 0;
         if (!IsSpeciesValidForRandomizer(curOriginal))
         {
             curMon = curOriginal;
@@ -931,7 +1010,10 @@ void GetUniqueMonList(enum RandomizerReason reason, enum RandomizerSpeciesMode m
             u32 bitVectorWord;
             u8 bitIndex;
 
-            curMon = RandomizeMonFromSeed(&state, mode, curOriginal);
+            // Crystal Imperium (D77): strong lines first; should the group's run out, any of its Pokemon
+            curMon = RandomizeMonFromSeed(&state, mode, curOriginal,
+                                          IsStrongLineReason(reason) && tries < STRONG_LINE_UNIQUE_TRIES);
+            tries++;
 
             adjustedCurMon = curMon - 1;
             wordIndex = adjustedCurMon / 32;
@@ -953,7 +1035,7 @@ u16 RandomizeMonBaseForm(enum RandomizerReason reason, enum RandomizerSpeciesMod
 {
     struct Sfc32State state;
     state = RandomizerRandSeed(reason, seed, species);
-    return RandomizeMonFromSeed(&state, mode, species);
+    return RandomizeMonFromSeed(&state, mode, species, IsStrongLineReason(reason));
 }
 
 static u16 ChooseRandomForm(struct Sfc32State *state, const u16 baseSpecies)
@@ -1020,7 +1102,7 @@ u16 RandomizeMon(enum RandomizerReason reason, enum RandomizerSpeciesMode mode, 
 
     state = RandomizerRandSeed(reason, seed, species);
 
-    resultSpecies = RandomizeMonFromSeed(&state, mode, species);
+    resultSpecies = RandomizeMonFromSeed(&state, mode, species, IsStrongLineReason(reason));
     speciesMode = gSpeciesInfo[resultSpecies].randomizerMode;
 
     switch (speciesMode)

@@ -1,5 +1,21 @@
 # Crystal Imperium changelog
 
+## 0.26.0-experimental (2026-12-29)
+
+### Randomizer: only strong Pokémon lines (DECISIONS.md D77)
+- "Randomizer still gives shitty Pokémon options": the randomizer's wild, static, gift and starter Pokémon now come
+  only from lines whose best Pokémon has 500 or more base stats. That uses this game's stats; Megas don't count.
+  - In: every starter, the pseudo-legendary lines, Eevee, Riolu, Ralts, Growlithe, Gastly, Machop and the like.
+  - Out: Caterpie, Pidgey, Rattata, Sentret, Hoothoot, Bidoof, Patrat, Wurmple and the like.
+- With BALANCING on, evolution stages still match: early routes give first stages (a Larvitar, not a Tyranitar).
+  A slot that already had a strong line keeps its Pokémon.
+- **Old saves draw from every generation too:** a save from before 0.26.0 gets GEN SCOPE set to GEN 1-9 once
+  (new games have had it since 0.25.1). It can be set back at a PC.
+- Trainers' randomized Pokémon are unchanged. The WILD and STARTER options' descriptions say "all from strong
+  evolution lines".
+- Tests: `test/randomizer_strong.c` (5 tests; all 12 `Randomizer` tests pass), the old-save test checks GEN
+  SCOPE, `dexnav_randomizer` as before.
+
 ## 0.25.1-experimental (2026-12-16)
 
 ### Wild randomizer: the same Pokémon all game, every generation (DECISIONS.md D76)

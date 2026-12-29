@@ -139,6 +139,10 @@ static inline bool32 GroupSetsIntersect(struct RandomizerGroupSet* originalCache
 // Gen 1-3 family. Also used to scope the One Type Challenge starter pool.
 bool32 IsSpeciesInGenScope(u16 species);
 
+// Crystal Imperium (DECISIONS.md D77): TRUE when the species, or a Pokémon it evolves into, has a base stat
+// total of RANDOMIZER_STRONG_LINE_BST or more. The randomized wild, static, gift, starter and egg Pokémon are.
+bool32 IsStrongLineSpecies(u16 species);
+
 #if RANDOMIZER_DYNAMIC_SPECIES
 void PreloadRandomizationTables(void);
 #endif

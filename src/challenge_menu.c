@@ -746,11 +746,12 @@ static const u8 *const sDesc_RandomOffOn[] = {
 };
 static const u8 *const sDesc_RandomStarter[] = {
     COMPOUND_STRING("Standard starter {PKMN}."),
-    COMPOUND_STRING("Randomize starter {PKMN}."),
+    // Crystal Imperium (DECISIONS.md D77): randomized Pokemon the player gets come from strong lines
+    COMPOUND_STRING("Randomize starter {PKMN}, all from\nstrong evolution lines."),
 };
 static const u8 *const sDesc_RandomWild[] = {
     COMPOUND_STRING("Same wild encounter as in the\nbase game."),
-    COMPOUND_STRING("Randomize wild {PKMN}."),
+    COMPOUND_STRING("Randomize wild {PKMN}, all from\nstrong evolution lines."),
 };
 static const u8 *const sDesc_RandomMapBased[] = {
     COMPOUND_STRING("Wild encounters are fully random\nevery time."),

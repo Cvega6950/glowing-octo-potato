@@ -11,6 +11,12 @@
 // default was GEN 1-3).
 #define RANDOMIZER_DEFAULT_GEN_SCOPE_1_3       FALSE
 
+// Crystal Imperium (DECISIONS.md D77): the Pokémon the randomizer gives the player (wild, static, gift, starter
+// and egg Pokémon) come only from lines whose strongest Pokémon has at least this base stat total, the species
+// itself or a Pokémon it evolves into (Mega Evolutions don't count). Trainers' Pokémon are not filtered.
+// 0 turns the filter off.
+#define RANDOMIZER_STRONG_LINE_BST             500
+
 // The rest of these defines are only usable from C code
 #ifndef __ASSEMBLER__
 
