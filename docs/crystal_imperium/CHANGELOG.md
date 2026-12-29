@@ -14,7 +14,8 @@
 - Trainers' randomized Pokémon are unchanged. The WILD and STARTER options' descriptions say "all from strong
   evolution lines".
 - Tests: `test/randomizer_strong.c` (5 tests; all 12 `Randomizer` tests pass), the old-save test checks GEN
-  SCOPE, `dexnav_randomizer` as before.
+  SCOPE, `dexnav_randomizer` as before. All 89 play tests pass on mGBA and on VBA-M (CI run 52582423439), with
+  0.25.1's battle counts on both.
 
 ## 0.25.1-experimental (2026-12-16)
 

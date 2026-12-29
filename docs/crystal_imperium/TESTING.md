@@ -34,7 +34,9 @@ code and on the emulator, so balance checks sample several battles and accept a 
 0.26.0 ROM (SHA-1 `926dacaf657a434fda7348933a2a4f865e0136a0`), 2026-12-29, the randomizer's Pokémon from strong
 lines only and every generation for old saves (D77): all 89 play tests pass on mGBA, with 0.25.1's sampled counts
 exactly, and `dexnav_randomizer`'s 12 battles are all listed. The save compatibility test passes (a Heart & Soul
-save's GEN 1-3 becomes GEN 1-9). The unit tests pass (`Randomizer` 12, `*Imperium` 30, `Old saves` 1).
+save's GEN 1-3 becomes GEN 1-9). The unit tests pass (`Randomizer` 12, `*Imperium` 30, `Old saves` 1). CI run
+52582423439 (commit `e669800bec`) passed on both emulators, all 89 play tests on VBA-M with 0.25.1's counts
+exactly (the table's VBA-M column).
 
 0.25.1 ROM (SHA-1 `60a5cb6646de4d5942d94d99129b78038ac8d8ca`), 2026-12-16, the wild randomizer back to an area's
 Pokémon for the whole game, from every generation (D76): all 89 play tests pass on mGBA, with 0.25.0's sampled
